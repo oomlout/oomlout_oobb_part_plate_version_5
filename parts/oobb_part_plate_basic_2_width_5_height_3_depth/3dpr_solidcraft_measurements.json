@@ -1,0 +1,45 @@
+{
+  "stl_export": {
+    "method": "solidcraft_native",
+    "native_mesh": {
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "triangles": 10788,
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          -14.5,
+          -37.0,
+          0.0
+        ],
+        [
+          14.5,
+          37.0,
+          3.0
+        ]
+      ],
+      "volume_mm3": 4672.020159245287
+    },
+    "final_mesh": {
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "triangles": 10788,
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          -14.5,
+          -37.0,
+          0.0
+        ],
+        [
+          14.5,
+          37.0,
+          3.0
+        ]
+      ],
+      "volume_mm3": 4672.020159245287
+    }
+  }
+}

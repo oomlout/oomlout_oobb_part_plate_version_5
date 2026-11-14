@@ -1,0 +1,6416 @@
+bip_39_2_word_array:
+- awful
+- father
+bip_39_2_word_no_space: awfulfather
+bip_39_2_word_space: awful father
+bip_39_2_word_underscore: awful_father
+bip_39_3_word_array:
+- awful
+- father
+- nephew
+bip_39_3_word_no_space: awfulfathernephew
+bip_39_3_word_space: awful father nephew
+bip_39_3_word_underscore: awful_father_nephew
+bip_39_full_array:
+- awful
+- father
+- nephew
+- paper
+- story
+- dismiss
+- cost
+- awful
+- gap
+- pause
+- shift
+- version
+bip_39_full_no_space: awfulfathernephewpaperstorydismisscostawfulgappauseshiftversion
+bip_39_full_space: awful father nephew paper story dismiss cost awful gap pause shift
+  version
+bip_39_full_underscore: awful_father_nephew_paper_story_dismiss_cost_awful_gap_pause_shift_version
+depth: 6
+directory: parts/oobb_part_plate_basic_5_width_9_height_6_depth
+filter: ''
+generate_png: true
+generate_stl: false
+height: 9
+id: oobb_part_plate_basic_5_width_9_height_6_depth
+id_no_class: oobb_part_plate_basic_5_width_9_height_6_depth
+id_no_size: oobb_part_plate_basic_5_width_9_height_6_depth
+id_no_type: oobb_part_plate_basic_5_width_9_height_6_depth
+id_oobb: oobb_part_plate_basic_5_width_9_height_6_depth
+item_specific: basic
+kwargs:
+  depth: 6
+  filter: ''
+  generate_dxf: true
+  generate_png: true
+  generate_stl: false
+  height: 9
+  modes:
+  - 3dpr
+  navigation: true
+  oobb_name: basic
+  oomp_mode: project
+  oomp_run: false
+  overwrite: true
+  run_action: true
+  run_oomp: true
+  run_oomp_populate: true
+  run_svg: true
+  wait_for_completion: true
+  width: 5
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_basic_5_width_9_height_6_depth
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_basic_5_width_9_height_6_depth
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_basic_5_width_9_height_6_depth
+md5: 10aa76514ffd687e8c28855f542f1779
+md5_10: 10aa76514f
+md5_10_upper: 10AA76514F
+md5_5: 10aa7
+md5_5_upper: 10AA7
+md5_6: 10aa76
+md5_6_alpha: nera
+md5_6_alpha_upper: NERA
+md5_6_upper: 10AA76
+name: Oobb Part Plate Basic 5 Width 9 Height 6 Depth
+name_no_class: Oobb Part Plate Basic 5 Width 9 Height 6 Depth
+name_no_size: Oobb Part Plate Basic 5 Width 9 Height 6 Depth
+name_no_type: Oobb Part Plate Basic 5 Width 9 Height 6 Depth
+name_proper: Oobb Part Plate Basic 5 Width 9 Height 6 Depth
+name_space: oobb part plate basic 5 width 9 height 6 depth
+name_upper: OOBB PART PLATE BASIC 5 WIDTH 9 HEIGHT 6 DEPTH
+oobb_details:
+  depth: 6
+  height: 9
+  oobb_name: basic
+  oobb_type: plate
+  run_scad: true
+  run_solidcraft: true
+  width: 5
+oobb_name: basic
+oomlout_ai_roboclick_1:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      depth: 6
+      directory: parts\oobb_part_plate_basic_5_width_9_height_6_depth
+      height: 9
+      item_specific: basic
+      name: oobb_part_plate_basic_5_width_9_height_6_depth
+      name_proper: Oobb Part Plate Basic 5 Width 9 Height 6 Depth
+      name_space: oobb part plate basic 5 width 9 height 6 depth
+      name_upper: OOBB PART PLATE BASIC 5 WIDTH 9 HEIGHT 6 DEPTH
+      oobb_details:
+        depth: 6
+        height: 9
+        oobb_name: basic
+        oobb_type: plate
+        run_scad: true
+        run_solidcraft: true
+        width: 5
+      taxonomy_1: oobb
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: part
+      taxonomy_3: plate
+      taxonomy_4: basic
+      taxonomy_5: 5_width
+      taxonomy_6: 9_height
+      taxonomy_7: 6_depth
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      width: 5
+    dict_data_files: {}
+    dict_data_files_exists: {}
+    file_output: label_oomp.svg
+    file_template: C:\gh\oomlout_oobb_part_plate_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+    search_and_replace: []
+  file_test: label_oomp.pdf
+  retries_until_complete: 0
+oomp_key: oomp_oobb_part_plate_basic_5_width_9_height_6_depth
+project_name: C:\gh\oomlout_oobb_part_plate_version_5
+run_action: true
+run_oomp: true
+run_oomp_populate: true
+run_scad: true
+run_svg: true
+save_type: none
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: plate
+taxonomy_3_capital: Plate
+taxonomy_3_first_letter: p
+taxonomy_3_first_letter_upper: P
+taxonomy_3_length_1: p
+taxonomy_3_length_2: pl
+taxonomy_3_length_3: pla
+taxonomy_3_length_4: plat
+taxonomy_3_length_5: plate
+taxonomy_3_upper: PLATE
+taxonomy_3_upper_length_1: P
+taxonomy_3_upper_length_2: PL
+taxonomy_3_upper_length_3: PLA
+taxonomy_3_upper_length_4: PLAT
+taxonomy_3_upper_length_5: PLATE
+taxonomy_4: basic
+taxonomy_4_capital: Basic
+taxonomy_4_first_letter: b
+taxonomy_4_first_letter_upper: B
+taxonomy_4_length_1: b
+taxonomy_4_length_2: ba
+taxonomy_4_length_3: bas
+taxonomy_4_length_4: basi
+taxonomy_4_length_5: basic
+taxonomy_4_upper: BASIC
+taxonomy_4_upper_length_1: B
+taxonomy_4_upper_length_2: BA
+taxonomy_4_upper_length_3: BAS
+taxonomy_4_upper_length_4: BASI
+taxonomy_4_upper_length_5: BASIC
+taxonomy_5: 5_width
+taxonomy_5_capital: 5 Width
+taxonomy_5_first_letter: '5'
+taxonomy_5_first_letter_upper: '5'
+taxonomy_5_length_1: '5'
+taxonomy_5_length_2: '5_'
+taxonomy_5_length_3: 5_w
+taxonomy_5_length_4: 5_wi
+taxonomy_5_length_5: 5_wid
+taxonomy_5_upper: 5_WIDTH
+taxonomy_5_upper_length_1: '5'
+taxonomy_5_upper_length_2: '5_'
+taxonomy_5_upper_length_3: 5_W
+taxonomy_5_upper_length_4: 5_WI
+taxonomy_5_upper_length_5: 5_WID
+taxonomy_6: 9_height
+taxonomy_6_capital: 9 Height
+taxonomy_6_first_letter: '9'
+taxonomy_6_first_letter_upper: '9'
+taxonomy_6_length_1: '9'
+taxonomy_6_length_2: '9_'
+taxonomy_6_length_3: 9_h
+taxonomy_6_length_4: 9_he
+taxonomy_6_length_5: 9_hei
+taxonomy_6_upper: 9_HEIGHT
+taxonomy_6_upper_length_1: '9'
+taxonomy_6_upper_length_2: '9_'
+taxonomy_6_upper_length_3: 9_H
+taxonomy_6_upper_length_4: 9_HE
+taxonomy_6_upper_length_5: 9_HEI
+taxonomy_7: 6_depth
+taxonomy_7_capital: 6 Depth
+taxonomy_7_first_letter: '6'
+taxonomy_7_first_letter_upper: '6'
+taxonomy_7_length_1: '6'
+taxonomy_7_length_2: '6_'
+taxonomy_7_length_3: 6_d
+taxonomy_7_length_4: 6_de
+taxonomy_7_length_5: 6_dep
+taxonomy_7_upper: 6_DEPTH
+taxonomy_7_upper_length_1: '6'
+taxonomy_7_upper_length_2: '6_'
+taxonomy_7_upper_length_3: 6_D
+taxonomy_7_upper_length_4: 6_DE
+taxonomy_7_upper_length_5: 6_DEP
+taxonomy_8: ''
+taxonomy_9: ''
+thing:
+  bip_39_2_word_array:
+  - awful
+  - father
+  bip_39_2_word_no_space: awfulfather
+  bip_39_2_word_space: awful father
+  bip_39_2_word_underscore: awful_father
+  bip_39_3_word_array:
+  - awful
+  - father
+  - nephew
+  bip_39_3_word_no_space: awfulfathernephew
+  bip_39_3_word_space: awful father nephew
+  bip_39_3_word_underscore: awful_father_nephew
+  bip_39_full_array:
+  - awful
+  - father
+  - nephew
+  - paper
+  - story
+  - dismiss
+  - cost
+  - awful
+  - gap
+  - pause
+  - shift
+  - version
+  bip_39_full_no_space: awfulfathernephewpaperstorydismisscostawfulgappauseshiftversion
+  bip_39_full_space: awful father nephew paper story dismiss cost awful gap pause
+    shift version
+  bip_39_full_underscore: awful_father_nephew_paper_story_dismiss_cost_awful_gap_pause_shift_version
+  classification: oobb
+  color: ''
+  components:
+  - - objects:
+      - depth: 6
+        height: 9
+        pos:
+        - 0
+        - 0
+        - 1.5
+        radius_rounded: 1.5
+        shape: rounded_rectangle
+        size:
+        - 74
+        - 134
+        - 3.0
+        type: positive
+        width: 5
+      - depth: 6
+        height: 9
+        pos:
+        - 0
+        - 0
+        - 0
+        r: 3.5
+        radius_rounded: 1.5
+        shape: rounded_rectangle
+        size:
+        - 71.0
+        - 131.0
+        - 1.5
+        type: positive
+        width: 5
+      - depth: 6
+        height: 9
+        pos:
+        - 0
+        - 0
+        - 4.5
+        r: 3.5
+        radius_rounded: 1.5
+        shape: rounded_rectangle
+        size:
+        - 71.0
+        - 131.0
+        - 1.5
+        type: positive
+        width: 5
+      - - - depth: 124
+            h: 124
+            height: 9
+            inclusion: laser
+            pos: &id001
+            - 35.5
+            - 62.0
+            - 1.5
+            r: 1.5
+            radius_rounded: 1.5
+            rot: &id002
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 5
+          - depth: 124
+            h: 124
+            height: 9
+            inclusion: 3dpr
+            pos: *id001
+            r: 1.5
+            radius_rounded: 1.5
+            rot: *id002
+            shape: cylinder
+            type: positive
+            width: 5
+          - depth: 124
+            h: 124
+            height: 9
+            inclusion: 'true'
+            pos: *id001
+            r: 1.5
+            radius: 1.5
+            radius_rounded: 1.5
+            rot: *id002
+            shape: cylinder
+            type: positive
+            width: 5
+      - - - depth: 124
+            h: 124
+            height: 9
+            inclusion: laser
+            pos: &id003
+            - -35.5
+            - 62.0
+            - 1.5
+            r: 1.5
+            radius_rounded: 1.5
+            rot: &id004
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 5
+          - depth: 124
+            h: 124
+            height: 9
+            inclusion: 3dpr
+            pos: *id003
+            r: 1.5
+            radius_rounded: 1.5
+            rot: *id004
+            shape: cylinder
+            type: positive
+            width: 5
+          - depth: 124
+            h: 124
+            height: 9
+            inclusion: 'true'
+            pos: *id003
+            r: 1.5
+            radius: 1.5
+            radius_rounded: 1.5
+            rot: *id004
+            shape: cylinder
+            type: positive
+            width: 5
+      - - - depth: 124
+            h: 124
+            height: 9
+            inclusion: laser
+            pos: &id005
+            - 35.5
+            - 62.0
+            - 4.5
+            r: 1.5
+            radius_rounded: 1.5
+            rot: &id006
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 5
+          - depth: 124
+            h: 124
+            height: 9
+            inclusion: 3dpr
+            pos: *id005
+            r: 1.5
+            radius_rounded: 1.5
+            rot: *id006
+            shape: cylinder
+            type: positive
+            width: 5
+          - depth: 124
+            h: 124
+            height: 9
+            inclusion: 'true'
+            pos: *id005
+            r: 1.5
+            radius: 1.5
+            radius_rounded: 1.5
+            rot: *id006
+            shape: cylinder
+            type: positive
+            width: 5
+      - - - depth: 124
+            h: 124
+            height: 9
+            inclusion: laser
+            pos: &id007
+            - -35.5
+            - 62.0
+            - 4.5
+            r: 1.5
+            radius_rounded: 1.5
+            rot: &id008
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 5
+          - depth: 124
+            h: 124
+            height: 9
+            inclusion: 3dpr
+            pos: *id007
+            r: 1.5
+            radius_rounded: 1.5
+            rot: *id008
+            shape: cylinder
+            type: positive
+            width: 5
+          - depth: 124
+            h: 124
+            height: 9
+            inclusion: 'true'
+            pos: *id007
+            r: 1.5
+            radius: 1.5
+            radius_rounded: 1.5
+            rot: *id008
+            shape: cylinder
+            type: positive
+            width: 5
+      - - - depth: 64
+            h: 64
+            height: 9
+            inclusion: laser
+            pos: &id009
+            - -32.0
+            - 65.5
+            - 1.5
+            r: 1.5
+            radius_rounded: 1.5
+            rot: &id010
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 5
+          - depth: 64
+            h: 64
+            height: 9
+            inclusion: 3dpr
+            pos: *id009
+            r: 1.5
+            radius_rounded: 1.5
+            rot: *id010
+            shape: cylinder
+            type: positive
+            width: 5
+          - depth: 64
+            h: 64
+            height: 9
+            inclusion: 'true'
+            pos: *id009
+            r: 1.5
+            radius: 1.5
+            radius_rounded: 1.5
+            rot: *id010
+            shape: cylinder
+            type: positive
+            width: 5
+      - - - depth: 64
+            h: 64
+            height: 9
+            inclusion: laser
+            pos: &id011
+            - -32.0
+            - -65.5
+            - 1.5
+            r: 1.5
+            radius_rounded: 1.5
+            rot: &id012
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 5
+          - depth: 64
+            h: 64
+            height: 9
+            inclusion: 3dpr
+            pos: *id011
+            r: 1.5
+            radius_rounded: 1.5
+            rot: *id012
+            shape: cylinder
+            type: positive
+            width: 5
+          - depth: 64
+            h: 64
+            height: 9
+            inclusion: 'true'
+            pos: *id011
+            r: 1.5
+            radius: 1.5
+            radius_rounded: 1.5
+            rot: *id012
+            shape: cylinder
+            type: positive
+            width: 5
+      - - - depth: 64
+            h: 64
+            height: 9
+            inclusion: laser
+            pos: &id013
+            - -32.0
+            - 65.5
+            - 4.5
+            r: 1.5
+            radius_rounded: 1.5
+            rot: &id014
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 5
+          - depth: 64
+            h: 64
+            height: 9
+            inclusion: 3dpr
+            pos: *id013
+            r: 1.5
+            radius_rounded: 1.5
+            rot: *id014
+            shape: cylinder
+            type: positive
+            width: 5
+          - depth: 64
+            h: 64
+            height: 9
+            inclusion: 'true'
+            pos: *id013
+            r: 1.5
+            radius: 1.5
+            radius_rounded: 1.5
+            rot: *id014
+            shape: cylinder
+            type: positive
+            width: 5
+      - - - depth: 64
+            h: 64
+            height: 9
+            inclusion: laser
+            pos: &id015
+            - -32.0
+            - -65.5
+            - 4.5
+            r: 1.5
+            radius_rounded: 1.5
+            rot: &id016
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 5
+          - depth: 64
+            h: 64
+            height: 9
+            inclusion: 3dpr
+            pos: *id015
+            r: 1.5
+            radius_rounded: 1.5
+            rot: *id016
+            shape: cylinder
+            type: positive
+            width: 5
+          - depth: 64
+            h: 64
+            height: 9
+            inclusion: 'true'
+            pos: *id015
+            r: 1.5
+            radius: 1.5
+            radius_rounded: 1.5
+            rot: *id016
+            shape: cylinder
+            type: positive
+            width: 5
+      - - - depth: 3.0
+            height: 9
+            id: 2.0
+            pos:
+            - -32.0
+            - -62.0
+            - 1.5
+            radius_rounded: 1.5
+            shape: oring
+            type: positive
+            width: 5
+      - - - depth: 3.0
+            height: 9
+            id: 2.0
+            pos:
+            - 32.0
+            - -62.0
+            - 1.5
+            radius_rounded: 1.5
+            shape: oring
+            type: positive
+            width: 5
+      - - - depth: 3.0
+            height: 9
+            id: 2.0
+            pos:
+            - 32.0
+            - 62.0
+            - 1.5
+            radius_rounded: 1.5
+            shape: oring
+            type: positive
+            width: 5
+      - - - depth: 3.0
+            height: 9
+            id: 2.0
+            pos:
+            - -32.0
+            - 62.0
+            - 1.5
+            radius_rounded: 1.5
+            shape: oring
+            type: positive
+            width: 5
+      - - - depth: 3.0
+            height: 9
+            id: 2.0
+            pos:
+            - -32.0
+            - -62.0
+            - 4.5
+            radius_rounded: 1.5
+            shape: oring
+            type: positive
+            width: 5
+      - - - depth: 3.0
+            height: 9
+            id: 2.0
+            pos:
+            - 32.0
+            - -62.0
+            - 4.5
+            radius_rounded: 1.5
+            shape: oring
+            type: positive
+            width: 5
+      - - - depth: 3.0
+            height: 9
+            id: 2.0
+            pos:
+            - 32.0
+            - 62.0
+            - 4.5
+            radius_rounded: 1.5
+            shape: oring
+            type: positive
+            width: 5
+      - - - depth: 3.0
+            height: 9
+            id: 2.0
+            pos:
+            - -32.0
+            - 62.0
+            - 4.5
+            radius_rounded: 1.5
+            shape: oring
+            type: positive
+            width: 5
+      - depth: 3.0
+        height: 9
+        id: 2.0
+        pos:
+        - -32.0
+        - -62.0
+        - 1.5
+        radius_rounded: 1.5
+        shape: oring
+        type: positive
+        width: 5
+      pos:
+      - 0
+      - 0
+      - 0
+      rot:
+      - 0
+      - 0
+      - 0
+      type: rotation
+      typetype: positive
+  - - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - -60.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - -45.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - -30.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - -15.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - 0.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - 15.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - 30.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - 45.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - 60.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - -60.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - -45.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - -30.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - -15.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - 0.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - 15.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - 30.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - 45.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - 60.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - -60.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - -45.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - -30.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - -15.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - 0.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - 15.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - 30.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - 45.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - 60.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - -60.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - -45.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - -30.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - -15.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - 0.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - 15.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - 30.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - 45.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - 60.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - -60.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - -45.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - -30.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - -15.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - 0.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - 15.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - 30.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - 45.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - 60.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - -60.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - -45.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - -30.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - -15.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - 0.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - 15.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - 30.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - 45.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - 60.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - -60.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - -45.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - -30.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - -15.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - 0.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - 15.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - 30.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - 45.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - 60.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - -60.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - -45.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - -30.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - -15.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - 0.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - 15.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - 30.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - 45.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - 60.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - -60.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - -45.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - -30.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - -15.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - 0.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - 15.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - 30.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - 45.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - 60.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - -60.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - -45.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - -30.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - -15.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - 0.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - 15.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - 30.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - 45.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - 60.0
+          - 0
+          r: 3.25
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - -60.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - -45.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - -30.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - -15.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - 0.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - 15.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - 30.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - 45.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - 60.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - -60.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - -45.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - -30.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - -15.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - 0.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - 15.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - 30.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - 45.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - 60.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - -60.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - -45.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - -30.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - -15.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - 0.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - 15.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - 30.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - 45.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - 60.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - -60.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - -45.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - -30.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - -15.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - 0.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - 15.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - 30.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - 45.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - 60.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - -60.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - -45.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - -30.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - -15.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - 0.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - 15.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - 30.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - 45.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - 60.0
+          - 0
+          r: 3.0
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - -60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - -52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - -45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - -37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - -30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - -22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - -15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - -7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - 0.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - 7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - 15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - 22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - 30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - 37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - 45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - 52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -30.0
+          - 60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -22.5
+          - -60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -22.5
+          - -52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -22.5
+          - -45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -22.5
+          - -37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -22.5
+          - -30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -22.5
+          - -22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -22.5
+          - -15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -22.5
+          - -7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -22.5
+          - 0.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -22.5
+          - 7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -22.5
+          - 15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -22.5
+          - 22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -22.5
+          - 30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -22.5
+          - 37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -22.5
+          - 45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -22.5
+          - 52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -22.5
+          - 60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - -60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - -52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - -45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - -37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - -30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - -22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - -15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - -7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - 0.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - 7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - 15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - 22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - 30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - 37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - 45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - 52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -15.0
+          - 60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -7.5
+          - -60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -7.5
+          - -52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -7.5
+          - -45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -7.5
+          - -37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -7.5
+          - -30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -7.5
+          - -22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -7.5
+          - -15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -7.5
+          - -7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -7.5
+          - 0.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -7.5
+          - 7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -7.5
+          - 15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -7.5
+          - 22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -7.5
+          - 30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -7.5
+          - 37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -7.5
+          - 45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -7.5
+          - 52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - -7.5
+          - 60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - -60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - -52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - -45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - -37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - -30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - -22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - -15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - -7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - 0.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - 7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - 15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - 22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - 30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - 37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - 45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - 52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 0.0
+          - 60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 7.5
+          - -60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 7.5
+          - -52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 7.5
+          - -45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 7.5
+          - -37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 7.5
+          - -30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 7.5
+          - -22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 7.5
+          - -15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 7.5
+          - -7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 7.5
+          - 0.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 7.5
+          - 7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 7.5
+          - 15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 7.5
+          - 22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 7.5
+          - 30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 7.5
+          - 37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 7.5
+          - 45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 7.5
+          - 52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 7.5
+          - 60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - -60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - -52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - -45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - -37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - -30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - -22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - -15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - -7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - 0.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - 7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - 15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - 22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - 30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - 37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - 45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - 52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 15.0
+          - 60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 22.5
+          - -60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 22.5
+          - -52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 22.5
+          - -45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 22.5
+          - -37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 22.5
+          - -30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 22.5
+          - -22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 22.5
+          - -15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 22.5
+          - -7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 22.5
+          - 0.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 22.5
+          - 7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 22.5
+          - 15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 22.5
+          - 22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 22.5
+          - 30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 22.5
+          - 37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 22.5
+          - 45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 22.5
+          - 52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 22.5
+          - 60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - -60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - -52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - -45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - -37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - -30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - -22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - -15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - -7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - 0.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - 7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - 15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - 22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - 30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - 37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - 45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - 52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: laser
+          pos:
+          - 30.0
+          - 60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - -60.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - -52.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - -45.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - -37.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - -30.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - -22.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - -15.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - -7.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - 0.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - 7.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - 15.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - 22.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - 30.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - 37.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - 45.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - 52.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -30.0
+          - 60.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -22.5
+          - -60.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -22.5
+          - -52.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -22.5
+          - -45.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -22.5
+          - -37.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -22.5
+          - -30.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -22.5
+          - -22.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -22.5
+          - -15.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -22.5
+          - -7.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -22.5
+          - 0.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -22.5
+          - 7.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -22.5
+          - 15.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -22.5
+          - 22.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -22.5
+          - 30.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -22.5
+          - 37.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -22.5
+          - 45.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -22.5
+          - 52.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -22.5
+          - 60.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - -60.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - -52.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - -45.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - -37.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - -30.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - -22.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - -15.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - -7.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - 0.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - 7.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - 15.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - 22.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - 30.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - 37.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - 45.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - 52.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -15.0
+          - 60.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -7.5
+          - -60.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -7.5
+          - -52.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -7.5
+          - -45.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -7.5
+          - -37.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -7.5
+          - -30.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -7.5
+          - -22.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -7.5
+          - -15.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -7.5
+          - -7.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -7.5
+          - 0.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -7.5
+          - 7.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -7.5
+          - 15.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -7.5
+          - 22.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -7.5
+          - 30.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -7.5
+          - 37.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -7.5
+          - 45.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -7.5
+          - 52.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - -7.5
+          - 60.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - -60.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - -52.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - -45.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - -37.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - -30.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - -22.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - -15.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - -7.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - 0.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - 7.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - 15.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - 22.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - 30.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - 37.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - 45.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - 52.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 0.0
+          - 60.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 7.5
+          - -60.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 7.5
+          - -52.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 7.5
+          - -45.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 7.5
+          - -37.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 7.5
+          - -30.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 7.5
+          - -22.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 7.5
+          - -15.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 7.5
+          - -7.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 7.5
+          - 0.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 7.5
+          - 7.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 7.5
+          - 15.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 7.5
+          - 22.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 7.5
+          - 30.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 7.5
+          - 37.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 7.5
+          - 45.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 7.5
+          - 52.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 7.5
+          - 60.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - -60.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - -52.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - -45.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - -37.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - -30.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - -22.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - -15.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - -7.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - 0.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - 7.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - 15.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - 22.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - 30.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - 37.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - 45.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - 52.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 15.0
+          - 60.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 22.5
+          - -60.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 22.5
+          - -52.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 22.5
+          - -45.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 22.5
+          - -37.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 22.5
+          - -30.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 22.5
+          - -22.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 22.5
+          - -15.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 22.5
+          - -7.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 22.5
+          - 0.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 22.5
+          - 7.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 22.5
+          - 15.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 22.5
+          - 22.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 22.5
+          - 30.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 22.5
+          - 37.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 22.5
+          - 45.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 22.5
+          - 52.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 22.5
+          - 60.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - -60.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - -52.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - -45.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - -37.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - -30.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - -22.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - -15.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - -7.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - 0.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - 7.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - 15.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - 22.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - 30.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - 37.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - 45.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - 52.5
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 3dpr
+          pos:
+          - 30.0
+          - 60.0
+          - 0
+          r: 1.8
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - -60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - -52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - -45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - -37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - -30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - -22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - -15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - -7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - 0.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - 7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - 15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - 22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - 30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - 37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - 45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - 52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -30.0
+          - 60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -22.5
+          - -60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -22.5
+          - -52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -22.5
+          - -45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -22.5
+          - -37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -22.5
+          - -30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -22.5
+          - -22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -22.5
+          - -15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -22.5
+          - -7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -22.5
+          - 0.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -22.5
+          - 7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -22.5
+          - 15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -22.5
+          - 22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -22.5
+          - 30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -22.5
+          - 37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -22.5
+          - 45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -22.5
+          - 52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -22.5
+          - 60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - -60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - -52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - -45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - -37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - -30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - -22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - -15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - -7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - 0.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - 7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - 15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - 22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - 30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - 37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - 45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - 52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -15.0
+          - 60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -7.5
+          - -60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -7.5
+          - -52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -7.5
+          - -45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -7.5
+          - -37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -7.5
+          - -30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -7.5
+          - -22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -7.5
+          - -15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -7.5
+          - -7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -7.5
+          - 0.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -7.5
+          - 7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -7.5
+          - 15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -7.5
+          - 22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -7.5
+          - 30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -7.5
+          - 37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -7.5
+          - 45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -7.5
+          - 52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - -7.5
+          - 60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - -60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - -52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - -45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - -37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - -30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - -22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - -15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - -7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - 0.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - 7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - 15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - 22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - 30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - 37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - 45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - 52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 0.0
+          - 60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 7.5
+          - -60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 7.5
+          - -52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 7.5
+          - -45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 7.5
+          - -37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 7.5
+          - -30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 7.5
+          - -22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 7.5
+          - -15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 7.5
+          - -7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 7.5
+          - 0.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 7.5
+          - 7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 7.5
+          - 15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 7.5
+          - 22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 7.5
+          - 30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 7.5
+          - 37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 7.5
+          - 45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 7.5
+          - 52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 7.5
+          - 60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - -60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - -52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - -45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - -37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - -30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - -22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - -15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - -7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - 0.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - 7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - 15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - 22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - 30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - 37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - 45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - 52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 15.0
+          - 60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 22.5
+          - -60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 22.5
+          - -52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 22.5
+          - -45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 22.5
+          - -37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 22.5
+          - -30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 22.5
+          - -22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 22.5
+          - -15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 22.5
+          - -7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 22.5
+          - 0.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 22.5
+          - 7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 22.5
+          - 15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 22.5
+          - 22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 22.5
+          - 30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 22.5
+          - 37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 22.5
+          - 45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 22.5
+          - 52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 22.5
+          - 60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - -60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - -52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - -45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - -37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - -30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - -22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - -15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - -7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - 0.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - 7.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - 15.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - 22.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - 30.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - 37.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - 45.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - 52.5
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+    - - - h: 6
+          inclusion: 'true'
+          pos:
+          - 30.0
+          - 60.0
+          - 0
+          r: 1.5
+          shape: hole
+          type: negative
+  components_objects:
+  - depth: 6
+    filter: ''
+    generate_dxf: true
+    generate_png: true
+    generate_stl: false
+    height: 9
+    modes:
+    - 3dpr
+    navigation: true
+    oobb_name: basic
+    oomp_mode: project
+    oomp_run: false
+    overwrite: true
+    pos:
+    - 0
+    - 0
+    - 0
+    radius_rounded: 1.5
+    run_action: true
+    run_oomp: true
+    run_oomp_populate: true
+    run_svg: true
+    save_type: none
+    shape: oobb_rounded_rectangle_rounded
+    size:
+    - 74
+    - 134
+    - 6
+    type: positive
+    wait_for_completion: true
+    width: 5
+  - both_holes: true
+    depth: 6
+    filter: ''
+    generate_dxf: true
+    generate_png: true
+    generate_stl: false
+    height: 9
+    holes: all
+    modes:
+    - 3dpr
+    navigation: true
+    oobb_name: basic
+    oomp_mode: project
+    oomp_run: false
+    overwrite: true
+    pos:
+    - 0
+    - 0
+    - 0
+    run_action: true
+    run_oomp: true
+    run_oomp_populate: true
+    run_svg: true
+    save_type: none
+    shape: oobb_holes
+    type: p
+    wait_for_completion: true
+    width: 5
+  components_string:
+  - oobb_rounded_rectangle_rounded_shape_positive_type_6_depth_true_run_oomp_populate_true_run_oomp_true_run_action_true_run_svg_false_generate_stl_none_save_type_true_generate_png_true_wait_for_completion_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_9_height_basic_oobb_name_5_width_true_generate_dxf_1.5_radius_rounded_74_134_6_size
+  - oobb_holes_shape_p_type_6_depth_true_run_oomp_populate_true_run_oomp_true_run_action_true_run_svg_false_generate_stl_none_save_type_true_generate_png_true_wait_for_completion_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_9_height_basic_oobb_name_5_width_true_generate_dxf_true_both_holes_all_holes
+  depth: 6
+  description: default basic 5x9x0
+  description_extra: 6_depth
+  description_main: 5_width_9_height
+  directory: parts/oobb_part_plate_basic_5_width_9_height_6_depth
+  filter: ''
+  generate_png: true
+  generate_stl: false
+  height: 9
+  height_mm: 134
+  id: oobb_part_plate_basic_5_width_9_height_6_depth
+  id_no_class: oobb_part_plate_basic_5_width_9_height_6_depth
+  id_no_size: oobb_part_plate_basic_5_width_9_height_6_depth
+  id_no_type: oobb_part_plate_basic_5_width_9_height_6_depth
+  item_specific: basic
+  kwargs:
+    depth: 6
+    filter: ''
+    generate_dxf: true
+    generate_png: true
+    generate_stl: false
+    height: 9
+    modes:
+    - 3dpr
+    navigation: true
+    oobb_name: basic
+    oomp_mode: project
+    oomp_run: false
+    overwrite: true
+    run_action: true
+    run_oomp: true
+    run_oomp_populate: true
+    run_svg: true
+    save_type: none
+    wait_for_completion: true
+    width: 5
+  link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_basic_5_width_9_height_6_depth
+  link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_basic_5_width_9_height_6_depth
+  link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_basic_5_width_9_height_6_depth
+  manufacturer: ''
+  md5: 10aa76514ffd687e8c28855f542f1779
+  md5_10: 10aa76514f
+  md5_10_upper: 10AA76514F
+  md5_5: 10aa7
+  md5_5_upper: 10AA7
+  md5_6: 10aa76
+  md5_6_alpha: nera
+  md5_6_alpha_upper: NERA
+  md5_6_upper: 10AA76
+  name: Oobb Part Plate Basic 5 Width 9 Height 6 Depth
+  name_no_class: Oobb Part Plate Basic 5 Width 9 Height 6 Depth
+  name_no_size: Oobb Part Plate Basic 5 Width 9 Height 6 Depth
+  name_no_type: Oobb Part Plate Basic 5 Width 9 Height 6 Depth
+  name_proper: Oobb Part Plate Basic 5 Width 9 Height 6 Depth
+  name_short: Default Basic 5x9x6 Depth
+  name_space: oobb part plate basic 5 width 9 height 6 depth
+  name_text: Oobb Part Default Basic 5 Width 9 Height 6 Depth
+  name_upper: OOBB PART PLATE BASIC 5 WIDTH 9 HEIGHT 6 DEPTH
+  oobb_details:
+    depth: 6
+    height: 9
+    oobb_name: basic
+    oobb_type: plate
+    run_scad: true
+    run_solidcraft: true
+    width: 5
+  oobb_name: basic
+  oomlout_ai_roboclick_1:
+    actions:
+    - command: text_jinja_template
+      convert_to_pdf: false
+      convert_to_png: false
+      dict_data:
+        depth: 6
+        directory: parts\oobb_part_plate_basic_5_width_9_height_6_depth
+        height: 9
+        item_specific: basic
+        name: oobb_part_plate_basic_5_width_9_height_6_depth
+        name_proper: Oobb Part Plate Basic 5 Width 9 Height 6 Depth
+        name_space: oobb part plate basic 5 width 9 height 6 depth
+        name_upper: OOBB PART PLATE BASIC 5 WIDTH 9 HEIGHT 6 DEPTH
+        oobb_details:
+          depth: 6
+          height: 9
+          oobb_name: basic
+          oobb_type: plate
+          run_scad: true
+          run_solidcraft: true
+          width: 5
+        taxonomy_1: oobb
+        taxonomy_10: ''
+        taxonomy_11: ''
+        taxonomy_12: ''
+        taxonomy_13: ''
+        taxonomy_14: ''
+        taxonomy_15: ''
+        taxonomy_2: part
+        taxonomy_3: plate
+        taxonomy_4: basic
+        taxonomy_5: 5_width
+        taxonomy_6: 9_height
+        taxonomy_7: 6_depth
+        taxonomy_8: ''
+        taxonomy_9: ''
+        url_chat: ''
+        width: 5
+      dict_data_files: {}
+      dict_data_files_exists: {}
+      file_output: label_oomp.svg
+      file_template: C:\gh\oomlout_oobb_part_plate_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+      search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+  oomp_key: oomp_oobb_part_plate_basic_5_width_9_height_6_depth
+  part_number: ''
+  run_action: true
+  run_oomp: true
+  run_oomp_populate: true
+  run_scad: true
+  run_svg: true
+  save_type: none
+  short_name: ''
+  size: default_basic
+  taxonomy_1: oobb
+  taxonomy_10: ''
+  taxonomy_11: ''
+  taxonomy_12: ''
+  taxonomy_13: ''
+  taxonomy_14: ''
+  taxonomy_15: ''
+  taxonomy_1_capital: Oobb
+  taxonomy_1_first_letter: o
+  taxonomy_1_first_letter_upper: O
+  taxonomy_1_length_1: o
+  taxonomy_1_length_2: oo
+  taxonomy_1_length_3: oob
+  taxonomy_1_length_4: oobb
+  taxonomy_1_length_5: oobb
+  taxonomy_1_upper: OOBB
+  taxonomy_1_upper_length_1: O
+  taxonomy_1_upper_length_2: OO
+  taxonomy_1_upper_length_3: OOB
+  taxonomy_1_upper_length_4: OOBB
+  taxonomy_1_upper_length_5: OOBB
+  taxonomy_2: part
+  taxonomy_2_capital: Part
+  taxonomy_2_first_letter: p
+  taxonomy_2_first_letter_upper: P
+  taxonomy_2_length_1: p
+  taxonomy_2_length_2: pa
+  taxonomy_2_length_3: par
+  taxonomy_2_length_4: part
+  taxonomy_2_length_5: part
+  taxonomy_2_upper: PART
+  taxonomy_2_upper_length_1: P
+  taxonomy_2_upper_length_2: PA
+  taxonomy_2_upper_length_3: PAR
+  taxonomy_2_upper_length_4: PART
+  taxonomy_2_upper_length_5: PART
+  taxonomy_3: plate
+  taxonomy_3_capital: Plate
+  taxonomy_3_first_letter: p
+  taxonomy_3_first_letter_upper: P
+  taxonomy_3_length_1: p
+  taxonomy_3_length_2: pl
+  taxonomy_3_length_3: pla
+  taxonomy_3_length_4: plat
+  taxonomy_3_length_5: plate
+  taxonomy_3_upper: PLATE
+  taxonomy_3_upper_length_1: P
+  taxonomy_3_upper_length_2: PL
+  taxonomy_3_upper_length_3: PLA
+  taxonomy_3_upper_length_4: PLAT
+  taxonomy_3_upper_length_5: PLATE
+  taxonomy_4: basic
+  taxonomy_4_capital: Basic
+  taxonomy_4_first_letter: b
+  taxonomy_4_first_letter_upper: B
+  taxonomy_4_length_1: b
+  taxonomy_4_length_2: ba
+  taxonomy_4_length_3: bas
+  taxonomy_4_length_4: basi
+  taxonomy_4_length_5: basic
+  taxonomy_4_upper: BASIC
+  taxonomy_4_upper_length_1: B
+  taxonomy_4_upper_length_2: BA
+  taxonomy_4_upper_length_3: BAS
+  taxonomy_4_upper_length_4: BASI
+  taxonomy_4_upper_length_5: BASIC
+  taxonomy_5: 5_width
+  taxonomy_5_capital: 5 Width
+  taxonomy_5_first_letter: '5'
+  taxonomy_5_first_letter_upper: '5'
+  taxonomy_5_length_1: '5'
+  taxonomy_5_length_2: '5_'
+  taxonomy_5_length_3: 5_w
+  taxonomy_5_length_4: 5_wi
+  taxonomy_5_length_5: 5_wid
+  taxonomy_5_upper: 5_WIDTH
+  taxonomy_5_upper_length_1: '5'
+  taxonomy_5_upper_length_2: '5_'
+  taxonomy_5_upper_length_3: 5_W
+  taxonomy_5_upper_length_4: 5_WI
+  taxonomy_5_upper_length_5: 5_WID
+  taxonomy_6: 9_height
+  taxonomy_6_capital: 9 Height
+  taxonomy_6_first_letter: '9'
+  taxonomy_6_first_letter_upper: '9'
+  taxonomy_6_length_1: '9'
+  taxonomy_6_length_2: '9_'
+  taxonomy_6_length_3: 9_h
+  taxonomy_6_length_4: 9_he
+  taxonomy_6_length_5: 9_hei
+  taxonomy_6_upper: 9_HEIGHT
+  taxonomy_6_upper_length_1: '9'
+  taxonomy_6_upper_length_2: '9_'
+  taxonomy_6_upper_length_3: 9_H
+  taxonomy_6_upper_length_4: 9_HE
+  taxonomy_6_upper_length_5: 9_HEI
+  taxonomy_7: 6_depth
+  taxonomy_7_capital: 6 Depth
+  taxonomy_7_first_letter: '6'
+  taxonomy_7_first_letter_upper: '6'
+  taxonomy_7_length_1: '6'
+  taxonomy_7_length_2: '6_'
+  taxonomy_7_length_3: 6_d
+  taxonomy_7_length_4: 6_de
+  taxonomy_7_length_5: 6_dep
+  taxonomy_7_upper: 6_DEPTH
+  taxonomy_7_upper_length_1: '6'
+  taxonomy_7_upper_length_2: '6_'
+  taxonomy_7_upper_length_3: 6_D
+  taxonomy_7_upper_length_4: 6_DE
+  taxonomy_7_upper_length_5: 6_DEP
+  taxonomy_8: ''
+  taxonomy_9: ''
+  type: part
+  url_chat: ''
+  width: 5
+  width_mm: 74
+url_chat: ''
+width: 5
