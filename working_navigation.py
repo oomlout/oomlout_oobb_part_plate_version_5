@@ -52,7 +52,6 @@ def category_order(path):
 def part_page(part, source, page, navigation):
     part_id = part.get("id", source.name)
     title = part.get("name_proper", part.get("name", part_id))
-    canonical = source / "README.md"
     lines = [f"# {text(title)}", "", NOTICE, "", "## Summary", "",
              "A single-piece OOBB plate for modular prototyping and mounting. "
              "The plate has a regular hole grid and is supplied as editable CAD, printable meshes and a laser-cut outline.",
@@ -62,9 +61,8 @@ def part_page(part, source, page, navigation):
             lines += [f"![AI-generated CAD preview of {text(title)}]({link(source / name, page)})", ""]
             break
     lines += ["## Details", "", f"**Full OOMP ID:** `{part_id}`", "",
-              f"[Main part page in parts]({link(canonical, page)}) · "
               f"[Part folder]({link(source, page)}/) · "
-              f"[OOBB navigation]({link(navigation / 'README.md', page)})", "",
+              f"[OOBB navigation]({link(navigation, page)}/)", "",
               "`3dpr` includes printing allowances; `true` is nominal geometry.", "",
               "| Field | Value |", "| --- | --- |"]
     details = part.get("oobb_details") or {}
@@ -75,13 +73,7 @@ def part_page(part, source, page, navigation):
                      "height": "Height (OOBB units)", "depth": "Depth (mm)"}[key]
             lines.append(f"| {label} | {text(value)} |")
     taxonomy = [str(part[f"taxonomy_{i}"]) for i in range(1, 16) if part.get(f"taxonomy_{i}")]
-    lines += [f"| Taxonomy | {text(' / '.join(taxonomy))} |", "", "### Downloads", "",
-              "Files are stored in the canonical part folder.", "",
-              "| File | Bytes |", "| --- | ---: |"]
-    for file in sorted(source.rglob("*")):
-        if file.is_file() and file != canonical:
-            name = file.relative_to(source).as_posix()
-            lines.append(f"| [{text(name)}]({link(file, page)}) | {file.stat().st_size:,} |")
+    lines += [f"| Taxonomy | {text(' / '.join(taxonomy))} |"]
     metadata = yaml.safe_dump(part, sort_keys=False, allow_unicode=True).rstrip()
     fence = "`" * max(3, max((len(m[0]) + 1 for m in re.finditer(r"`+", metadata)), default=3))
     lines += ["", "<details>", "<summary>Full part details: all working.yaml fields</summary>",
@@ -145,9 +137,10 @@ def generate_navigation(folder="parts", sort=None):
         title = "OOBB navigation" if relative == Path(".") else relative.name.replace("_", " ")
         lines = [f"# {title}", "", f"[Canonical parts]({link(source_root, page)}/)", ""]
         if relative != Path("."):
-            lines += ["[Parent category](../README.md)", ""]
+            lines += ["[Parent category](../)", ""]
         for child in sorted((p for p in directories if p != Path(".") and p.parent == relative), key=category_order):
-            lines.append(f"- [{text(child.name)}]({link(navigation / child / 'README.md', page)})")
+            target = leaves[child][0] if child in leaves else navigation / child
+            lines.append(f"- [{text(child.name)}]({link(target, page)}/)")
         if not leaves:
             lines.append("No active parts have been generated.")
         pages[relative / "README.md"] = "\n".join(lines) + "\n"
@@ -159,7 +152,8 @@ def generate_navigation(folder="parts", sort=None):
         if len(children) != 1:
             break
         discovery = children[0]
-    discovery_url = link(navigation / discovery / "README.md", project / "README.md")
+    discovery_target = leaves[discovery][0] if discovery in leaves else navigation / discovery
+    discovery_url = link(discovery_target, project / "README.md") + "/"
     hero = []
     for source, part in examples:
         preview = source / "3dpr_presentation.png"
@@ -167,7 +161,7 @@ def generate_navigation(folder="parts", sort=None):
             preview = source / "3dpr_solidcraft.png"
         if preview.is_file():
             hero = [f"![AI-generated CAD preview of an OOBB plate]({link(preview, project / 'README.md')})", "",
-                    f"Representative plate: [{text(source.name)}]({link(source / 'README.md', project / 'README.md')}).", ""]
+                    f"Representative plate: [{text(source.name)}]({link(source, project / 'README.md')}/).", ""]
             break
     root_lines = ["# OOBB plates", "", NOTICE, "", "## Summary", "",
                   "Parametric OOBB plates for modular prototyping and mounting. "
@@ -182,7 +176,7 @@ def generate_navigation(folder="parts", sort=None):
                   "Run `python render_plates.py` to refresh the studio renders and documentation. "
                   "Unchanged meshes reuse their existing renders."]
     root_lines += ["", "Width and height use the 15 mm OOBB grid. Depth is in millimetres. "
-                   "Each part page lists its downloads and complete metadata.", "", "## Parts", "",
+                   "Each part folder contains its files and complete metadata.", "", "## Parts", "",
                    "Choose one plate for the required size. Native nominal and print-adjusted models are alternatives. "
                    "Application-specific mounting hardware is not included in this catalogue.", "", "## Assembly", "",
                    "Each plate is a single piece. Download its print-adjusted STL and prepare it in your slicer, "

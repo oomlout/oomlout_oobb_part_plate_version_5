@@ -11,11 +11,11 @@ This is an entirely AI-generated coding project. The generated outputs are inclu
 
 ![AI-generated CAD preview of an OOBB plate](parts/oobb_part_plate_basic_5_width_5_height_3_depth/3dpr_presentation.png)
 
-Representative plate: [oobb_part_plate_basic_5_width_5_height_3_depth](parts/oobb_part_plate_basic_5_width_5_height_3_depth/README.md).
+Representative plate: [oobb_part_plate_basic_5_width_5_height_3_depth](parts/oobb_part_plate_basic_5_width_5_height_3_depth/).
 
 ## Details
 
-The current generated catalogue contains **195 parts**. [Browse OOBB navigation by size](navigation_oobb/oobb/part/plate/basic/README.md).
+The current generated catalogue contains **195 parts**. [Browse OOBB navigation by size](navigation_oobb/oobb/part/plate/basic/).
 
 Run `python action_make_all.py` to rebuild the configured selection. Run `python working_navigation.py` to refresh only documentation and navigation.
 
@@ -23,7 +23,7 @@ OpenSCAD STL export is disabled in make-all; printable meshes come from SolidCra
 
 Run `python render_plates.py` to refresh the studio renders and documentation. Unchanged meshes reuse their existing renders.
 
-Width and height use the 15 mm OOBB grid. Depth is in millimetres. Each part page lists its downloads and complete metadata.
+Width and height use the 15 mm OOBB grid. Depth is in millimetres. Each part folder contains its files and complete metadata.
 
 ## Parts
 

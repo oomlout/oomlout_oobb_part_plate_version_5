@@ -2,10 +2,10 @@
 
 [Canonical parts](../../../../../../../parts/)
 
-[Parent category](../README.md)
+[Parent category](../)
 
-- [3_depth](3_depth/README.md)
-- [6_depth](6_depth/README.md)
-- [9_depth](9_depth/README.md)
-- [12_depth](12_depth/README.md)
-- [15_depth](15_depth/README.md)
+- [3_depth](../../../../../../../parts/oobb_part_plate_basic_1_width_15_height_3_depth/)
+- [6_depth](../../../../../../../parts/oobb_part_plate_basic_1_width_15_height_6_depth/)
+- [9_depth](../../../../../../../parts/oobb_part_plate_basic_1_width_15_height_9_depth/)
+- [12_depth](../../../../../../../parts/oobb_part_plate_basic_1_width_15_height_12_depth/)
+- [15_depth](../../../../../../../parts/oobb_part_plate_basic_1_width_15_height_15_depth/)

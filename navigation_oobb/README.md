@@ -2,4 +2,4 @@
 
 [Canonical parts](../parts/)
 
-- [oobb](oobb/README.md)
+- [oobb](oobb/)

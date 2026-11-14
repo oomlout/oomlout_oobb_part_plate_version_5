@@ -2,7 +2,7 @@
 
 [Canonical parts](../../../../../../parts/)
 
-[Parent category](../README.md)
+[Parent category](../)
 
-- [5_height](5_height/README.md)
-- [13_height](13_height/README.md)
+- [5_height](5_height/)
+- [13_height](13_height/)

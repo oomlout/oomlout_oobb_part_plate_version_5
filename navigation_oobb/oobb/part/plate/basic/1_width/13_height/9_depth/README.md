@@ -14,7 +14,7 @@ This is an entirely AI-generated coding project. The generated outputs are inclu
 
 **Full OOMP ID:** `oobb_part_plate_basic_1_width_13_height_9_depth`
 
-[Main part page in parts](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/README.md) · [Part folder](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/) · [OOBB navigation](../../../../../../../README.md)
+[Part folder](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/) · [OOBB navigation](../../../../../../../)
 
 `3dpr` includes printing allowances; `true` is nominal geometry.
 
@@ -25,39 +25,6 @@ This is an entirely AI-generated coding project. The generated outputs are inclu
 | Height (OOBB units) | 13 |
 | Depth (mm) | 9 |
 | Taxonomy | oobb / part / plate / basic / 1_width / 13_height / 9_depth |
-
-### Downloads
-
-Files are stored in the canonical part folder.
-
-| File | Bytes |
-| --- | ---: |
-| [3dpr.png](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/3dpr.png) | 15,268 |
-| [3dpr.scad](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/3dpr.scad) | 6,663 |
-| [3dpr.solidcraft](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/3dpr.solidcraft) | 101,473 |
-| [3dpr.step](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/3dpr.step) | 149,228 |
-| [3dpr_presentation.png](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/3dpr_presentation.png) | 145,486 |
-| [3dpr_solidcraft.png](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/3dpr_solidcraft.png) | 63,867 |
-| [3dpr_solidcraft.stl](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/3dpr_solidcraft.stl) | 519,084 |
-| [3dpr_solidcraft_definition.json](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/3dpr_solidcraft_definition.json) | 126,160 |
-| [3dpr_solidcraft_manifest.json](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/3dpr_solidcraft_manifest.json) | 35,627 |
-| [3dpr_solidcraft_measurements.json](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/3dpr_solidcraft_measurements.json) | 846 |
-| [3dpr_solidcraft_structure.json](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/3dpr_solidcraft_structure.json) | 3,830 |
-| [label_oomp.svg](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/label_oomp.svg) | 36,195 |
-| [laser.scad](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/laser.scad) | 6,650 |
-| [laser_flat.dxf](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/laser_flat.dxf) | 40,174 |
-| [laser_flat.scad](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/laser_flat.scad) | 7,928 |
-| [thing.yaml](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/thing.yaml) | 49,098 |
-| [true.solidcraft](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/true.solidcraft) | 103,825 |
-| [true.step](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/true.step) | 150,435 |
-| [true_presentation.png](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/true_presentation.png) | 143,439 |
-| [true_solidcraft.png](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/true_solidcraft.png) | 62,686 |
-| [true_solidcraft.stl](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/true_solidcraft.stl) | 485,484 |
-| [true_solidcraft_definition.json](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/true_solidcraft_definition.json) | 126,160 |
-| [true_solidcraft_manifest.json](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/true_solidcraft_manifest.json) | 35,625 |
-| [true_solidcraft_measurements.json](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/true_solidcraft_measurements.json) | 844 |
-| [true_solidcraft_structure.json](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/true_solidcraft_structure.json) | 3,830 |
-| [working.yaml](../../../../../../../../parts/oobb_part_plate_basic_1_width_13_height_9_depth/working.yaml) | 7,392 |
 
 <details>
 <summary>Full part details: all working.yaml fields</summary>

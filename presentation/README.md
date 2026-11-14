@@ -25,7 +25,7 @@ The image envelope is measured from the mesh, not a hole-spacing specification.
 
 Each part has `3dpr_presentation.png` and `true_presentation.png`, 1600 × 1000 px,
 beside the production meshes. Both include an AI notice. Canonical part pages
-show the print-adjusted sheet; both variants are linked in Downloads.
+show the print-adjusted sheet; both variants are available in the part folder.
 Navigation references the same images without copying them.
 
 `catalogue.json` records source and image SHA256 hashes, measured dimensions,

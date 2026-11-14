@@ -2,7 +2,7 @@
 
 [Canonical parts](../../../../../../../parts/)
 
-[Parent category](../README.md)
+[Parent category](../)
 
-- [3_depth](3_depth/README.md)
-- [6_depth](6_depth/README.md)
+- [3_depth](../../../../../../../parts/oobb_part_plate_basic_8_width_9_height_3_depth/)
+- [6_depth](../../../../../../../parts/oobb_part_plate_basic_8_width_9_height_6_depth/)

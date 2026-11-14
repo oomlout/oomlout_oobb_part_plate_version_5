@@ -2,6 +2,6 @@
 
 [Canonical parts](../../../../parts/)
 
-[Parent category](../README.md)
+[Parent category](../)
 
-- [basic](basic/README.md)
+- [basic](basic/)

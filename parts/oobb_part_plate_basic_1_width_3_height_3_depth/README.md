@@ -15,7 +15,7 @@ This is an entirely AI-generated coding project. The generated outputs are inclu
 
 **Full OOMP ID:** `oobb_part_plate_basic_1_width_3_height_3_depth`
 
-[Main part page in parts](README.md) · [Part folder](./) · [OOBB navigation](../../navigation_oobb/README.md)
+[Part folder](./) · [OOBB navigation](../../navigation_oobb/)
 
 `3dpr` includes printing allowances; `true` is nominal geometry.
 
@@ -26,39 +26,6 @@ This is an entirely AI-generated coding project. The generated outputs are inclu
 | Height (OOBB units) | 3 |
 | Depth (mm) | 3 |
 | Taxonomy | oobb / part / plate / basic / 1_width / 3_height / 3_depth |
-
-### Downloads
-
-Files are stored in the canonical part folder.
-
-| File | Bytes |
-| --- | ---: |
-| [3dpr.png](3dpr.png) | 17,910 |
-| [3dpr.scad](3dpr.scad) | 4,534 |
-| [3dpr.solidcraft](3dpr.solidcraft) | 33,422 |
-| [3dpr.step](3dpr.step) | 49,276 |
-| [3dpr_presentation.png](3dpr_presentation.png) | 230,820 |
-| [3dpr_solidcraft.png](3dpr_solidcraft.png) | 91,829 |
-| [3dpr_solidcraft.stl](3dpr_solidcraft.stl) | 554,084 |
-| [3dpr_solidcraft_definition.json](3dpr_solidcraft_definition.json) | 79,006 |
-| [3dpr_solidcraft_manifest.json](3dpr_solidcraft_manifest.json) | 35,687 |
-| [3dpr_solidcraft_measurements.json](3dpr_solidcraft_measurements.json) | 846 |
-| [3dpr_solidcraft_structure.json](3dpr_solidcraft_structure.json) | 1,739 |
-| [label_oomp.svg](label_oomp.svg) | 36,193 |
-| [laser.scad](laser.scad) | 4,531 |
-| [laser_flat.dxf](laser_flat.dxf) | 9,990 |
-| [laser_flat.scad](laser_flat.scad) | 5,449 |
-| [thing.yaml](thing.yaml) | 32,839 |
-| [true.solidcraft](true.solidcraft) | 33,379 |
-| [true.step](true.step) | 49,118 |
-| [true_presentation.png](true_presentation.png) | 231,160 |
-| [true_solidcraft.png](true_solidcraft.png) | 90,368 |
-| [true_solidcraft.stl](true_solidcraft.stl) | 549,684 |
-| [true_solidcraft_definition.json](true_solidcraft_definition.json) | 79,006 |
-| [true_solidcraft_manifest.json](true_solidcraft_manifest.json) | 35,687 |
-| [true_solidcraft_measurements.json](true_solidcraft_measurements.json) | 846 |
-| [true_solidcraft_structure.json](true_solidcraft_structure.json) | 1,739 |
-| [working.yaml](working.yaml) | 7,290 |
 
 <details>
 <summary>Full part details: all working.yaml fields</summary>

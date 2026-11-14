@@ -38,9 +38,13 @@ class NavigationTests(unittest.TestCase):
         self.assertFalse(obsolete.exists())
         self.assertEqual((self.part / "3dpr_solidcraft.stl").read_bytes(), b"test mesh")
         self.assertIn("All details are retained", (leaf / "README.md").read_text())
+        category = leaf.parent / "README.md"
+        self.assertIn(f"({navigation.link(self.part, category)}/)", category.read_text())
         for page in self.root.rglob("*.md"):
+            self.assertNotIn("| File | Bytes |", page.read_text())
             for target in re.findall(r'\]\(([^)]+)\)', page.read_text()):
                 self.assertTrue((page.parent / unquote(target)).exists(), (page, target))
+                self.assertFalse(target.endswith("README.md"), (page, target))
         for page in (self.root / "README.md", self.part / "README.md"):
             headings = re.findall(r'^## (.+)$', page.read_text(), flags=re.M)
             self.assertEqual(headings, ["Summary", "Details", "Parts", "Assembly"])
@@ -71,7 +75,7 @@ class NavigationTests(unittest.TestCase):
             "id": "another_part", "taxonomy_3": "7_width"}))
         navigation.generate_navigation(self.parts)
         content = (self.root / "README.md").read_text()
-        self.assertIn("(navigation_oobb/oobb/plate/README.md)", content)
+        self.assertIn("(navigation_oobb/oobb/plate/)", content)
         self.assertNotIn("| Part / full OOMP ID |", content)
         self.assertNotIn("another_part", content)
 
