@@ -64,6 +64,17 @@ class NavigationTests(unittest.TestCase):
             navigation.generate_navigation(self.parts)
         self.assertEqual(old.read_text(), "Keep this until validation succeeds")
 
+    def test_root_skips_single_child_categories_and_omits_part_table(self):
+        second = self.parts / "another_part"
+        second.mkdir()
+        (second / "working.yaml").write_text(yaml.safe_dump({**self.data,
+            "id": "another_part", "taxonomy_3": "7_width"}))
+        navigation.generate_navigation(self.parts)
+        content = (self.root / "README.md").read_text()
+        self.assertIn("(navigation_oobb/oobb/plate/README.md)", content)
+        self.assertNotIn("| Part / full OOMP ID |", content)
+        self.assertNotIn("another_part", content)
+
     def test_malformed_readme_markers_stop_before_replacing_navigation(self):
         (self.part / "README.md").write_text(navigation.START)
         with self.assertRaisesRegex(ValueError, "Malformed README"):

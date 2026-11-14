@@ -9,7 +9,7 @@ A single-piece OOBB plate for modular prototyping and mounting. The plate has a 
 
 This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
 
-![AI-generated CAD preview of Oobb Part Plate Basic 1 Width 5 Height 3 Depth](3dpr_solidcraft.png)
+![AI-generated CAD preview of Oobb Part Plate Basic 1 Width 5 Height 3 Depth](3dpr_presentation.png)
 
 ## Details
 
@@ -37,6 +37,7 @@ Files are stored in the canonical part folder.
 | [3dpr.scad](3dpr.scad) | 4,959 |
 | [3dpr.solidcraft](3dpr.solidcraft) | 46,259 |
 | [3dpr.step](3dpr.step) | 65,573 |
+| [3dpr_presentation.png](3dpr_presentation.png) | 192,328 |
 | [3dpr_solidcraft.png](3dpr_solidcraft.png) | 78,271 |
 | [3dpr_solidcraft.stl](3dpr_solidcraft.stl) | 304,684 |
 | [3dpr_solidcraft_definition.json](3dpr_solidcraft_definition.json) | 88,523 |
@@ -50,6 +51,7 @@ Files are stored in the canonical part folder.
 | [thing.yaml](thing.yaml) | 36,215 |
 | [true.solidcraft](true.solidcraft) | 46,557 |
 | [true.step](true.step) | 66,200 |
+| [true_presentation.png](true_presentation.png) | 191,649 |
 | [true_solidcraft.png](true_solidcraft.png) | 76,575 |
 | [true_solidcraft.stl](true_solidcraft.stl) | 341,684 |
 | [true_solidcraft_definition.json](true_solidcraft_definition.json) | 88,523 |

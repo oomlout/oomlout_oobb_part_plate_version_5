@@ -25,6 +25,7 @@ def run_entry(filename, **kwargs):
     def record(name):
         return SimpleNamespace(main=lambda **options: calls.append((name, options)))
     modules = {name: record(name) for name in BACKENDS}
+    modules["render_plates"] = record("render_plates")
     modules["working_navigation"] = SimpleNamespace(generate_navigation=lambda: None)
     modules["working"] = load("working.py")
     with patch.dict(sys.modules, modules):
@@ -35,15 +36,16 @@ def run_entry(filename, **kwargs):
 class BuildEntryTests(unittest.TestCase):
     def test_make_all_runs_both_backends_after_population(self):
         calls = run_entry("action_make_all.py")
-        self.assertEqual([name for name, _ in calls], list(BACKENDS))
+        self.assertEqual([name for name, _ in calls], [*BACKENDS, "render_plates"])
         self.assertTrue(calls[1][1]["wait_for_completion"])
         part = ""
-        for _, options in calls[:-1]:
+        for _, options in calls[:-2]:
             self.assertEqual(options["filter"], part)
         self.assertFalse(calls[2][1]["generate_stl"])
         self.assertEqual(calls[2][1]["save_type"], "none")
         self.assertTrue(calls[2][1]["generate_png"])
-        self.assertEqual(calls[-1][1], {"solidcraft_context": {"part_filter": part, "export_extras": True, "export_stl": True, "verify_solidcraft": False}})
+        self.assertEqual(calls[-2][1], {"solidcraft_context": {"part_filter": part, "export_extras": True, "export_stl": True, "verify_solidcraft": False}})
+        self.assertEqual(calls[-1], ("render_plates", {"part_filter": part}))
 
     def test_make_all_cannot_enable_legacy_stl_through_stale_options(self):
         calls = run_entry("action_make_all.py", generate_stl=True, save_type="all", typ="all")
@@ -54,9 +56,10 @@ class BuildEntryTests(unittest.TestCase):
     def test_make_all_still_accepts_a_single_part_filter(self):
         part = "oobb_part_plate_basic_5_width_5_height_3_depth"
         calls = run_entry("action_make_all.py", filter=part)
-        for _, options in calls[:-1]:
+        for _, options in calls[:-2]:
             self.assertEqual(options["filter"], part)
-        self.assertEqual(calls[-1][1]["solidcraft_context"]["part_filter"], part)
+        self.assertEqual(calls[-2][1]["solidcraft_context"]["part_filter"], part)
+        self.assertEqual(calls[-1], ("render_plates", {"part_filter": part}))
 
     def test_make_all_preserves_explicit_native_opt_out(self):
         calls = run_entry("action_make_all.py", run_solidcraft=False)

@@ -16,6 +16,7 @@ def main(**kwargs):
 
     kwargs["run_scad"] = True
     kwargs.setdefault("run_solidcraft", True)
+    kwargs.setdefault("run_presentation", True)
 
     kwargs["run_svg"] = True
 

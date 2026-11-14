@@ -27,6 +27,7 @@ def main(**kwargs):
 
 def run(**kwargs):
 
+    presentation = kwargs.pop("run_presentation", False)
     native = kwargs.pop("run_solidcraft", False)
     native_context = dict(kwargs.pop("solidcraft_context", None) or {})
     native_context["export_extras"] = kwargs.pop("export_extras", native_context.get("export_extras", False))
@@ -65,6 +66,10 @@ def run(**kwargs):
     if native:
         import working_solidcraft
         working_solidcraft.main(solidcraft_context=native_context)
+
+    if presentation:
+        import render_plates
+        render_plates.main(part_filter=kwargs.get("filter", ""))
 
     if kwargs.get("run_scad", False) and kwargs.get("navigation", True):
         # Refresh after actions and native publication so every download is listed.

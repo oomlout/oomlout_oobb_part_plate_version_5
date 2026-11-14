@@ -8,7 +8,7 @@ A single-piece OOBB plate for modular prototyping and mounting. The plate has a 
 
 This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
 
-![AI-generated CAD preview of Oobb Part Plate Basic 6 Width 10 Height 3 Depth](../../../../../../../../parts/oobb_part_plate_basic_6_width_10_height_3_depth/3dpr_solidcraft.png)
+![AI-generated CAD preview of Oobb Part Plate Basic 6 Width 10 Height 3 Depth](../../../../../../../../parts/oobb_part_plate_basic_6_width_10_height_3_depth/3dpr_presentation.png)
 
 ## Details
 
@@ -36,6 +36,7 @@ Files are stored in the canonical part folder.
 | [3dpr.scad](../../../../../../../../parts/oobb_part_plate_basic_6_width_10_height_3_depth/3dpr.scad) | 23,340 |
 | [3dpr.solidcraft](../../../../../../../../parts/oobb_part_plate_basic_6_width_10_height_3_depth/3dpr.solidcraft) | 719,414 |
 | [3dpr.step](../../../../../../../../parts/oobb_part_plate_basic_6_width_10_height_3_depth/3dpr.step) | 1,007,472 |
+| [3dpr_presentation.png](../../../../../../../../parts/oobb_part_plate_basic_6_width_10_height_3_depth/3dpr_presentation.png) | 426,552 |
 | [3dpr_solidcraft.png](../../../../../../../../parts/oobb_part_plate_basic_6_width_10_height_3_depth/3dpr_solidcraft.png) | 151,475 |
 | [3dpr_solidcraft.stl](../../../../../../../../parts/oobb_part_plate_basic_6_width_10_height_3_depth/3dpr_solidcraft.stl) | 1,791,484 |
 | [3dpr_solidcraft_definition.json](../../../../../../../../parts/oobb_part_plate_basic_6_width_10_height_3_depth/3dpr_solidcraft_definition.json) | 487,307 |
@@ -49,6 +50,7 @@ Files are stored in the canonical part folder.
 | [thing.yaml](../../../../../../../../parts/oobb_part_plate_basic_6_width_10_height_3_depth/thing.yaml) | 172,992 |
 | [true.solidcraft](../../../../../../../../parts/oobb_part_plate_basic_6_width_10_height_3_depth/true.solidcraft) | 725,624 |
 | [true.step](../../../../../../../../parts/oobb_part_plate_basic_6_width_10_height_3_depth/true.step) | 1,004,512 |
+| [true_presentation.png](../../../../../../../../parts/oobb_part_plate_basic_6_width_10_height_3_depth/true_presentation.png) | 411,650 |
 | [true_solidcraft.png](../../../../../../../../parts/oobb_part_plate_basic_6_width_10_height_3_depth/true_solidcraft.png) | 139,428 |
 | [true_solidcraft.stl](../../../../../../../../parts/oobb_part_plate_basic_6_width_10_height_3_depth/true_solidcraft.stl) | 2,119,284 |
 | [true_solidcraft_definition.json](../../../../../../../../parts/oobb_part_plate_basic_6_width_10_height_3_depth/true_solidcraft_definition.json) | 487,307 |

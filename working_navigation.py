@@ -45,6 +45,10 @@ def is_link(path):
     return path.is_symlink() or (hasattr(path, "is_junction") and path.is_junction())
 
 
+def category_order(path):
+    return [int(value) if value.isdigit() else value for value in re.split(r"(\d+)", path.name)]
+
+
 def part_page(part, source, page, navigation):
     part_id = part.get("id", source.name)
     title = part.get("name_proper", part.get("name", part_id))
@@ -53,7 +57,7 @@ def part_page(part, source, page, navigation):
              "A single-piece OOBB plate for modular prototyping and mounting. "
              "The plate has a regular hole grid and is supplied as editable CAD, printable meshes and a laser-cut outline.",
              "", ORIGIN, ""]
-    for name in ("3dpr_solidcraft.png", "3dpr.png", "true_solidcraft.png", "initial_generated.png"):
+    for name in ("3dpr_presentation.png", "3dpr_solidcraft.png", "3dpr.png", "true_solidcraft.png", "initial_generated.png"):
         if (source / name).is_file():
             lines += [f"![AI-generated CAD preview of {text(title)}]({link(source / name, page)})", ""]
             break
@@ -142,16 +146,25 @@ def generate_navigation(folder="parts", sort=None):
         lines = [f"# {title}", "", f"[Canonical parts]({link(source_root, page)}/)", ""]
         if relative != Path("."):
             lines += ["[Parent category](../README.md)", ""]
-        for child in sorted((p for p in directories if p != Path(".") and p.parent == relative), key=str):
+        for child in sorted((p for p in directories if p != Path(".") and p.parent == relative), key=category_order):
             lines.append(f"- [{text(child.name)}]({link(navigation / child / 'README.md', page)})")
         if not leaves:
             lines.append("No active parts have been generated.")
         pages[relative / "README.md"] = "\n".join(lines) + "\n"
 
     examples = sorted(leaves.values(), key=lambda item: (item[0].name != "oobb_part_plate_basic_5_width_5_height_3_depth", item[0].name))
+    discovery = Path(".")
+    while discovery not in leaves:
+        children = [p for p in directories if p != Path(".") and p.parent == discovery]
+        if len(children) != 1:
+            break
+        discovery = children[0]
+    discovery_url = link(navigation / discovery / "README.md", project / "README.md")
     hero = []
     for source, part in examples:
-        preview = source / "3dpr_solidcraft.png"
+        preview = source / "3dpr_presentation.png"
+        if not preview.is_file():
+            preview = source / "3dpr_solidcraft.png"
         if preview.is_file():
             hero = [f"![AI-generated CAD preview of an OOBB plate]({link(preview, project / 'README.md')})", "",
                     f"Representative plate: [{text(source.name)}]({link(source / 'README.md', project / 'README.md')}).", ""]
@@ -161,15 +174,13 @@ def generate_navigation(folder="parts", sort=None):
                   "This repository includes editable SolidCraft and OpenSCAD sources, print-adjusted STL files and laser-cut outlines.",
                   "", ORIGIN, "", *hero, "## Details", "",
                   f"The current generated catalogue contains **{len(leaves)} {'part' if len(leaves) == 1 else 'parts'}**. "
-                  "[Browse OOBB navigation](navigation_oobb/README.md).", "",
+                  f"[Browse OOBB navigation by size]({discovery_url}).", "",
                   "Run `python action_make_all.py` to rebuild the configured selection. "
                   "Run `python working_navigation.py` to refresh only documentation and navigation.", "",
                   "OpenSCAD STL export is disabled in make-all; printable meshes come from SolidCraft. "
                   "Navigation contains Markdown and OOMP ID text files linking to the canonical files in `parts`.", "",
-                  "| Part / full OOMP ID | Width | Height | Depth (mm) |", "| --- | ---: | ---: | ---: |"]
-    for source, part in leaves.values():
-        url = link(source / "README.md", project / "README.md")
-        root_lines.append(f"| [{text(part.get('id', source.name))}]({url}) | {part.get('width', '')} | {part.get('height', '')} | {part.get('depth', '')} |")
+                  "Run `python render_plates.py` to refresh the studio renders and documentation. "
+                  "Unchanged meshes reuse their existing renders."]
     root_lines += ["", "Width and height use the 15 mm OOBB grid. Depth is in millimetres. "
                    "Each part page lists its downloads and complete metadata.", "", "## Parts", "",
                    "Choose one plate for the required size. Native nominal and print-adjusted models are alternatives. "

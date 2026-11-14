@@ -3,3 +3,5 @@
 
 # Navigation is portable text and contains no copied CAD artifacts.
 /navigation_oobb/** text eol=lf
+# Preserve the vendored renderer bytes used by presentation provenance hashes.
+/presentation/scripts/render_catalogue.py -text whitespace=cr-at-eol
