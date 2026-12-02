@@ -278,6 +278,18 @@ One printed plate.
 
 [Print-adjusted STL](3dpr_solidcraft.stl) · [Laser-cut DXF](laser_flat.dxf) · [Nominal STEP](true.step) · [Editable SolidCraft model](true.solidcraft) · [OpenSCAD source](3dpr.scad)
 
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | OOBB plate 6 x 8 - 3 mm | 1 | Print one copy in its supplied orientation. |
+
+[Plate details (YAML)](plates.yaml)
+
 ## Assembly
 
 The plate prints as one piece. Choose mounting hardware to suit the application.

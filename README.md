@@ -29,6 +29,12 @@ Width and height use the 15 mm OOBB grid. Depth is in millimetres. Plate corners
 
 Choose one plate for the required size. Native nominal and print-adjusted models are alternatives. Application-specific mounting hardware is not included in this catalogue.
 
+## 3D Print
+
+For a Bambu Lab P1S with a 0.4 mm nozzle and PLA, use the [plate index](output/main/README.md) to find a design in the [combined 3MF files](output/main/). Each part folder also has a single-design `working.3mf`.
+
+Run `python working_3mf.py --slice` to rebuild and slice the printer projects from the production STLs.
+
 ## Assembly
 
 Each plate is a single piece. Download its print-adjusted STL and prepare it in your slicer, or use the flat DXF for laser cutting.

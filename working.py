@@ -28,6 +28,7 @@ def main(**kwargs):
 def run(**kwargs):
 
     presentation = kwargs.pop("run_presentation", False)
+    printer_projects = kwargs.pop("run_3mf", False)
     native = kwargs.pop("run_solidcraft", False)
     native_context = dict(kwargs.pop("solidcraft_context", None) or {})
     native_context["export_extras"] = kwargs.pop("export_extras", native_context.get("export_extras", False))
@@ -66,6 +67,10 @@ def run(**kwargs):
     if native:
         import working_solidcraft
         working_solidcraft.main(solidcraft_context=native_context)
+
+    if printer_projects:
+        import working_3mf
+        working_3mf.main(filter=kwargs.get("filter", ""))
 
     if presentation:
         import render_plates

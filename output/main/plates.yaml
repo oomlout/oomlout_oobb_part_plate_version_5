@@ -1,0 +1,4173 @@
+project: OOBB plates
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 195
+files:
+- file: working.3mf
+  sha256: cf217fa8e51500ad9005b51587a4e74c81b4fd0e8551703089419264b33532ba
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_plate_basic_1_width_1_height_3_depth
+    name: OOBB plate 1 x 1 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_1_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - b2010c416b6222163e6fcdc2083daf9233dcee49b466a488b98cfbf9bdc42485
+    objects:
+    - name: OOBB plate 1 x 1 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_plate_basic_1_width_1_height_6_depth
+    name: OOBB plate 1 x 1 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_1_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 42a5d4af6ab22a877da1c82501f7ba4eb322d49bfa5f1a58f6c305bf6977e133
+    objects:
+    - name: OOBB plate 1 x 1 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_plate_basic_1_width_1_height_9_depth
+    name: OOBB plate 1 x 1 - 9 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_1_height_9_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - c68f2e7297bf0ed690a57d922e9251b3a1d2db33aef7b5538a4aca3a4a66ee5e
+    objects:
+    - name: OOBB plate 1 x 1 - 9 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_plate_basic_1_width_1_height_12_depth
+    name: OOBB plate 1 x 1 - 12 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_1_height_12_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 081eabc1b2228b02fdc72fe5e7d71d65b0946bae183ef547e43b5f1ba9a60956
+    objects:
+    - name: OOBB plate 1 x 1 - 12 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_plate_basic_1_width_1_height_15_depth
+    name: OOBB plate 1 x 1 - 15 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_1_height_15_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 28caa8d77059239330202ab1078b8fe09dcff0a81bc07a845e53f26616a8e57f
+    objects:
+    - name: OOBB plate 1 x 1 - 15 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_plate_basic_1_width_1_height_18_depth
+    name: OOBB plate 1 x 1 - 18 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_1_height_18_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - ddd3c4ea3ddd1e4bf7804bb262791351fc4a749a51312757013f33a06f13d848
+    objects:
+    - name: OOBB plate 1 x 1 - 18 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 7
+    part_id: oobb_part_plate_basic_1_width_1_height_21_depth
+    name: OOBB plate 1 x 1 - 21 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_1_height_21_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 3cb74a456c4f9927a4ce9450bb31e0db20f9df48ee30643eae88a8a820680ced
+    objects:
+    - name: OOBB plate 1 x 1 - 21 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 8
+    part_id: oobb_part_plate_basic_1_width_1_height_24_depth
+    name: OOBB plate 1 x 1 - 24 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_1_height_24_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 91fa7c2beaec92a2bd6b7f08faae1f5f5384b5f121f3b341c1d676ff64f6b1ae
+    objects:
+    - name: OOBB plate 1 x 1 - 24 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 9
+    part_id: oobb_part_plate_basic_1_width_1_height_27_depth
+    name: OOBB plate 1 x 1 - 27 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_1_height_27_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - ebeb048d669246fa8791ed7bf7dcd28918b51926dc98f0deec14618fc1dcb0d0
+    objects:
+    - name: OOBB plate 1 x 1 - 27 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_2.3mf
+  sha256: de46abdaaf75a5be18f5ba43f4dd64d425315c0359b63630bf2deab763b1033d
+  plates:
+  - plate: 1
+    catalogue_plate: 10
+    part_id: oobb_part_plate_basic_1_width_1_height_30_depth
+    name: OOBB plate 1 x 1 - 30 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_1_height_30_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 17724ef09480ec9663c025844aea233d2001464e12ddb73555ae582629b88163
+    objects:
+    - name: OOBB plate 1 x 1 - 30 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 11
+    part_id: oobb_part_plate_basic_1_width_1_height_36_depth
+    name: OOBB plate 1 x 1 - 36 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_1_height_36_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 75c0d33e4a744c8bed4e850b1d415d8b0d28a126638e864ad016646b8c0d7138
+    objects:
+    - name: OOBB plate 1 x 1 - 36 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 12
+    part_id: oobb_part_plate_basic_1_width_1_height_42_depth
+    name: OOBB plate 1 x 1 - 42 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_1_height_42_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - f0e49002bd12d4df8cb6633146da82758bb3eebf4919db83afc3c1088236dc11
+    objects:
+    - name: OOBB plate 1 x 1 - 42 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 13
+    part_id: oobb_part_plate_basic_1_width_1_height_45_depth
+    name: OOBB plate 1 x 1 - 45 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_1_height_45_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - ba00ddaf417974fc32e63b2106f9e54e68cc39c651fe4feb2a4e33e8207b9962
+    objects:
+    - name: OOBB plate 1 x 1 - 45 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 14
+    part_id: oobb_part_plate_basic_1_width_1_height_48_depth
+    name: OOBB plate 1 x 1 - 48 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_1_height_48_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 2472241a0999e6d81c45da7a44e28617a8c18794c39f1176fb6c8e7bc723313c
+    objects:
+    - name: OOBB plate 1 x 1 - 48 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 15
+    part_id: oobb_part_plate_basic_1_width_1_height_54_depth
+    name: OOBB plate 1 x 1 - 54 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_1_height_54_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - ac1cebc74176871ca957d503bad00ebdb8e334a814f065dc5004a831218897ae
+    objects:
+    - name: OOBB plate 1 x 1 - 54 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 16
+    part_id: oobb_part_plate_basic_1_width_1_height_60_depth
+    name: OOBB plate 1 x 1 - 60 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_1_height_60_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - c296bf6cd43ddf32a3d49ae947692da452d49ed7d15a268f107bd52e4ebaaabe
+    objects:
+    - name: OOBB plate 1 x 1 - 60 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 17
+    part_id: oobb_part_plate_basic_1_width_1_height_63_depth
+    name: OOBB plate 1 x 1 - 63 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_1_height_63_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 67d8a081c592271f4441ad1096a17927180f43382e2c5d7822c7b49ce9831ca1
+    objects:
+    - name: OOBB plate 1 x 1 - 63 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 18
+    part_id: oobb_part_plate_basic_1_width_1_height_70_depth
+    name: OOBB plate 1 x 1 - 70 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_1_height_70_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 500f2d8d08b54f8e44d9f3c835200f756e93c2991da22d487af5bf5fd922cbfb
+    objects:
+    - name: OOBB plate 1 x 1 - 70 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_3.3mf
+  sha256: a7fadb6d8b1dd47ff98a974ade7cb834997954c483790f1cbcb8fcc945312ea8
+  plates:
+  - plate: 1
+    catalogue_plate: 19
+    part_id: oobb_part_plate_basic_1_width_1_height_75_depth
+    name: OOBB plate 1 x 1 - 75 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_1_height_75_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 593c842dcf13b044f2e89fb765ce4b0c85cbe9d4b2059ef194887669124f9d92
+    objects:
+    - name: OOBB plate 1 x 1 - 75 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 20
+    part_id: oobb_part_plate_basic_1_width_2_height_3_depth
+    name: OOBB plate 1 x 2 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_2_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 53de18f24b253a42389651064d75671283fc35b6197598a0458b1d1ac82aa69f
+    objects:
+    - name: OOBB plate 1 x 2 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 21
+    part_id: oobb_part_plate_basic_1_width_2_height_6_depth
+    name: OOBB plate 1 x 2 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_2_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - e8fa839be9aa92de72caf591dd28c93296afb43eb78bf6d1edfe407d228e40e0
+    objects:
+    - name: OOBB plate 1 x 2 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 22
+    part_id: oobb_part_plate_basic_1_width_2_height_9_depth
+    name: OOBB plate 1 x 2 - 9 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_2_height_9_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - e1581e2f003947e5d6323956c64b2ce8bf6794ed48fbc85a607b20096c63a93b
+    objects:
+    - name: OOBB plate 1 x 2 - 9 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 23
+    part_id: oobb_part_plate_basic_1_width_2_height_12_depth
+    name: OOBB plate 1 x 2 - 12 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_2_height_12_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 18bdfcd1fe7b5e2f5ed3f779ba76bd3d3ec5ddb0c12a0473c4c4ed22b57934b8
+    objects:
+    - name: OOBB plate 1 x 2 - 12 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 24
+    part_id: oobb_part_plate_basic_1_width_2_height_15_depth
+    name: OOBB plate 1 x 2 - 15 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_2_height_15_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 06c5f883030e586375ce31f4a7d684696e962192a7f0eb6def7f0af5bf1029a0
+    objects:
+    - name: OOBB plate 1 x 2 - 15 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 25
+    part_id: oobb_part_plate_basic_1_width_3_height_3_depth
+    name: OOBB plate 1 x 3 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_3_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 17ad1efc1de833e9d9c1eff867db046c13c9511e244794fa17dbfa30c47b99a3
+    objects:
+    - name: OOBB plate 1 x 3 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 26
+    part_id: oobb_part_plate_basic_1_width_3_height_6_depth
+    name: OOBB plate 1 x 3 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_3_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - bbf3516192a0290d76aa2accb835d0fd849d1bd876472183c6de4bf763d2f897
+    objects:
+    - name: OOBB plate 1 x 3 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 27
+    part_id: oobb_part_plate_basic_1_width_3_height_9_depth
+    name: OOBB plate 1 x 3 - 9 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_3_height_9_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 037f2f8d0d6c49478a9841576352ab588d8fff743786e0aa39a9327a92279639
+    objects:
+    - name: OOBB plate 1 x 3 - 9 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_4.3mf
+  sha256: 7662f23df380ed8867022ffb4f12c876eb789a23552bc9f725471edaf71bba8b
+  plates:
+  - plate: 1
+    catalogue_plate: 28
+    part_id: oobb_part_plate_basic_1_width_3_height_12_depth
+    name: OOBB plate 1 x 3 - 12 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_3_height_12_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - af1f549c71a81de021fd3af1a1b545a6ad160381042baccbcf982dd5484aa69f
+    objects:
+    - name: OOBB plate 1 x 3 - 12 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 29
+    part_id: oobb_part_plate_basic_1_width_3_height_15_depth
+    name: OOBB plate 1 x 3 - 15 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_3_height_15_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 1b118796fcb287145a5414f2dc3e2716b6611e86273eca8ecb2842f9e38bf750
+    objects:
+    - name: OOBB plate 1 x 3 - 15 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 30
+    part_id: oobb_part_plate_basic_1_width_4_height_3_depth
+    name: OOBB plate 1 x 4 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_4_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 2f99c5edf9bcda54ffaaa6be3b36bfcdc13ba3e945e7fdb4d63d0733b89b795b
+    objects:
+    - name: OOBB plate 1 x 4 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 31
+    part_id: oobb_part_plate_basic_1_width_4_height_6_depth
+    name: OOBB plate 1 x 4 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_4_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - cd21c14a5d401d9c06035f6c73b4a4cda9111e65b0e5cf26f8b75c71dc8de29e
+    objects:
+    - name: OOBB plate 1 x 4 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 32
+    part_id: oobb_part_plate_basic_1_width_4_height_9_depth
+    name: OOBB plate 1 x 4 - 9 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_4_height_9_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - c941cb71b38636a11720c39af74daf7c1e484bb2bf4a9994fb5a98e5934be092
+    objects:
+    - name: OOBB plate 1 x 4 - 9 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 33
+    part_id: oobb_part_plate_basic_1_width_4_height_12_depth
+    name: OOBB plate 1 x 4 - 12 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_4_height_12_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 370cb75828ecbd05e6bc59cfd9ede3f39fcc5acab493af8586df5969dc6b0c7b
+    objects:
+    - name: OOBB plate 1 x 4 - 12 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 34
+    part_id: oobb_part_plate_basic_1_width_4_height_15_depth
+    name: OOBB plate 1 x 4 - 15 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_4_height_15_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - bb66a828dfb9192f9b1227358ca744ee6c73506d3769a28ac635f012a5278ab0
+    objects:
+    - name: OOBB plate 1 x 4 - 15 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 35
+    part_id: oobb_part_plate_basic_1_width_5_height_3_depth
+    name: OOBB plate 1 x 5 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_5_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - f6b1f4d8aa05e05b69cb3b8b7753f41efee3986888ce34813f3db7c860acab42
+    objects:
+    - name: OOBB plate 1 x 5 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 36
+    part_id: oobb_part_plate_basic_1_width_5_height_6_depth
+    name: OOBB plate 1 x 5 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_5_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - b56eb70cf6d19937418138a84874f2e279896dce21a942801225d00cfdb5c76c
+    objects:
+    - name: OOBB plate 1 x 5 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_5.3mf
+  sha256: 286c503d1ae5930bcb9c5e5bed87ab05f696039c56d7a1eff01368610cf90a32
+  plates:
+  - plate: 1
+    catalogue_plate: 37
+    part_id: oobb_part_plate_basic_1_width_5_height_9_depth
+    name: OOBB plate 1 x 5 - 9 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_5_height_9_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 8e0908b146db9b6208212a351bb3df5703c3e7e597433a5b1d14ddb354c19a8d
+    objects:
+    - name: OOBB plate 1 x 5 - 9 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 38
+    part_id: oobb_part_plate_basic_1_width_5_height_12_depth
+    name: OOBB plate 1 x 5 - 12 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_5_height_12_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - c4e42032f27f748339c56af0eae4f12b1528cdb6778bb878cf04c432602b79e7
+    objects:
+    - name: OOBB plate 1 x 5 - 12 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 39
+    part_id: oobb_part_plate_basic_1_width_5_height_15_depth
+    name: OOBB plate 1 x 5 - 15 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_5_height_15_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 0a1c5662448e3feb9bd38cceb2f828c56c42d6768a00b181a964dc4c6364a274
+    objects:
+    - name: OOBB plate 1 x 5 - 15 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 40
+    part_id: oobb_part_plate_basic_1_width_6_height_3_depth
+    name: OOBB plate 1 x 6 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_6_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - d4a766d705bcec3eac79d3ab33fe3c1e6f8c5ac7bf353587a1bb3f8d5dcdfdf4
+    objects:
+    - name: OOBB plate 1 x 6 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 41
+    part_id: oobb_part_plate_basic_1_width_6_height_6_depth
+    name: OOBB plate 1 x 6 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_6_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 283881a0c2999d81f501c20bcbd02c53b2c838dd5251c4bac9ee20469ba41138
+    objects:
+    - name: OOBB plate 1 x 6 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 42
+    part_id: oobb_part_plate_basic_1_width_6_height_9_depth
+    name: OOBB plate 1 x 6 - 9 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_6_height_9_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 00da6b017f3d3bd16e7be25c7f254edb579c49c66990e0e204b69a31447c1b4e
+    objects:
+    - name: OOBB plate 1 x 6 - 9 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 43
+    part_id: oobb_part_plate_basic_1_width_6_height_12_depth
+    name: OOBB plate 1 x 6 - 12 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_6_height_12_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - e603f66ff69a4f7a34d07951a8f6469f3a58ca1791d18ed10c2d3759bf4e7bf6
+    objects:
+    - name: OOBB plate 1 x 6 - 12 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 44
+    part_id: oobb_part_plate_basic_1_width_6_height_15_depth
+    name: OOBB plate 1 x 6 - 15 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_6_height_15_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - b953aec899ee2a3d524a7dd01d335aa3d13c02568c00acc9232efebb35c32c9b
+    objects:
+    - name: OOBB plate 1 x 6 - 15 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 45
+    part_id: oobb_part_plate_basic_1_width_7_height_3_depth
+    name: OOBB plate 1 x 7 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_7_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 76665f65a97282b7d2dfdb9d739b1cb6bbe239d1366e60f5b757c0e674f1297c
+    objects:
+    - name: OOBB plate 1 x 7 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_6.3mf
+  sha256: 403975918a49ae428cc6a659541baa3efbbbdd8646ab152c5bb4af11f8de13bf
+  plates:
+  - plate: 1
+    catalogue_plate: 46
+    part_id: oobb_part_plate_basic_1_width_7_height_6_depth
+    name: OOBB plate 1 x 7 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_7_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - cf958f7939c29b7330820f2f41630875608904c403e117ef901f55739dc328a6
+    objects:
+    - name: OOBB plate 1 x 7 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 47
+    part_id: oobb_part_plate_basic_1_width_7_height_9_depth
+    name: OOBB plate 1 x 7 - 9 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_7_height_9_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 7f09a4e90f6e5657a9b4b828bc7ca558c0fca5e1cfaa6ec5d9c322a154ab169a
+    objects:
+    - name: OOBB plate 1 x 7 - 9 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 48
+    part_id: oobb_part_plate_basic_1_width_7_height_12_depth
+    name: OOBB plate 1 x 7 - 12 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_7_height_12_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - f082831c659ea130b93b57e790be0d2429d431e662b4aa513e50bf3dfa45c1f1
+    objects:
+    - name: OOBB plate 1 x 7 - 12 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 49
+    part_id: oobb_part_plate_basic_1_width_7_height_15_depth
+    name: OOBB plate 1 x 7 - 15 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_7_height_15_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - cc2dfb2912eced3773528d6e9a0eac5f26820f8c8b418aab720beece9c3c8027
+    objects:
+    - name: OOBB plate 1 x 7 - 15 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 50
+    part_id: oobb_part_plate_basic_1_width_8_height_3_depth
+    name: OOBB plate 1 x 8 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_8_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - b60f5372923be1f72d295fa7bc98fc8296c4ac765dbf89eedc1d1631745d8f9a
+    objects:
+    - name: OOBB plate 1 x 8 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 51
+    part_id: oobb_part_plate_basic_1_width_8_height_6_depth
+    name: OOBB plate 1 x 8 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_8_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 707d4088b08bff8021d29b0c57dbfcdb0eb4ff3a3a8601ab2ae2132a1ceafbb4
+    objects:
+    - name: OOBB plate 1 x 8 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 52
+    part_id: oobb_part_plate_basic_1_width_8_height_9_depth
+    name: OOBB plate 1 x 8 - 9 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_8_height_9_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - a483f16cbcc7cfbd13babb7cf14265987fed01cc6f737add0e796ee7f62b7c43
+    objects:
+    - name: OOBB plate 1 x 8 - 9 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 53
+    part_id: oobb_part_plate_basic_1_width_8_height_12_depth
+    name: OOBB plate 1 x 8 - 12 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_8_height_12_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - d9c030af6497d0d4c4afe5e2af3289ad4e0abd115d7b0fa605c613ea469e971d
+    objects:
+    - name: OOBB plate 1 x 8 - 12 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 54
+    part_id: oobb_part_plate_basic_1_width_8_height_15_depth
+    name: OOBB plate 1 x 8 - 15 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_8_height_15_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 0cf2017fbaaff7ee36eb024f692685a7f8b9319af1fee9710305d38514815c62
+    objects:
+    - name: OOBB plate 1 x 8 - 15 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_7.3mf
+  sha256: 81a595b4b631e8498d933a9dc2b2fdada3b177f735d01a23dd66500a3d08898e
+  plates:
+  - plate: 1
+    catalogue_plate: 55
+    part_id: oobb_part_plate_basic_1_width_9_height_3_depth
+    name: OOBB plate 1 x 9 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_9_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - ffa5b96ba58edc23200b98777a7357e65dfbf844efe7601c4cce60c4478f8419
+    objects:
+    - name: OOBB plate 1 x 9 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 56
+    part_id: oobb_part_plate_basic_1_width_9_height_6_depth
+    name: OOBB plate 1 x 9 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_9_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 3ae1bf5b715590cc06b4aa4b5f5e7e6dcf27673674e4326f43554c132264dce6
+    objects:
+    - name: OOBB plate 1 x 9 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 57
+    part_id: oobb_part_plate_basic_1_width_9_height_9_depth
+    name: OOBB plate 1 x 9 - 9 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_9_height_9_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - d3fb3f7c2da869274bb030631e23ea92c9307a1ba437b89a1160da227cafcc40
+    objects:
+    - name: OOBB plate 1 x 9 - 9 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 58
+    part_id: oobb_part_plate_basic_1_width_9_height_12_depth
+    name: OOBB plate 1 x 9 - 12 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_9_height_12_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 1ebf9b4bd1658e30fa3499a2b0ecf094cfae36cb7784ac65b0ca35507400e003
+    objects:
+    - name: OOBB plate 1 x 9 - 12 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 59
+    part_id: oobb_part_plate_basic_1_width_9_height_15_depth
+    name: OOBB plate 1 x 9 - 15 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_9_height_15_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 366cb804115aef4266581d13de5ad88cc543b3481cdc10ce54969a63a8c7df26
+    objects:
+    - name: OOBB plate 1 x 9 - 15 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 60
+    part_id: oobb_part_plate_basic_1_width_10_height_3_depth
+    name: OOBB plate 1 x 10 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_10_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 07b7128168d6b174602e81cea14dd5a38afbd6427cb7764c7b6b597e683be11e
+    objects:
+    - name: OOBB plate 1 x 10 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 61
+    part_id: oobb_part_plate_basic_1_width_10_height_6_depth
+    name: OOBB plate 1 x 10 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_10_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - aa9ab3764fc02556728330a23e632f760700cf4878161c413d98fee0180035d3
+    objects:
+    - name: OOBB plate 1 x 10 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 62
+    part_id: oobb_part_plate_basic_1_width_10_height_9_depth
+    name: OOBB plate 1 x 10 - 9 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_10_height_9_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - ddf220b08bbe8c8ac8731889c11c61b4f61b62630ea141b5f8cf2f568fec5c4e
+    objects:
+    - name: OOBB plate 1 x 10 - 9 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 63
+    part_id: oobb_part_plate_basic_1_width_10_height_12_depth
+    name: OOBB plate 1 x 10 - 12 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_10_height_12_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 9192aa6102ec1916d0ac4738c661a61142690abbd31617bd8abe3bf34a2fcf13
+    objects:
+    - name: OOBB plate 1 x 10 - 12 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_8.3mf
+  sha256: 282ca05bea7e9664355a2077da87746f89125154091bcf54b29ed84a02e72b61
+  plates:
+  - plate: 1
+    catalogue_plate: 64
+    part_id: oobb_part_plate_basic_1_width_10_height_15_depth
+    name: OOBB plate 1 x 10 - 15 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_10_height_15_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 482210ee7de270040aae75e21f7731c2322c3053ae13ca73976ef586560706d2
+    objects:
+    - name: OOBB plate 1 x 10 - 15 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 65
+    part_id: oobb_part_plate_basic_1_width_11_height_3_depth
+    name: OOBB plate 1 x 11 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_11_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 6474ccbbb0a5f143cdb26656a0c7095177cb0665797fab72c1def8f4808eb1f7
+    objects:
+    - name: OOBB plate 1 x 11 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 66
+    part_id: oobb_part_plate_basic_1_width_11_height_6_depth
+    name: OOBB plate 1 x 11 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_11_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 87f505ddb2262d4e13a962cbc770e7fdcace462e74cd6c95ece76ae0931ddf57
+    objects:
+    - name: OOBB plate 1 x 11 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 67
+    part_id: oobb_part_plate_basic_1_width_11_height_9_depth
+    name: OOBB plate 1 x 11 - 9 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_11_height_9_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 175a0f797cb47ad82c1eb331cd6995a5ba84ac04cb6d3d6dfdab8bc2d0f23fb2
+    objects:
+    - name: OOBB plate 1 x 11 - 9 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 68
+    part_id: oobb_part_plate_basic_1_width_11_height_12_depth
+    name: OOBB plate 1 x 11 - 12 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_11_height_12_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 74e9cb8c8ec65b67d0ffa51d1d0bb6b01c4c1268fcef292ff0c70a56996c06a7
+    objects:
+    - name: OOBB plate 1 x 11 - 12 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 69
+    part_id: oobb_part_plate_basic_1_width_11_height_15_depth
+    name: OOBB plate 1 x 11 - 15 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_11_height_15_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 532ea49def546fcb291fc358bfc624f634a45ab41dd56b9aa31f1fa978723711
+    objects:
+    - name: OOBB plate 1 x 11 - 15 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 70
+    part_id: oobb_part_plate_basic_1_width_12_height_3_depth
+    name: OOBB plate 1 x 12 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_12_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 748e0c4d7bac54f91eb208248e12a5120b39b8358373517f173e52e8da016240
+    objects:
+    - name: OOBB plate 1 x 12 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 71
+    part_id: oobb_part_plate_basic_1_width_12_height_6_depth
+    name: OOBB plate 1 x 12 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_12_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 0fc96eb9a3842db6c5dc5f5a2286f92a6ba23fc37a2a2c46ae920d12af1016e4
+    objects:
+    - name: OOBB plate 1 x 12 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 72
+    part_id: oobb_part_plate_basic_1_width_12_height_9_depth
+    name: OOBB plate 1 x 12 - 9 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_12_height_9_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - ecd1dbb00e9e7f192d82e04d47875194a3fe4d002665168b15adabc49815c9e0
+    objects:
+    - name: OOBB plate 1 x 12 - 9 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_9.3mf
+  sha256: 29d19e990b887ac7ae19a97a6d455f2141b9cdc3cd175cfaa57a2d6d94270e9e
+  plates:
+  - plate: 1
+    catalogue_plate: 73
+    part_id: oobb_part_plate_basic_1_width_12_height_12_depth
+    name: OOBB plate 1 x 12 - 12 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_12_height_12_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 33d14d538742c8b41bc5844e91dbc4e4a6e63e6756233ad50fb988c27e9e40d4
+    objects:
+    - name: OOBB plate 1 x 12 - 12 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 74
+    part_id: oobb_part_plate_basic_1_width_12_height_15_depth
+    name: OOBB plate 1 x 12 - 15 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_12_height_15_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 6d4b795ad99c40a39c8782288fb67230805952ac63ad57bd0c44af003e84ae56
+    objects:
+    - name: OOBB plate 1 x 12 - 15 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 75
+    part_id: oobb_part_plate_basic_1_width_13_height_3_depth
+    name: OOBB plate 1 x 13 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_13_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 1ccb3865c72f20a85f6ab7291c54ab638fd13314ecf4258d5c31d9df79656949
+    objects:
+    - name: OOBB plate 1 x 13 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 76
+    part_id: oobb_part_plate_basic_1_width_13_height_6_depth
+    name: OOBB plate 1 x 13 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_13_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - fee623ff252a465b87073c61ad70aeba30f622d148405f96f51c1285ff61e939
+    objects:
+    - name: OOBB plate 1 x 13 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 77
+    part_id: oobb_part_plate_basic_1_width_13_height_9_depth
+    name: OOBB plate 1 x 13 - 9 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_13_height_9_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - c1ce1e6e66174a35d197f0bfa6694d9862cf27559dae281c6b8378fcd260c843
+    objects:
+    - name: OOBB plate 1 x 13 - 9 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 78
+    part_id: oobb_part_plate_basic_1_width_13_height_12_depth
+    name: OOBB plate 1 x 13 - 12 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_13_height_12_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 1a346187fb09a0be411c1a1ee5484b2c534f5e0f9bc5c20de069f42274f336df
+    objects:
+    - name: OOBB plate 1 x 13 - 12 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 79
+    part_id: oobb_part_plate_basic_1_width_13_height_15_depth
+    name: OOBB plate 1 x 13 - 15 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_13_height_15_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 1c93d1b9588fa55a9f7c8b6d540777c8470c7817c7f7958ebb1df3c9fc277c53
+    objects:
+    - name: OOBB plate 1 x 13 - 15 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 80
+    part_id: oobb_part_plate_basic_1_width_14_height_3_depth
+    name: OOBB plate 1 x 14 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_14_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 7e6379f8dc236ed3a0d595f8581a74a399d27cc0180ad7e7e2d78ddf617edcc2
+    objects:
+    - name: OOBB plate 1 x 14 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 81
+    part_id: oobb_part_plate_basic_1_width_14_height_6_depth
+    name: OOBB plate 1 x 14 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_14_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - b77dc2227b1f45dc8b08a2698cc22abf0b46242e840f81250f57c539c0c98807
+    objects:
+    - name: OOBB plate 1 x 14 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_10.3mf
+  sha256: 00e65979762191f2d7e359c63563d21bb02683307b85af9abdf673c786c361ff
+  plates:
+  - plate: 1
+    catalogue_plate: 82
+    part_id: oobb_part_plate_basic_1_width_14_height_9_depth
+    name: OOBB plate 1 x 14 - 9 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_14_height_9_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 0670fa93e0c94469e4490e45d676abcdc46fb988190ae99a0f169d9c69ec3d38
+    objects:
+    - name: OOBB plate 1 x 14 - 9 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 83
+    part_id: oobb_part_plate_basic_1_width_14_height_12_depth
+    name: OOBB plate 1 x 14 - 12 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_14_height_12_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 74788f0662b099a8c724caa7dcebcd540944433fda2b9ce8568a89de7801f0c7
+    objects:
+    - name: OOBB plate 1 x 14 - 12 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 84
+    part_id: oobb_part_plate_basic_1_width_14_height_15_depth
+    name: OOBB plate 1 x 14 - 15 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_14_height_15_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - a474e18383fa75f4b307891db701c6ae9e6f68ef512cf769501986f662846208
+    objects:
+    - name: OOBB plate 1 x 14 - 15 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 85
+    part_id: oobb_part_plate_basic_1_width_15_height_3_depth
+    name: OOBB plate 1 x 15 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_15_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - add5b4f3ab7614ec2b1d0e03c5053a9524249477693441a9c85bf4f0b2cac7be
+    objects:
+    - name: OOBB plate 1 x 15 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 86
+    part_id: oobb_part_plate_basic_1_width_15_height_6_depth
+    name: OOBB plate 1 x 15 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_15_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 6d9a01ce1c868c311f3c53b0e282966813f2ca287560c1b8b9835c9e75564c9e
+    objects:
+    - name: OOBB plate 1 x 15 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 87
+    part_id: oobb_part_plate_basic_1_width_15_height_9_depth
+    name: OOBB plate 1 x 15 - 9 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_15_height_9_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 46f392322010d28d8d272acfea66d477753fab6659dd8095b8f034a3df7ecb04
+    objects:
+    - name: OOBB plate 1 x 15 - 9 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 88
+    part_id: oobb_part_plate_basic_1_width_15_height_12_depth
+    name: OOBB plate 1 x 15 - 12 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_15_height_12_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - c904ec50fb249e5062f4d201dceb38b85c14ae944f545ea46195ded26f9767c6
+    objects:
+    - name: OOBB plate 1 x 15 - 12 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 89
+    part_id: oobb_part_plate_basic_1_width_15_height_15_depth
+    name: OOBB plate 1 x 15 - 15 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_15_height_15_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 689ae600a57953ec5523d75976a15ce96c3039b80b13e7d749a3f29d4541faae
+    objects:
+    - name: OOBB plate 1 x 15 - 15 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 90
+    part_id: oobb_part_plate_basic_2_width_2_height_3_depth
+    name: OOBB plate 2 x 2 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_2_width_2_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 8e823189ec6cede9fb0bc9ff3446be8f9dd2f68439949f766241f321d47855e9
+    objects:
+    - name: OOBB plate 2 x 2 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_11.3mf
+  sha256: 406a3e526d5d0bab12e1535759bbea80b598c988ed389ba4233d8c3157eb8a4b
+  plates:
+  - plate: 1
+    catalogue_plate: 91
+    part_id: oobb_part_plate_basic_2_width_2_height_6_depth
+    name: OOBB plate 2 x 2 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_2_width_2_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - fb1684bc56b4b2179fffaf2523a52a9dd044b6e4e0c90ed6307d0209e7107536
+    objects:
+    - name: OOBB plate 2 x 2 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 92
+    part_id: oobb_part_plate_basic_2_width_3_height_3_depth
+    name: OOBB plate 2 x 3 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_2_width_3_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - c2800f0d3cf314aa8f9ba283cecc126a9bd83af97d399ab7c6c271d8bbe40e9b
+    objects:
+    - name: OOBB plate 2 x 3 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 93
+    part_id: oobb_part_plate_basic_2_width_3_height_6_depth
+    name: OOBB plate 2 x 3 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_2_width_3_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 271ea67a0ab121f73a16050323fc7b6b18423191a0394dcd7728b692b3ec079f
+    objects:
+    - name: OOBB plate 2 x 3 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 94
+    part_id: oobb_part_plate_basic_2_width_4_height_3_depth
+    name: OOBB plate 2 x 4 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_2_width_4_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 773ea6f9fb26d7958eceba3faea9c068213d2582c2c9d95b86de10d997ef20da
+    objects:
+    - name: OOBB plate 2 x 4 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 95
+    part_id: oobb_part_plate_basic_2_width_4_height_6_depth
+    name: OOBB plate 2 x 4 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_2_width_4_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - a5bbbb22425cb634ef589859068ad4ce3283e81130f140e6a28dbca122b2352b
+    objects:
+    - name: OOBB plate 2 x 4 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 96
+    part_id: oobb_part_plate_basic_2_width_5_height_3_depth
+    name: OOBB plate 2 x 5 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_2_width_5_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 5941b89406723385c8bbbbcd6017c6cfd59f516131c6831ff590b71909bb337f
+    objects:
+    - name: OOBB plate 2 x 5 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 97
+    part_id: oobb_part_plate_basic_2_width_5_height_6_depth
+    name: OOBB plate 2 x 5 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_2_width_5_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - c162c8d09aa05ec6b45c128f8bd657dc8b535d37294c6bc83ad2ccdf0f9e5518
+    objects:
+    - name: OOBB plate 2 x 5 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 98
+    part_id: oobb_part_plate_basic_2_width_6_height_3_depth
+    name: OOBB plate 2 x 6 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_2_width_6_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 8c1807aee91fed0edce2a05614de81e389e9d416d8cb18c4bbe288836264d727
+    objects:
+    - name: OOBB plate 2 x 6 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 99
+    part_id: oobb_part_plate_basic_2_width_6_height_6_depth
+    name: OOBB plate 2 x 6 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_2_width_6_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 8452e9fd8433e253af55963f235406df7484529f7cec30277b51eeb6f912372f
+    objects:
+    - name: OOBB plate 2 x 6 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_12.3mf
+  sha256: 045f23c82fd6dc6fd337d63f1a3544776a2ea8867d308a087bbc0e9c8e162ec2
+  plates:
+  - plate: 1
+    catalogue_plate: 100
+    part_id: oobb_part_plate_basic_2_width_7_height_3_depth
+    name: OOBB plate 2 x 7 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_2_width_7_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 2c6d8dd031363bb1cce3e05ecd7d579cea0b6a7f43f89a0f5fe71bfd646d44ca
+    objects:
+    - name: OOBB plate 2 x 7 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 101
+    part_id: oobb_part_plate_basic_2_width_7_height_6_depth
+    name: OOBB plate 2 x 7 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_2_width_7_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 59016a9abc73bad99c2239b833e571bd52b3b7a08b7ed8d4717c7013e57fe524
+    objects:
+    - name: OOBB plate 2 x 7 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 102
+    part_id: oobb_part_plate_basic_2_width_8_height_3_depth
+    name: OOBB plate 2 x 8 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_2_width_8_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - bec36275e60bd7b6605b474ed64e8e0ff7eb99f2401bb5212d871fa3063a9e47
+    objects:
+    - name: OOBB plate 2 x 8 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 103
+    part_id: oobb_part_plate_basic_2_width_8_height_6_depth
+    name: OOBB plate 2 x 8 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_2_width_8_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 247d0f198b502152196035c386bfe9032dffff0917c04c876850bb1e7baf5ff0
+    objects:
+    - name: OOBB plate 2 x 8 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 104
+    part_id: oobb_part_plate_basic_2_width_9_height_3_depth
+    name: OOBB plate 2 x 9 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_2_width_9_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 7ef33e5bc40a303f0f6d69724805f409eb914376cca5676767898ad66277c144
+    objects:
+    - name: OOBB plate 2 x 9 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 105
+    part_id: oobb_part_plate_basic_2_width_9_height_6_depth
+    name: OOBB plate 2 x 9 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_2_width_9_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 539a0910e37f6dcf8e2034fa16ddb758208748561a1ad65777473c71e333e6e3
+    objects:
+    - name: OOBB plate 2 x 9 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 106
+    part_id: oobb_part_plate_basic_2_width_10_height_3_depth
+    name: OOBB plate 2 x 10 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_2_width_10_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - a2d212aa01a88a1ef92a81f3681054cfc77d72ce4c8207b23f017ae1e7ec3483
+    objects:
+    - name: OOBB plate 2 x 10 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 107
+    part_id: oobb_part_plate_basic_2_width_10_height_6_depth
+    name: OOBB plate 2 x 10 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_2_width_10_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 90cf15cb0df8f97ded71e8ced9158364d5801bf7125d62b5cce599d42ca2fd9b
+    objects:
+    - name: OOBB plate 2 x 10 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 108
+    part_id: oobb_part_plate_basic_3_width_3_height_3_depth
+    name: OOBB plate 3 x 3 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_3_width_3_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 6ec3bfed21169cfc3bc9ef35ac286faf20cceee8bf5fd8ad85d4f4eb8b6487d2
+    objects:
+    - name: OOBB plate 3 x 3 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_13.3mf
+  sha256: 82fcfbd8e03129097cea30ac513defe3ab715f0285d8f7e97a5846971457148e
+  plates:
+  - plate: 1
+    catalogue_plate: 109
+    part_id: oobb_part_plate_basic_3_width_3_height_6_depth
+    name: OOBB plate 3 x 3 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_3_width_3_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 90383b67dd4fd0c70928259e378cd3d14035ab0204bee6aeb63f1110689902a5
+    objects:
+    - name: OOBB plate 3 x 3 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 110
+    part_id: oobb_part_plate_basic_3_width_4_height_3_depth
+    name: OOBB plate 3 x 4 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_3_width_4_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 9651d0f10d9b3b12be372e1ee588f50a0e7d65465d0a53045588de89b416c2ac
+    objects:
+    - name: OOBB plate 3 x 4 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 111
+    part_id: oobb_part_plate_basic_3_width_4_height_6_depth
+    name: OOBB plate 3 x 4 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_3_width_4_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 97c7ebd816c33937a8e1c6d83c0109841a11581af5c02c074ec5b291fc915d82
+    objects:
+    - name: OOBB plate 3 x 4 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 112
+    part_id: oobb_part_plate_basic_3_width_5_height_3_depth
+    name: OOBB plate 3 x 5 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_3_width_5_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - baf434a582400cc7034f9671641fb1a34589403e2e924cf80063c0f135dad156
+    objects:
+    - name: OOBB plate 3 x 5 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 113
+    part_id: oobb_part_plate_basic_3_width_5_height_6_depth
+    name: OOBB plate 3 x 5 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_3_width_5_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 49021284408287068c9130dc4459e5ab99647fe437db464179b2832f10eecf65
+    objects:
+    - name: OOBB plate 3 x 5 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 114
+    part_id: oobb_part_plate_basic_3_width_6_height_3_depth
+    name: OOBB plate 3 x 6 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_3_width_6_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 5e9365dd8bf4b67d4e09e4988f686c671aa0f67b057ee94a090c11e79b781bf5
+    objects:
+    - name: OOBB plate 3 x 6 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 115
+    part_id: oobb_part_plate_basic_3_width_6_height_6_depth
+    name: OOBB plate 3 x 6 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_3_width_6_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 9751c31de65b47950facd638a1f26574dcd6a2fd2ae2b53528a27a7284dfff7f
+    objects:
+    - name: OOBB plate 3 x 6 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 116
+    part_id: oobb_part_plate_basic_3_width_7_height_3_depth
+    name: OOBB plate 3 x 7 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_3_width_7_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - d4c9e247786eb1eaad88971587dbf7c90d075a46cca2e62629d4479e813d4da2
+    objects:
+    - name: OOBB plate 3 x 7 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 117
+    part_id: oobb_part_plate_basic_3_width_7_height_6_depth
+    name: OOBB plate 3 x 7 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_3_width_7_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 59d8d356f5d6465a353c9494b58891114573baccfae2653b49c55b9f38a27eea
+    objects:
+    - name: OOBB plate 3 x 7 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_14.3mf
+  sha256: 3992dbe6e82aa5cfcfa97464d3552a944e493de5c7c038d74292331f1dfdc317
+  plates:
+  - plate: 1
+    catalogue_plate: 118
+    part_id: oobb_part_plate_basic_3_width_8_height_3_depth
+    name: OOBB plate 3 x 8 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_3_width_8_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 19d7b787f4e1af71d890cb7a810939cb6c1db16c5b4aebe34121a4f7cf727099
+    objects:
+    - name: OOBB plate 3 x 8 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 119
+    part_id: oobb_part_plate_basic_3_width_8_height_6_depth
+    name: OOBB plate 3 x 8 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_3_width_8_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 675e54dbce3a9a5241f4f7a0c9889ac6ce6c877f9f0c96a80031453ebcb3a70e
+    objects:
+    - name: OOBB plate 3 x 8 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 120
+    part_id: oobb_part_plate_basic_3_width_9_height_3_depth
+    name: OOBB plate 3 x 9 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_3_width_9_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 84293c393480f4b61e804a42b1fd52f4a19248efb6c51951211154477d3125b8
+    objects:
+    - name: OOBB plate 3 x 9 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 121
+    part_id: oobb_part_plate_basic_3_width_9_height_6_depth
+    name: OOBB plate 3 x 9 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_3_width_9_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - a34a8a6d73a727875b5fcb2c977c8886e572f312a97bf4d82ba40debfe3d6ad9
+    objects:
+    - name: OOBB plate 3 x 9 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 122
+    part_id: oobb_part_plate_basic_3_width_10_height_3_depth
+    name: OOBB plate 3 x 10 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_3_width_10_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - ff5d3c94186235c7513a1b7938d2dee38edf8f0513528a9cc4fca564a2833a21
+    objects:
+    - name: OOBB plate 3 x 10 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 123
+    part_id: oobb_part_plate_basic_3_width_10_height_6_depth
+    name: OOBB plate 3 x 10 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_3_width_10_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - d402a9ca565b887f460d6033052de3dda5e977ad2634add049e6fd61842a6d5a
+    objects:
+    - name: OOBB plate 3 x 10 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 124
+    part_id: oobb_part_plate_basic_4_width_4_height_3_depth
+    name: OOBB plate 4 x 4 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_4_width_4_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - fb3ec72c810926ba275f7f71670343aa579cb3b1faebddbb62199903c04132c3
+    objects:
+    - name: OOBB plate 4 x 4 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 125
+    part_id: oobb_part_plate_basic_4_width_4_height_6_depth
+    name: OOBB plate 4 x 4 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_4_width_4_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 75bbbae49aeb850f1eecbc0afd096d77a0ca0d07fb2eb6b8a8ce956fad61cae3
+    objects:
+    - name: OOBB plate 4 x 4 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 126
+    part_id: oobb_part_plate_basic_4_width_5_height_3_depth
+    name: OOBB plate 4 x 5 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_4_width_5_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 9adbe1bab265d4f5ddbe4d3bc01772b751e9012fafb4563c6bfb453e9811ff87
+    objects:
+    - name: OOBB plate 4 x 5 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_15.3mf
+  sha256: 81d6f79eb0256c990ac0cf970c67972280c849d78162d4fd1de9d09426c594b5
+  plates:
+  - plate: 1
+    catalogue_plate: 127
+    part_id: oobb_part_plate_basic_4_width_5_height_6_depth
+    name: OOBB plate 4 x 5 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_4_width_5_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - f3cb56ddae07fd81b6bd070b025947c1885f9f72c90b76e29151c1f4fc211113
+    objects:
+    - name: OOBB plate 4 x 5 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 128
+    part_id: oobb_part_plate_basic_4_width_6_height_3_depth
+    name: OOBB plate 4 x 6 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_4_width_6_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - d971f1cb0350e761f291845d05aee585e74c30a6ca6ed7ee87b57b93a07ddb2f
+    objects:
+    - name: OOBB plate 4 x 6 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 129
+    part_id: oobb_part_plate_basic_4_width_6_height_6_depth
+    name: OOBB plate 4 x 6 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_4_width_6_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - b325d43c8d2c6b8b1fc3c8daea037eef8ba2b1cadc7ff19fe3136ccdb83ed400
+    objects:
+    - name: OOBB plate 4 x 6 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 130
+    part_id: oobb_part_plate_basic_4_width_7_height_3_depth
+    name: OOBB plate 4 x 7 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_4_width_7_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - caae62eb4ae7c964a47f90a00f195c3b232ca52b6bd291ac848f98bdbbe208d4
+    objects:
+    - name: OOBB plate 4 x 7 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 131
+    part_id: oobb_part_plate_basic_4_width_7_height_6_depth
+    name: OOBB plate 4 x 7 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_4_width_7_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 2b5440e92f66730a06f106a657738c5c4a49718495264164b7d58b509c5426cb
+    objects:
+    - name: OOBB plate 4 x 7 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 132
+    part_id: oobb_part_plate_basic_4_width_8_height_3_depth
+    name: OOBB plate 4 x 8 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_4_width_8_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - c37afe65cbbb73094ded897769df326a959e95461a2c94de85f3fa182fa95759
+    objects:
+    - name: OOBB plate 4 x 8 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 133
+    part_id: oobb_part_plate_basic_4_width_8_height_6_depth
+    name: OOBB plate 4 x 8 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_4_width_8_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 0b03ae7e5d159afa30e15ebc8ec28d5373576cb9322bd8c7af8a522cdd841e92
+    objects:
+    - name: OOBB plate 4 x 8 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 134
+    part_id: oobb_part_plate_basic_4_width_9_height_3_depth
+    name: OOBB plate 4 x 9 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_4_width_9_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 0dc3bea19b651abef0b45639c1b6ac9d98bb68563cd47ade86ab81260e5a5613
+    objects:
+    - name: OOBB plate 4 x 9 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 135
+    part_id: oobb_part_plate_basic_4_width_9_height_6_depth
+    name: OOBB plate 4 x 9 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_4_width_9_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 633fe5750ed78915c9bb8b790162712c8ca10c27393ec257ac9f80e7366a0a88
+    objects:
+    - name: OOBB plate 4 x 9 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_16.3mf
+  sha256: 87569b86efdc596d3bf5173bd95a60204d718d9b10562c38920302400e3746d7
+  plates:
+  - plate: 1
+    catalogue_plate: 136
+    part_id: oobb_part_plate_basic_4_width_10_height_3_depth
+    name: OOBB plate 4 x 10 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_4_width_10_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 729f1fc7305f3aa1ce3f3b2db6b351829cfa3d0864dd80b033bfa1533c6b42aa
+    objects:
+    - name: OOBB plate 4 x 10 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 137
+    part_id: oobb_part_plate_basic_4_width_10_height_6_depth
+    name: OOBB plate 4 x 10 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_4_width_10_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 797825625b6b5d0056f27af7a15b113b3326b6a23e59156ba95a2dafe90e29af
+    objects:
+    - name: OOBB plate 4 x 10 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 138
+    part_id: oobb_part_plate_basic_5_width_5_height_3_depth
+    name: OOBB plate 5 x 5 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_5_width_5_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 23c29320ede80ace981964276ccc9416b58a5d634df8d1bfe70332bc7c37ccb1
+    objects:
+    - name: OOBB plate 5 x 5 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 139
+    part_id: oobb_part_plate_basic_5_width_5_height_6_depth
+    name: OOBB plate 5 x 5 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_5_width_5_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 46477f6efa9076096504e80d2d8db6174d26d60b42f17ec81ae8ffdbd6b2fe72
+    objects:
+    - name: OOBB plate 5 x 5 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 140
+    part_id: oobb_part_plate_basic_5_width_6_height_3_depth
+    name: OOBB plate 5 x 6 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_5_width_6_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 8bf00fb4f1bec0150b012e0acb68794dedeed6d155d3c6f9fe5cf0a2e4af210a
+    objects:
+    - name: OOBB plate 5 x 6 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 141
+    part_id: oobb_part_plate_basic_5_width_6_height_6_depth
+    name: OOBB plate 5 x 6 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_5_width_6_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 2f3bfa0e9f4ca14f48a4987bc7566e10db0ea8b762eeb03c3b6f6cce69e84f21
+    objects:
+    - name: OOBB plate 5 x 6 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 142
+    part_id: oobb_part_plate_basic_5_width_7_height_3_depth
+    name: OOBB plate 5 x 7 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_5_width_7_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 21faf3a5f35ddb15d017c6227031dfc45604ab86dc0d2a1e1bfc03ecf73b9b05
+    objects:
+    - name: OOBB plate 5 x 7 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 143
+    part_id: oobb_part_plate_basic_5_width_7_height_6_depth
+    name: OOBB plate 5 x 7 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_5_width_7_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - bfa8c5c4e825158acdb67120443f404b0d48cc25d401e5b380e7f3d8ce1f9387
+    objects:
+    - name: OOBB plate 5 x 7 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 144
+    part_id: oobb_part_plate_basic_5_width_8_height_3_depth
+    name: OOBB plate 5 x 8 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_5_width_8_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 373bdcc2cc6ec40108d22c32a50a5d88b6edafed90d7cb9757534452aa2474e1
+    objects:
+    - name: OOBB plate 5 x 8 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_17.3mf
+  sha256: 7afbe6024ed740a909d12241d58a4e35330013520c92aadb56a91a195d97f363
+  plates:
+  - plate: 1
+    catalogue_plate: 145
+    part_id: oobb_part_plate_basic_5_width_8_height_6_depth
+    name: OOBB plate 5 x 8 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_5_width_8_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 310d8345ab8dc4dd523b7911b6856fec7072dd39dd642cd36aaa027bd4746ef7
+    objects:
+    - name: OOBB plate 5 x 8 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 146
+    part_id: oobb_part_plate_basic_5_width_9_height_3_depth
+    name: OOBB plate 5 x 9 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_5_width_9_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 27ee1b2584c22312335df4e2ba1056a117233e316dfc066c5c99ae6eb99fd512
+    objects:
+    - name: OOBB plate 5 x 9 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 147
+    part_id: oobb_part_plate_basic_5_width_9_height_6_depth
+    name: OOBB plate 5 x 9 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_5_width_9_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - b98dd035251db69c2447e4101bc1e93d93e4fc2d52475852486a42e79e3cea03
+    objects:
+    - name: OOBB plate 5 x 9 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 148
+    part_id: oobb_part_plate_basic_5_width_10_height_3_depth
+    name: OOBB plate 5 x 10 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_5_width_10_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 5f3ce25d7112029be8e0e02232f6c1b8a35b63221739c174f3cd63640dee6997
+    objects:
+    - name: OOBB plate 5 x 10 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 149
+    part_id: oobb_part_plate_basic_5_width_10_height_6_depth
+    name: OOBB plate 5 x 10 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_5_width_10_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 2e4c8390dcba2bd6eed5e8510bdfa16f412e4bab8b9a41060264506d21d1303f
+    objects:
+    - name: OOBB plate 5 x 10 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 150
+    part_id: oobb_part_plate_basic_6_width_6_height_3_depth
+    name: OOBB plate 6 x 6 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_6_width_6_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 60f9eac47717f1cc4b1708dc94a9c9d25087f5e3492be151cfd58b396882b031
+    objects:
+    - name: OOBB plate 6 x 6 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 151
+    part_id: oobb_part_plate_basic_6_width_6_height_6_depth
+    name: OOBB plate 6 x 6 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_6_width_6_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 70a2f5da6b378e325a3284cb678d67701673be282f0b36a0707c6037c94f897d
+    objects:
+    - name: OOBB plate 6 x 6 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 152
+    part_id: oobb_part_plate_basic_6_width_7_height_3_depth
+    name: OOBB plate 6 x 7 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_6_width_7_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - b6b30fa06fa7d6f3741e23a2d205a7380a4ddcc7dc6926d25018fe5d925746db
+    objects:
+    - name: OOBB plate 6 x 7 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 153
+    part_id: oobb_part_plate_basic_6_width_7_height_6_depth
+    name: OOBB plate 6 x 7 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_6_width_7_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 43ad528a31a7668fbdd2e64b3a049b2d58d5e133f29a8ec247be330a74a8b02e
+    objects:
+    - name: OOBB plate 6 x 7 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_18.3mf
+  sha256: 460d749aa07fb1eff3ad6ee512b02927c8580f2167b953a8538d785935443d2f
+  plates:
+  - plate: 1
+    catalogue_plate: 154
+    part_id: oobb_part_plate_basic_6_width_8_height_3_depth
+    name: OOBB plate 6 x 8 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_6_width_8_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 906432676e84f7ab168145926ac6ccf62c6e3ae84c1f8882a27826f97e522ece
+    objects:
+    - name: OOBB plate 6 x 8 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 155
+    part_id: oobb_part_plate_basic_6_width_8_height_6_depth
+    name: OOBB plate 6 x 8 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_6_width_8_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 4419d9a91c3c3b73a8a0e415820163acd2fe75c42e4ea4261c8d1b4ab603955f
+    objects:
+    - name: OOBB plate 6 x 8 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 156
+    part_id: oobb_part_plate_basic_6_width_9_height_3_depth
+    name: OOBB plate 6 x 9 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_6_width_9_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 1011ddc3fa19b5921fbe80d788364a498ad0c88d7ff4fe356469e1337b6858c5
+    objects:
+    - name: OOBB plate 6 x 9 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 157
+    part_id: oobb_part_plate_basic_6_width_9_height_6_depth
+    name: OOBB plate 6 x 9 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_6_width_9_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - fdb1be3194eaf71d2f006141fa5951d286c66e66d5f6156f0f4fe20ca6445bcb
+    objects:
+    - name: OOBB plate 6 x 9 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 158
+    part_id: oobb_part_plate_basic_6_width_10_height_3_depth
+    name: OOBB plate 6 x 10 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_6_width_10_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - ff58dc5fd0dcfd3ded3fae2109bc1abd315fdf1fd2bc0857e785556a2f96d8e1
+    objects:
+    - name: OOBB plate 6 x 10 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 159
+    part_id: oobb_part_plate_basic_6_width_10_height_6_depth
+    name: OOBB plate 6 x 10 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_6_width_10_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - cf2232bbfd9e0e062c8c13d666a20cc965a4c8784bb4ce91971434de31ece4ed
+    objects:
+    - name: OOBB plate 6 x 10 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 160
+    part_id: oobb_part_plate_basic_7_width_7_height_3_depth
+    name: OOBB plate 7 x 7 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_7_width_7_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 12bf2268daa40ebfc233edf416d50855382a2363275fad18a151131f89fa9bce
+    objects:
+    - name: OOBB plate 7 x 7 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 161
+    part_id: oobb_part_plate_basic_7_width_7_height_6_depth
+    name: OOBB plate 7 x 7 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_7_width_7_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 72a493e8b63bafd0f3f8f3e0029744e931628fa5e7554d6986665016a196f7ca
+    objects:
+    - name: OOBB plate 7 x 7 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 162
+    part_id: oobb_part_plate_basic_7_width_8_height_3_depth
+    name: OOBB plate 7 x 8 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_7_width_8_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 57c17a66d92cdceee981ad632e66213c48d3660facfeaa34ebdfad716cb173e1
+    objects:
+    - name: OOBB plate 7 x 8 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_19.3mf
+  sha256: adbeb49fe0e04494cae7d70a7529c55e017b81026e5792e3e028aa2cfc6a6079
+  plates:
+  - plate: 1
+    catalogue_plate: 163
+    part_id: oobb_part_plate_basic_7_width_8_height_6_depth
+    name: OOBB plate 7 x 8 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_7_width_8_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - eb70b0befcf3a983f055cd4064b9694efca4c8225032100666a1c6d7d3411ac3
+    objects:
+    - name: OOBB plate 7 x 8 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 164
+    part_id: oobb_part_plate_basic_7_width_9_height_3_depth
+    name: OOBB plate 7 x 9 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_7_width_9_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 8a044f2bab47e52aa40dcf2abd2a8a20ec01c0438ee4127295bcc75b3ea32846
+    objects:
+    - name: OOBB plate 7 x 9 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 165
+    part_id: oobb_part_plate_basic_7_width_9_height_6_depth
+    name: OOBB plate 7 x 9 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_7_width_9_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 5b9dc98ca068d89e98d347ed028687239513a368dd35d54382a782cbdb67bbe5
+    objects:
+    - name: OOBB plate 7 x 9 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 166
+    part_id: oobb_part_plate_basic_7_width_10_height_3_depth
+    name: OOBB plate 7 x 10 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_7_width_10_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 93f8b31b3a1320d3e306c181e218dbc42980cd2e99c819ed975a05c39e61653a
+    objects:
+    - name: OOBB plate 7 x 10 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 167
+    part_id: oobb_part_plate_basic_7_width_10_height_6_depth
+    name: OOBB plate 7 x 10 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_7_width_10_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - e0c78e9ae76ea69edc367d4717de20d5e82533bfc63bd78da0e8f24cfa23f49b
+    objects:
+    - name: OOBB plate 7 x 10 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 168
+    part_id: oobb_part_plate_basic_8_width_8_height_3_depth
+    name: OOBB plate 8 x 8 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_8_width_8_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - a6a368d3577a14a77a53b0e36f62857a87205430b7aa48b9c2d41206249b5d57
+    objects:
+    - name: OOBB plate 8 x 8 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 169
+    part_id: oobb_part_plate_basic_8_width_8_height_6_depth
+    name: OOBB plate 8 x 8 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_8_width_8_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - d62654a6d709c07dd5d4440f669952da711894877b6c88f144ddb25b27b7e2f8
+    objects:
+    - name: OOBB plate 8 x 8 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 170
+    part_id: oobb_part_plate_basic_8_width_9_height_3_depth
+    name: OOBB plate 8 x 9 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_8_width_9_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - b243d16f151e70989ca470be0f1e6d749ed81ed02934d51e12febef1267fb64a
+    objects:
+    - name: OOBB plate 8 x 9 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 171
+    part_id: oobb_part_plate_basic_8_width_9_height_6_depth
+    name: OOBB plate 8 x 9 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_8_width_9_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 8935b1fd7b6f59448f93c071d2f8369ccf5df98ced963af3b6310e5286360d83
+    objects:
+    - name: OOBB plate 8 x 9 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_20.3mf
+  sha256: 15fac166c3a4cad7e461e3a1a3d038bfc41b7c240d24c300b7828bff5dfd5d21
+  plates:
+  - plate: 1
+    catalogue_plate: 172
+    part_id: oobb_part_plate_basic_8_width_10_height_3_depth
+    name: OOBB plate 8 x 10 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_8_width_10_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 0183a50cedf1bf05e451fe20f8fbe0dd31155857e26122221978edeafea8b4be
+    objects:
+    - name: OOBB plate 8 x 10 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 173
+    part_id: oobb_part_plate_basic_8_width_10_height_6_depth
+    name: OOBB plate 8 x 10 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_8_width_10_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - afa7cbd4427ec42abdd94f1a5c8f52707e76d248efd02af07b39d8b54faa947a
+    objects:
+    - name: OOBB plate 8 x 10 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 174
+    part_id: oobb_part_plate_basic_9_width_9_height_3_depth
+    name: OOBB plate 9 x 9 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_9_width_9_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 76664f52b6abe09e90b192cfa9663da1e6fa398b259380b52ddb34ebdce1ae13
+    objects:
+    - name: OOBB plate 9 x 9 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 175
+    part_id: oobb_part_plate_basic_9_width_9_height_6_depth
+    name: OOBB plate 9 x 9 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_9_width_9_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - a5bc9c3d85f5254ac918459b36667c1299b20f536f775fe07e5354ec4d5559da
+    objects:
+    - name: OOBB plate 9 x 9 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 176
+    part_id: oobb_part_plate_basic_9_width_10_height_3_depth
+    name: OOBB plate 9 x 10 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_9_width_10_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 33bb80bf042f9ac6c1cf170ce4d5b7b288ef5f3f99c96dc959c97c65617fe353
+    objects:
+    - name: OOBB plate 9 x 10 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 177
+    part_id: oobb_part_plate_basic_9_width_10_height_6_depth
+    name: OOBB plate 9 x 10 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_9_width_10_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 9253e492893f829e17bcbbcc436319c73492749973216813675e446d29f973f8
+    objects:
+    - name: OOBB plate 9 x 10 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 178
+    part_id: oobb_part_plate_basic_10_width_10_height_3_depth
+    name: OOBB plate 10 x 10 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_10_width_10_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 45efdac7165dfe2b321f9b0c366428ff3bf70e1a0bf8b2b59b3d28e6e27dbd2d
+    objects:
+    - name: OOBB plate 10 x 10 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 179
+    part_id: oobb_part_plate_basic_10_width_10_height_6_depth
+    name: OOBB plate 10 x 10 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_10_width_10_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 1fd37719c4238a4d99159877de9318e803cb0511a6c14180a405ac852d9c58fb
+    objects:
+    - name: OOBB plate 10 x 10 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 180
+    part_id: oobb_part_plate_basic_11_width_3_height_3_depth
+    name: OOBB plate 11 x 3 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_11_width_3_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 011aff1b26a7040fb40ce2f26afa3c9df51e4289aa8aa8b7cb5daebe00bc24f9
+    objects:
+    - name: OOBB plate 11 x 3 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_21.3mf
+  sha256: 7274a566db4126f0fdea45a01ebface140e2e774ce777fb278debc6db5ba8158
+  plates:
+  - plate: 1
+    catalogue_plate: 181
+    part_id: oobb_part_plate_basic_11_width_3_height_6_depth
+    name: OOBB plate 11 x 3 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_11_width_3_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - d9fa9d70c41bb8fbf0bce4508e20859dca38f32ea284e0e8ec70d084a2aec95b
+    objects:
+    - name: OOBB plate 11 x 3 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 182
+    part_id: oobb_part_plate_basic_11_width_5_height_3_depth
+    name: OOBB plate 11 x 5 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_11_width_5_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - a0c71e09acd29fe2e2fb857071740dea665031e1d1f91f71ed3b2065ced8616a
+    objects:
+    - name: OOBB plate 11 x 5 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 183
+    part_id: oobb_part_plate_basic_11_width_5_height_6_depth
+    name: OOBB plate 11 x 5 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_11_width_5_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - d1e9179be6d67197f95d355a5850873b7a9fd30fa7a7067563ab750d47cdd68e
+    objects:
+    - name: OOBB plate 11 x 5 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 184
+    part_id: oobb_part_plate_basic_11_width_11_height_3_depth
+    name: OOBB plate 11 x 11 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_11_width_11_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 9af897ce95a37e39bd65208356e2f403ba804d3779c23395efc865b76c6a7ba6
+    objects:
+    - name: OOBB plate 11 x 11 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 185
+    part_id: oobb_part_plate_basic_11_width_11_height_6_depth
+    name: OOBB plate 11 x 11 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_11_width_11_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 562e15f0b279c0c95ede2759b8d959aa0518e4ebc093da8a2015d219ef0a2900
+    objects:
+    - name: OOBB plate 11 x 11 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 186
+    part_id: oobb_part_plate_basic_13_width_5_height_3_depth
+    name: OOBB plate 13 x 5 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_13_width_5_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 36f6639c23ed84090bef5fc76d08a21f87dec6ec4b2bf3c867a28231f3eef707
+    objects:
+    - name: OOBB plate 13 x 5 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 187
+    part_id: oobb_part_plate_basic_13_width_5_height_6_depth
+    name: OOBB plate 13 x 5 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_13_width_5_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 6086b2e16f368bf294f75e5884b5feb644edeedb28c8a9e61d22398915b82f92
+    objects:
+    - name: OOBB plate 13 x 5 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 188
+    part_id: oobb_part_plate_basic_13_width_13_height_3_depth
+    name: OOBB plate 13 x 13 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_13_width_13_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 4f5fd7b812016b5a1a98f6840e0159ba60ee6801f794db5183e8b19cece66dea
+    objects:
+    - name: OOBB plate 13 x 13 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 9
+    catalogue_plate: 189
+    part_id: oobb_part_plate_basic_13_width_13_height_6_depth
+    name: OOBB plate 13 x 13 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_13_width_13_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 0ed6978fc50541ffc875c79dfcd5fa5d24007d934b00c4628f38a300c2324d6a
+    objects:
+    - name: OOBB plate 13 x 13 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+- file: working_22.3mf
+  sha256: 02e0fecd01a714fb4279259408efa284ef31a37e74e88f3924ccdf16515e9e6f
+  plates:
+  - plate: 1
+    catalogue_plate: 190
+    part_id: oobb_part_plate_basic_15_width_3_height_3_depth
+    name: OOBB plate 15 x 3 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_15_width_3_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 3b74c1714e2d62ace19601827b3de874b1dc428b2264f1fde737014ef44daec5
+    objects:
+    - name: OOBB plate 15 x 3 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 191
+    part_id: oobb_part_plate_basic_15_width_3_height_6_depth
+    name: OOBB plate 15 x 3 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_15_width_3_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - cb98b0b474e34b0475bf0187794f94fb1ff58ea51862e0b060559396e99617aa
+    objects:
+    - name: OOBB plate 15 x 3 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 192
+    part_id: oobb_part_plate_basic_15_width_5_height_3_depth
+    name: OOBB plate 15 x 5 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_15_width_5_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 7f474cd1b629af207546b0a2fc779018fc5c26b28f0bd30e5b5d7aad4ea968a1
+    objects:
+    - name: OOBB plate 15 x 5 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 4
+    catalogue_plate: 193
+    part_id: oobb_part_plate_basic_15_width_5_height_6_depth
+    name: OOBB plate 15 x 5 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_15_width_5_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 38293fc9fd48a2cd96d6f705c2fbb2bfd6bd7b78164802871149088a16e9de43
+    objects:
+    - name: OOBB plate 15 x 5 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 5
+    catalogue_plate: 194
+    part_id: oobb_part_plate_basic_15_width_15_height_3_depth
+    name: OOBB plate 15 x 15 - 3 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_15_width_15_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 79b8fdfb9bc97718d766d4fb99daf0ffd0644ef9bd9effa0c4e496223f9e86bb
+    objects:
+    - name: OOBB plate 15 x 15 - 3 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 6
+    catalogue_plate: 195
+    part_id: oobb_part_plate_basic_15_width_15_height_6_depth
+    name: OOBB plate 15 x 15 - 6 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_15_width_15_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 8b26407cd04a5536f97fd61c588c2c1d70434aa671799dd19e7eb8f777f5677b
+    objects:
+    - name: OOBB plate 15 x 15 - 6 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+makerworld:
+  design_type: Original
+  model_name: OOBB plates
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  material: PLA
+  print_profiles:
+  - file: working.3mf
+    name: OOBB plates · 1–9
+    description: Catalogue plates 1–9. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_2.3mf
+    name: OOBB plates · 10–18
+    description: Catalogue plates 10–18. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_3.3mf
+    name: OOBB plates · 19–27
+    description: Catalogue plates 19–27. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_4.3mf
+    name: OOBB plates · 28–36
+    description: Catalogue plates 28–36. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_5.3mf
+    name: OOBB plates · 37–45
+    description: Catalogue plates 37–45. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_6.3mf
+    name: OOBB plates · 46–54
+    description: Catalogue plates 46–54. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_7.3mf
+    name: OOBB plates · 55–63
+    description: Catalogue plates 55–63. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_8.3mf
+    name: OOBB plates · 64–72
+    description: Catalogue plates 64–72. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_9.3mf
+    name: OOBB plates · 73–81
+    description: Catalogue plates 73–81. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_10.3mf
+    name: OOBB plates · 82–90
+    description: Catalogue plates 82–90. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_11.3mf
+    name: OOBB plates · 91–99
+    description: Catalogue plates 91–99. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_12.3mf
+    name: OOBB plates · 100–108
+    description: Catalogue plates 100–108. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_13.3mf
+    name: OOBB plates · 109–117
+    description: Catalogue plates 109–117. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_14.3mf
+    name: OOBB plates · 118–126
+    description: Catalogue plates 118–126. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_15.3mf
+    name: OOBB plates · 127–135
+    description: Catalogue plates 127–135. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_16.3mf
+    name: OOBB plates · 136–144
+    description: Catalogue plates 136–144. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_17.3mf
+    name: OOBB plates · 145–153
+    description: Catalogue plates 145–153. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_18.3mf
+    name: OOBB plates · 154–162
+    description: Catalogue plates 154–162. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_19.3mf
+    name: OOBB plates · 163–171
+    description: Catalogue plates 163–171. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_20.3mf
+    name: OOBB plates · 172–180
+    description: Catalogue plates 172–180. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_21.3mf
+    name: OOBB plates · 181–189
+    description: Catalogue plates 181–189. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_22.3mf
+    name: OOBB plates · 190–195
+    description: Catalogue plates 190–195. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: catalogue
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: cf217fa8e51500ad9005b51587a4e74c81b4fd0e8551703089419264b33532ba
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 101818
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 156234
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 206339
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 257592
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 317102
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 359190
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 411193
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 469999
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 520032
+    warnings: ''
+- file: working_2.3mf
+  sha256: de46abdaaf75a5be18f5ba43f4dd64d425315c0359b63630bf2deab763b1033d
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 576260
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 668167
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 771621
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 834916
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 873582
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 983258
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1085552
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1181414
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1590960
+    warnings: ''
+- file: working_3.3mf
+  sha256: a7fadb6d8b1dd47ff98a974ade7cb834997954c483790f1cbcb8fcc945312ea8
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1705488
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 151203
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 253565
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 353491
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 452401
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 558768
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 214379
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 372824
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 521822
+    warnings: ''
+- file: working_4.3mf
+  sha256: 7662f23df380ed8867022ffb4f12c876eb789a23552bc9f725471edaf71bba8b
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 689285
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 824302
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 249581
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 443634
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 637192
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 832608
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1012037
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 334797
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 609440
+    warnings: ''
+- file: working_5.3mf
+  sha256: 286c503d1ae5930bcb9c5e5bed87ab05f696039c56d7a1eff01368610cf90a32
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 909474
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1217645
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1538303
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 414690
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 776963
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1143287
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1506154
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1836494
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 537332
+    warnings: ''
+- file: working_6.3mf
+  sha256: 403975918a49ae428cc6a659541baa3efbbbdd8646ab152c5bb4af11f8de13bf
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1030843
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1522849
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2012835
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2469738
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 594322
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1141873
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1687563
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2271017
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2778588
+    warnings: ''
+- file: working_7.3mf
+  sha256: 81a595b4b631e8498d933a9dc2b2fdada3b177f735d01a23dd66500a3d08898e
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 773938
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1503784
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2239449
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2980837
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3746999
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 831030
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1614372
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2412543
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3194908
+    warnings: ''
+- file: working_8.3mf
+  sha256: 282ca05bea7e9664355a2077da87746f89125154091bcf54b29ed84a02e72b61
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3961570
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 936964
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1836223
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2745222
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3635714
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4525924
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 986433
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1925712
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2886283
+    warnings: ''
+- file: working_9.3mf
+  sha256: 29d19e990b887ac7ae19a97a6d455f2141b9cdc3cd175cfaa57a2d6d94270e9e
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3827365
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4767037
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1108765
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2179681
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3250724
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4301733
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5387516
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1159505
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2282065
+    warnings: ''
+- file: working_10.3mf
+  sha256: 00e65979762191f2d7e359c63563d21bb02683307b85af9abdf673c786c361ff
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3401137
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4500484
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5634704
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1267217
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2504160
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3724157
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4950956
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6201400
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 300457
+    warnings: ''
+- file: working_11.3mf
+  sha256: 406a3e526d5d0bab12e1535759bbea80b598c988ed389ba4233d8c3157eb8a4b
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 541608
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 409835
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 744020
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 609269
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1157872
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 893952
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1716891
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1111609
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2150357
+    warnings: ''
+- file: working_12.3mf
+  sha256: 045f23c82fd6dc6fd337d63f1a3544776a2ea8867d308a087bbc0e9c8e162ec2
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1330407
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2575862
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1742294
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3434566
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1965572
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3867898
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2194922
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4331508
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 697500
+    warnings: ''
+- file: working_13.3mf
+  sha256: 82fcfbd8e03129097cea30ac513defe3ab715f0285d8f7e97a5846971457148e
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1347459
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1124787
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2162364
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1475605
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2881215
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1786234
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3530875
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2160083
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4216027
+    warnings: ''
+- file: working_14.3mf
+  sha256: 3992dbe6e82aa5cfcfa97464d3552a944e493de5c7c038d74292331f1dfdc317
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2819087
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5577007
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3159598
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6246554
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3544432
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7033197
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1530170
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3011359
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2000640
+    warnings: ''
+- file: working_15.3mf
+  sha256: 81d6f79eb0256c990ac0cf970c67972280c849d78162d4fd1de9d09426c594b5
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3926702
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2461786
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4863034
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3223590
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6440313
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3886537
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7692816
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4348912
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 8611074
+    warnings: ''
+- file: working_16.3mf
+  sha256: 87569b86efdc596d3bf5173bd95a60204d718d9b10562c38920302400e3746d7
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4896375
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 9748290
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2595182
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5116370
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3180865
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6262808
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4304074
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 8563992
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4937269
+    warnings: ''
+- file: working_17.3mf
+  sha256: 7afbe6024ed740a909d12241d58a4e35330013520c92aadb56a91a195d97f363
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 9772529
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5571463
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 11063823
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6203636
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 12304006
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4458858
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 8818208
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5207741
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 10326572
+    warnings: ''
+- file: working_18.3mf
+  sha256: 460d749aa07fb1eff3ad6ee512b02927c8580f2167b953a8538d785935443d2f
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5991931
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 11885868
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6771285
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 13435148
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7483363
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 14973916
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6139229
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 12200539
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7041574
+    warnings: ''
+- file: working_19.3mf
+  sha256: adbeb49fe0e04494cae7d70a7529c55e017b81026e5792e3e028aa2cfc6a6079
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 14001952
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7874385
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 15922699
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 8797590
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 17643315
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 8121430
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 16159916
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 9062254
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 18168265
+    warnings: ''
+- file: working_20.3mf
+  sha256: 15fac166c3a4cad7e461e3a1a3d038bfc41b7c240d24c300b7828bff5dfd5d21
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 10185116
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 20404931
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 10257733
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 20596377
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 11409695
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 22833707
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 12790127
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 25625081
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3880218
+    warnings: ''
+- file: working_21.3mf
+  sha256: 7274a566db4126f0fdea45a01ebface140e2e774ce777fb278debc6db5ba8158
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7829480
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6798050
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 13629014
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 14651123
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 29219596
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 8053313
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 16144435
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 18731995
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 37411511
+    warnings: ''
+- file: working_22.3mf
+  sha256: 02e0fecd01a714fb4279259408efa284ef31a37e74e88f3924ccdf16515e9e6f
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5403038
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 10519350
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 8869177
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 17698100
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 24379977
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 48771908
+    warnings: ''

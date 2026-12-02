@@ -1,0 +1,54 @@
+project: OOBB plate 1 x 1 - 42 mm
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: debb96ad1803a437c9c5bb42c2e49756e45e0390962b7b526e34121492f67a42
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_plate_basic_1_width_1_height_42_depth
+    name: OOBB plate 1 x 1 - 42 mm
+    source_stls:
+    - parts/oobb_part_plate_basic_1_width_1_height_42_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - f0e49002bd12d4df8cb6633146da82758bb3eebf4919db83afc3c1088236dc11
+    objects:
+    - name: OOBB plate 1 x 1 - 42 mm
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: debb96ad1803a437c9c5bb42c2e49756e45e0390962b7b526e34121492f67a42
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 771611
+    warnings: ''

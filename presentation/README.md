@@ -29,6 +29,20 @@ show the print-adjusted sheet; both variants are available in the part folder.
 Navigation links to those images. Each size leaf also contains the print-adjusted
 `3dpr_solidcraft.stl`, copied byte for byte from its canonical part folder.
 
+## Editable printer projects
+
+The [print index](../output/main/README.md) lists the plate number and download
+for each size. Each part folder also contains a single-plate `working.3mf`.
+These Bambu Studio projects use the P1S profile, a 0.4 mm nozzle and PLA.
+The 15 × 15 plates sit slightly right of centre to clear the excluded bed area.
+
+Install the writer dependencies with
+`python -m pip install -r components/print_profiles/requirements.txt`.
+Make-all rebuilds the projects after exporting the production STLs.
+Run `python working_3mf.py --slice` for a release check, or add
+`--filter <full-part-id>` to rebuild and slice one part. Bambu Studio writes
+the plate-level slice results to each project's `plates.yaml`.
+
 `catalogue.json` records source and image SHA256 hashes, measured dimensions,
 the Blender version and worker hash. Unchanged published sheets are reused.
 Changed geometry, renderer or Blender version invalidates the cache. `--force`

@@ -29,6 +29,8 @@ def main(**kwargs):
     kwargs["export_stl"] = kwargs.get("export_stl", True)
     kwargs["verify_solidcraft"] = kwargs.get("verify_solidcraft", False)
 
+    kwargs.setdefault("run_3mf", kwargs["run_solidcraft"] and kwargs["export_stl"])
+
     import working
     working.run(**kwargs)
 

@@ -6,3 +6,5 @@
 /navigation_oobb/**/*.stl binary
 # Preserve the vendored renderer bytes used by presentation provenance hashes.
 /presentation/scripts/render_catalogue.py -text whitespace=cr-at-eol
+
+*.3mf binary

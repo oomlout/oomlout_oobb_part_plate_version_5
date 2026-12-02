@@ -277,6 +277,18 @@ One printed plate.
 
 [Print-adjusted STL](../../../../../../../../parts/oobb_part_plate_basic_10_width_10_height_3_depth/3dpr_solidcraft.stl) · [Laser-cut DXF](../../../../../../../../parts/oobb_part_plate_basic_10_width_10_height_3_depth/laser_flat.dxf) · [Nominal STEP](../../../../../../../../parts/oobb_part_plate_basic_10_width_10_height_3_depth/true.step) · [Editable SolidCraft model](../../../../../../../../parts/oobb_part_plate_basic_10_width_10_height_3_depth/true.solidcraft) · [OpenSCAD source](../../../../../../../../parts/oobb_part_plate_basic_10_width_10_height_3_depth/3dpr.scad)
 
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](../../../../../../../../parts/oobb_part_plate_basic_10_width_10_height_3_depth/working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | OOBB plate 10 x 10 - 3 mm | 1 | Print one copy in its supplied orientation. |
+
+[Plate details (YAML)](../../../../../../../../parts/oobb_part_plate_basic_10_width_10_height_3_depth/plates.yaml)
+
 ## Assembly
 
 The plate prints as one piece. Choose mounting hardware to suit the application.

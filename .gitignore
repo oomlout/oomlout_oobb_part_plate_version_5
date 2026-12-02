@@ -176,3 +176,6 @@ cython_debug/
 
 # Local snapshots of generated parts; never publish the archive as another copy.
 .archives/
+
+# Staging directories created while publishing printer projects.
+/output/tmp*/

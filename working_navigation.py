@@ -4,9 +4,12 @@ from pathlib import Path
 import re
 import shutil
 import tempfile
+import sys
 from urllib.parse import quote
 
 import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent / "components/print_profiles"))
 
 START = "<!-- oobb-presentation:start -->"
 END = "<!-- oobb-presentation:end -->"
@@ -87,7 +90,11 @@ def part_page(part, source, page, navigation):
                  ("3dpr.scad", "OpenSCAD source")]
     lines += [" · ".join(f"[{label}]({link(source / name, page)})"
                          for name, label in downloads if (source / name).is_file()),
-              "", "## Assembly", "", "The plate prints as one piece. Choose mounting hardware to suit the application.", ""]
+              ""]
+    if (source / "plates.yaml").is_file():
+        from print_project_readmes import render_part_print_summary
+        lines += [render_part_print_summary(source, page.parent, source.parent.parent), ""]
+    lines += ["## Assembly", "", "The plate prints as one piece. Choose mounting hardware to suit the application.", ""]
     return "\n".join(lines)
 
 
@@ -191,6 +198,13 @@ def generate_navigation(folder="parts", sort=None):
                    "Application-specific mounting hardware is not included in this catalogue.", "", "## Assembly", "",
                    "Each plate is a single piece. Download its print-adjusted STL and prepare it in your slicer, "
                    "or use the flat DXF for laser cutting.", ""]
+    if (project / "output/main/README.md").is_file():
+        assembly = root_lines.index("## Assembly")
+        root_lines[assembly:assembly] = ["## 3D Print", "",
+            "For a Bambu Lab P1S with a 0.4 mm nozzle and PLA, use the "
+            "[plate index](output/main/README.md) to find a design in the [combined 3MF files](output/main/). "
+            "Each part folder also has a single-design `working.3mf`.", "",
+            "Run `python working_3mf.py --slice` to rebuild and slice the printer projects from the production STLs.", ""]
     canonical_pages[project / "README.md"] = generated_markdown(project / "README.md", "\n".join(root_lines))
 
     # Stage all pages, then synchronize in place: Windows can keep the root
