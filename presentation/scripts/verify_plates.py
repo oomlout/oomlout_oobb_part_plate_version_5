@@ -41,9 +41,13 @@ def main():
     for metadata in parts:
         assert "(3dpr_presentation.png)" in (metadata.parent / "README.md").read_text()
     nav_files = [p for p in (ROOT / "navigation_oobb").rglob("*") if p.is_file()]
-    assert all(p.name in ("README.md", "oomp_id.txt") for p in nav_files)
-    for identifier in (ROOT / "navigation_oobb").rglob("oomp_id.txt"):
-        assert {p.name for p in identifier.parent.iterdir()} == {"README.md", "oomp_id.txt"}
+    assert all(p.name in ("README.md", "oomp_id.txt", "3dpr_solidcraft.stl") for p in nav_files)
+    identifiers = list((ROOT / "navigation_oobb").rglob("oomp_id.txt"))
+    assert {p.read_text().strip() for p in identifiers} == {p.parent.name for p in parts}
+    assert len(identifiers) == len(parts)
+    for identifier in identifiers:
+        assert {p.name for p in identifier.parent.iterdir()} == {"README.md", "oomp_id.txt", "3dpr_solidcraft.stl"}
+        assert sha(identifier.parent / "3dpr_solidcraft.stl") == sha(ROOT / "parts" / identifier.read_text().strip() / "3dpr_solidcraft.stl")
     qa = ROOT / "build/presentation/qa"
     qa.mkdir(exist_ok=True)
     # Both variants, ordered in pairs; only derived review thumbnails live here.

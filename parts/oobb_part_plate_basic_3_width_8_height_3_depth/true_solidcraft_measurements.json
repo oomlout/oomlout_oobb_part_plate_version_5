@@ -5,7 +5,7 @@
       "watertight": true,
       "winding_consistent": true,
       "positive_volume": true,
-      "triangles": 21752,
+      "triangles": 20680,
       "solid_count": 1,
       "bounds_mm": [
         [
@@ -19,13 +19,13 @@
           3.0
         ]
       ],
-      "volume_mm3": 12239.055545071642
+      "volume_mm3": 12180.014503772609
     },
     "final_mesh": {
       "watertight": true,
       "winding_consistent": true,
       "positive_volume": true,
-      "triangles": 21752,
+      "triangles": 20680,
       "solid_count": 1,
       "bounds_mm": [
         [
@@ -39,7 +39,7 @@
           3.0
         ]
       ],
-      "volume_mm3": 12239.055545071642
+      "volume_mm3": 12180.014503772609
     }
   }
 }

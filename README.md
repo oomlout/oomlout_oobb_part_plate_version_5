@@ -1,15 +1,15 @@
 <!-- oobb-presentation:start -->
 # OOBB plates
 
-AI-generated images and instructions. Errors possible.
+AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
 
-Parametric OOBB plates for modular prototyping and mounting. This repository includes editable SolidCraft and OpenSCAD sources, print-adjusted STL files and laser-cut outlines.
+Mount components on the 15 mm hole grid used by the [OOBB system](https://github.com/oomlout/oomlout_oobb_version_5). This repository includes editable SolidCraft and OpenSCAD sources, print-adjusted STL files and laser-cut outlines.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-![AI-generated CAD preview of an OOBB plate](parts/oobb_part_plate_basic_5_width_5_height_3_depth/3dpr_presentation.png)
+[![CAD preview of an OOBB plate](parts/oobb_part_plate_basic_5_width_5_height_3_depth/3dpr_presentation.png)](parts/oobb_part_plate_basic_5_width_5_height_3_depth/)
 
 Representative plate: [oobb_part_plate_basic_5_width_5_height_3_depth](parts/oobb_part_plate_basic_5_width_5_height_3_depth/).
 
@@ -19,11 +19,11 @@ The current generated catalogue contains **195 parts**. [Browse OOBB navigation 
 
 Run `python action_make_all.py` to rebuild the configured selection. Run `python working_navigation.py` to refresh only documentation and navigation.
 
-OpenSCAD STL export is disabled in make-all; printable meshes come from SolidCraft. Navigation contains Markdown and OOMP ID text files linking to the canonical files in `parts`.
+OpenSCAD STL export is disabled in make-all; printable meshes come from SolidCraft. Each size folder in navigation includes its print-adjusted STL.
 
 Run `python render_plates.py` to refresh the studio renders and documentation. Unchanged meshes reuse their existing renders.
 
-Width and height use the 15 mm OOBB grid. Depth is in millimetres. Each part folder contains its files and complete metadata.
+Width and height use the 15 mm OOBB grid. Depth is in millimetres. Plate corners have a 7 mm radius. One-cell-wide strips have semicircular ends, and 1×1 plates are 14 mm diameter discs. The files have been checked digitally. Physical fit has not been tested for this release.
 
 ## Parts
 

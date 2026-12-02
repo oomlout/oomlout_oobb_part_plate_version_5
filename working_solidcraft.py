@@ -41,6 +41,7 @@ def get_plate(thing, **kwargs):
         p3["shape"] = "oobb_rounded_rectangle_rounded"
         p3["radius_rounded"] = 1.5
         p3["size"] = [width * 15 - 1, height * 15 - 1, depth]
+        p3.setdefault("radius", min(7, min(p3["size"][:2]) / 2))
         p3["pos"] = copy.deepcopy(pos)
         oobb.append_full(thing, **p3)
 
@@ -116,7 +117,9 @@ def publish(summary):
 
 
 def worker(part_filter, modes, *, export_stl=False, export_extras=False, verify_solidcraft=False):
-    return launch_support().worker(part_filter, modes, project_dir=PROJECT, export_stl=export_stl, export_extras=export_extras, verify_solidcraft=verify_solidcraft)
+    from components.rounded_slot.working import rounded_slot_support
+    with rounded_slot_support():
+        return launch_support().worker(part_filter, modes, project_dir=PROJECT, export_stl=export_stl, export_extras=export_extras, verify_solidcraft=verify_solidcraft)
 
 
 if __name__ == "__main__":

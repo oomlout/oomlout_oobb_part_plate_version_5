@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "attempt_id": "fd394a4df86f",
+  "attempt_id": "80ff2b4509ba",
   "part_id": "oobb_part_plate_basic_4_width_10_height_3_depth",
   "backend": "solidcraft",
   "mode": "3dpr",
@@ -8,24 +8,24 @@
   "execution_outcome": "known_success",
   "artifacts": [
     {
-      "path": "C:\\gh\\oomlout_oobb_part_plate_version_5\\build\\solidcraft\\runs\\attempts\\fd394a4df86f\\generated.solidcraft",
-      "sha256": "d7b44e67bb7f176586ba43d774c8e61ab4d0f0d05e6e36f4bc1bf132aa96a0a9",
+      "path": "C:\\gh\\oomlout_oobb_part_plate_version_5\\build\\solidcraft\\runs\\attempts\\80ff2b4509ba\\generated.solidcraft",
+      "sha256": "bf4c482d8ec1afe29584b9a8af80008ed378c47de58eaf5b48c2791967074bdb",
       "format": "solidcraft",
       "units": "mm",
       "mode": "3dpr",
       "verification": "not requested; command success and native structural health checked"
     },
     {
-      "path": "C:\\gh\\oomlout_oobb_part_plate_version_5\\build\\solidcraft\\runs\\attempts\\fd394a4df86f\\generated.step",
-      "sha256": "47ba637f314754f38c75fdef673ef2350fbb8262710f7cffa7c0c6e3b1a8de9d",
+      "path": "C:\\gh\\oomlout_oobb_part_plate_version_5\\build\\solidcraft\\runs\\attempts\\80ff2b4509ba\\generated.step",
+      "sha256": "161b7bbf8cff7a42ba47cfbaebab87251029928cac9ff3e85064f1d8063c8bcf",
       "format": "step",
       "units": "mm",
       "mode": "3dpr",
       "verification": "not requested; command success and native structural health checked"
     },
     {
-      "path": "C:\\gh\\oomlout_oobb_part_plate_version_5\\build\\solidcraft\\runs\\attempts\\fd394a4df86f\\generated.stl",
-      "sha256": "6dc58c65c61400f60028c294e37032dfdafcc3f18d4ca61865106b28ed7073d6",
+      "path": "C:\\gh\\oomlout_oobb_part_plate_version_5\\build\\solidcraft\\runs\\attempts\\80ff2b4509ba\\generated.stl",
+      "sha256": "729f1fc7305f3aa1ce3f3b2db6b351829cfa3d0864dd80b033bfa1533c6b42aa",
       "format": "stl",
       "units": "mm",
       "mode": "3dpr",
@@ -39,7 +39,7 @@
   "provenance": {
     "source_state": {},
     "input_path": "C:\\gh\\oomlout_oobb_part_plate_version_5\\parts\\oobb_part_plate_basic_4_width_10_height_3_depth\\working.yaml",
-    "input_sha256": "dae7269c3b014c5a36309f2ab42ed460ee5ab5f55f961c097b0515f13b8ef3c0",
+    "input_sha256": "f378fc0a6d6eefd02561d17702bc650d0fb6d15208bf818cf8af451dd327bb01",
     "units": "mm",
     "catalog": {
       "sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
@@ -53,7 +53,7 @@
     },
     "builder": {
       "path": "C:\\gh\\oomlout_oobb_part_plate_version_5\\working_solidcraft.py",
-      "sha256": "bad3642e24463e17591a0fbcca16fc9f55800daaa4d06ad9f4d84acca12ca551",
+      "sha256": "f2ad6a41dae72f9e928ce65721b28e6fde84e91658a3db3310f57abeedd35875",
       "function": "get_plate",
       "api": "solidcraft"
     },
@@ -222,7 +222,7 @@
       "components/oobb_overhang/working.py": "8959effff917e46bc704f9cc93fdbc6c9a38bee0c61d22a69ae304c38cb2273f",
       "components/oobb_plate/defaults.yaml": "e97420ae29f674d1d7aa63a5be7c7e11a55d384fccd67b145d99572ed536d170",
       "components/oobb_plate/example.py": "70446a6a30c65e5d96a353763219f1224ac973104400cf1f64c0f90911816a43",
-      "components/oobb_plate/working.py": "fa399479a1f6f4608ecffba3102c9c4d9fdf560da680071b54377140460583b7",
+      "components/oobb_plate/working.py": "7ad4060994371dfeab7f14b9417fe37eaf6ded5dcf33f31ca2a9f64126396ee8",
       "components/oobb_rot/defaults.yaml": "219fe39d9b3bf98e3cd97f1da472a00570b655f90d0f57fb68899d6a27af5975",
       "components/oobb_rot/working.py": "337bd30842b7e2de76e78c220bcf6bc3339f5066b97605a63b2deb7d87f60488",
       "components/oobb_rounded_rectangle_hollow/defaults.yaml": "e26bce52378a7687593839a242bcd1f754a6f33e4ba7b26950d80b0148729e1f",
@@ -309,7 +309,7 @@
       "components/rounded_plate/working.py": "83ec56d7718b87b3768014d9517b635bcb73f3ba0743f90d055420d905599e05",
       "components/rounded_rectangle/__init__.py": "7b1b3c4334459c58bc52ea2d6f5c57fef8031ac9ffec78b21c92a053612c69f8",
       "components/rounded_rectangle/example.py": "c66117c1a59dbb92130337a2c4de3362ed7b3d7e7d621d43d42bdb9b212515c3",
-      "components/rounded_rectangle/working.py": "4ff78a58c34858d68228972324bbae49f9280fdbce875206d47aa7bb69b322c0",
+      "components/rounded_rectangle/working.py": "a28e2c6c2bc8289ddabb8e5eeabc287cf1a1cca89704366833930ec970db1d4f",
       "components/runtime/__init__.py": "84cc42c58a2c7c49ee005d486bfc5933fbb0dd2957143491d0a3d2d91a390eca",
       "components/runtime/working.py": "3dd8e8f7415196931507766695a1ce4f643b61533fbc98d030a2f855545041d7",
       "components/scad_recipe/test_working.py": "d778151426ad498aefd51222d677f3973701f3c285e714317a34536587885fd4",
@@ -341,7 +341,7 @@
         "watertight": true,
         "winding_consistent": true,
         "positive_volume": true,
-        "triangles": 26084,
+        "triangles": 28116,
         "solid_count": 1,
         "bounds_mm": [
           [
@@ -355,13 +355,13 @@
             3.0
           ]
         ],
-        "volume_mm3": 19114.034065379597
+        "volume_mm3": 19057.232454293557
       },
       "final_mesh": {
         "watertight": true,
         "winding_consistent": true,
         "positive_volume": true,
-        "triangles": 26084,
+        "triangles": 28116,
         "solid_count": 1,
         "bounds_mm": [
           [
@@ -375,7 +375,7 @@
             3.0
           ]
         ],
-        "volume_mm3": 19114.034065379597
+        "volume_mm3": 19057.232454293557
       }
     }
   },
@@ -385,32 +385,32 @@
     "status": "not_requested"
   },
   "reference_scad": "not_requested",
-  "build_key": "4098be9a5ab4b4d96b53aa1fc703cc15d3cb83c3213afc165bb0e50ef770d202",
-  "manifest": "C:\\gh\\oomlout_oobb_part_plate_version_5\\build\\solidcraft\\runs\\attempts\\fd394a4df86f\\build_manifest.json",
+  "build_key": "228b6082291846c86d255b7a2f8391f693fe80240f384473d86b43d6424bea12",
+  "manifest": "C:\\gh\\oomlout_oobb_part_plate_version_5\\build\\solidcraft\\runs\\attempts\\80ff2b4509ba\\build_manifest.json",
   "published_files": [
     {
       "file": "3dpr.solidcraft",
-      "sha256": "d7b44e67bb7f176586ba43d774c8e61ab4d0f0d05e6e36f4bc1bf132aa96a0a9"
+      "sha256": "bf4c482d8ec1afe29584b9a8af80008ed378c47de58eaf5b48c2791967074bdb"
     },
     {
       "file": "3dpr.step",
-      "sha256": "47ba637f314754f38c75fdef673ef2350fbb8262710f7cffa7c0c6e3b1a8de9d"
+      "sha256": "161b7bbf8cff7a42ba47cfbaebab87251029928cac9ff3e85064f1d8063c8bcf"
     },
     {
       "file": "3dpr_solidcraft.stl",
-      "sha256": "6dc58c65c61400f60028c294e37032dfdafcc3f18d4ca61865106b28ed7073d6"
+      "sha256": "729f1fc7305f3aa1ce3f3b2db6b351829cfa3d0864dd80b033bfa1533c6b42aa"
     },
     {
       "file": "3dpr_solidcraft.png",
-      "sha256": "9c8d4b72db9d78f3987c6c5a869527753944fbdd1cea6bef999f6b0bbecdfe8a"
+      "sha256": "f12a7703d3fcb70adcf82d238b9e0f0dc78bb259777fd424c1595b74b0271cf3"
     },
     {
       "file": "3dpr_solidcraft_measurements.json",
-      "sha256": "9db9dfe2d7eeeaee47d35f074637b0bf6b4b78e809a09e59896548500b489c01"
+      "sha256": "9db5200ad13f78d69fd98292e9bca20a8075ae84da86d329360cb82b481902bb"
     },
     {
       "file": "3dpr_solidcraft_definition.json",
-      "sha256": "37b8bdf0163b7f31ca4f56923fb2bffbd5e0bc20521917130d02b21cc1c5a7b1"
+      "sha256": "a99d19bc362233af82dcaa3a40bc4661b3397ec366cf69bf4a1d6fe9904dcc17"
     },
     {
       "file": "3dpr_solidcraft_structure.json",

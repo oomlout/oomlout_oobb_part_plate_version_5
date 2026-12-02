@@ -8,149 +8,149 @@ difference() {
 					union() {
 						translate(v = [0, 0, 1.5]) {
 							hull() {
-								translate(v = [-17.0, 47.0, 0]) {
-									cylinder(h = 3.0, r = 5);
+								translate(v = [-15.0, 45.0, 0]) {
+									cylinder(h = 3.0, r = 7);
 								}
-								translate(v = [17.0, 47.0, 0]) {
-									cylinder(h = 3.0, r = 5);
+								translate(v = [15.0, 45.0, 0]) {
+									cylinder(h = 3.0, r = 7);
 								}
-								translate(v = [-17.0, -47.0, 0]) {
-									cylinder(h = 3.0, r = 5);
+								translate(v = [-15.0, -45.0, 0]) {
+									cylinder(h = 3.0, r = 7);
 								}
-								translate(v = [17.0, -47.0, 0]) {
-									cylinder(h = 3.0, r = 5);
+								translate(v = [15.0, -45.0, 0]) {
+									cylinder(h = 3.0, r = 7);
 								}
 							}
 						}
 						hull() {
-							translate(v = [-17.0, 47.0, 0]) {
-								cylinder(h = 1.5, r = 3.5);
+							translate(v = [-15.0, 45.0, 0]) {
+								cylinder(h = 1.5, r = 5.5);
 							}
-							translate(v = [17.0, 47.0, 0]) {
-								cylinder(h = 1.5, r = 3.5);
+							translate(v = [15.0, 45.0, 0]) {
+								cylinder(h = 1.5, r = 5.5);
 							}
-							translate(v = [-17.0, -47.0, 0]) {
-								cylinder(h = 1.5, r = 3.5);
+							translate(v = [-15.0, -45.0, 0]) {
+								cylinder(h = 1.5, r = 5.5);
 							}
-							translate(v = [17.0, -47.0, 0]) {
-								cylinder(h = 1.5, r = 3.5);
+							translate(v = [15.0, -45.0, 0]) {
+								cylinder(h = 1.5, r = 5.5);
 							}
 						}
 						translate(v = [0, 0, 4.5]) {
 							hull() {
-								translate(v = [-17.0, 47.0, 0]) {
-									cylinder(h = 1.5, r = 3.5);
+								translate(v = [-15.0, 45.0, 0]) {
+									cylinder(h = 1.5, r = 5.5);
 								}
-								translate(v = [17.0, 47.0, 0]) {
-									cylinder(h = 1.5, r = 3.5);
+								translate(v = [15.0, 45.0, 0]) {
+									cylinder(h = 1.5, r = 5.5);
 								}
-								translate(v = [-17.0, -47.0, 0]) {
-									cylinder(h = 1.5, r = 3.5);
+								translate(v = [-15.0, -45.0, 0]) {
+									cylinder(h = 1.5, r = 5.5);
 								}
-								translate(v = [17.0, -47.0, 0]) {
-									cylinder(h = 1.5, r = 3.5);
+								translate(v = [15.0, -45.0, 0]) {
+									cylinder(h = 1.5, r = 5.5);
 								}
 							}
 						}
-						translate(v = [20.5, 47.0, 1.5]) {
+						translate(v = [20.5, 45.0, 1.5]) {
 							rotate(a = [90, 0, 0]) {
-								cylinder(h = 94, r = 1.5);
+								cylinder(h = 90, r = 1.5);
 							}
 						}
-						translate(v = [-20.5, 47.0, 1.5]) {
+						translate(v = [-20.5, 45.0, 1.5]) {
 							rotate(a = [90, 0, 0]) {
-								cylinder(h = 94, r = 1.5);
+								cylinder(h = 90, r = 1.5);
 							}
 						}
-						translate(v = [20.5, 47.0, 4.5]) {
+						translate(v = [20.5, 45.0, 4.5]) {
 							rotate(a = [90, 0, 0]) {
-								cylinder(h = 94, r = 1.5);
+								cylinder(h = 90, r = 1.5);
 							}
 						}
-						translate(v = [-20.5, 47.0, 4.5]) {
+						translate(v = [-20.5, 45.0, 4.5]) {
 							rotate(a = [90, 0, 0]) {
-								cylinder(h = 94, r = 1.5);
+								cylinder(h = 90, r = 1.5);
 							}
 						}
-						translate(v = [-17.0, 50.5, 1.5]) {
+						translate(v = [-15.0, 50.5, 1.5]) {
 							rotate(a = [0, 90, 0]) {
-								cylinder(h = 34, r = 1.5);
+								cylinder(h = 30, r = 1.5);
 							}
 						}
-						translate(v = [-17.0, -50.5, 1.5]) {
+						translate(v = [-15.0, -50.5, 1.5]) {
 							rotate(a = [0, 90, 0]) {
-								cylinder(h = 34, r = 1.5);
+								cylinder(h = 30, r = 1.5);
 							}
 						}
-						translate(v = [-17.0, 50.5, 4.5]) {
+						translate(v = [-15.0, 50.5, 4.5]) {
 							rotate(a = [0, 90, 0]) {
-								cylinder(h = 34, r = 1.5);
+								cylinder(h = 30, r = 1.5);
 							}
 						}
-						translate(v = [-17.0, -50.5, 4.5]) {
+						translate(v = [-15.0, -50.5, 4.5]) {
 							rotate(a = [0, 90, 0]) {
-								cylinder(h = 34, r = 1.5);
+								cylinder(h = 30, r = 1.5);
 							}
 						}
-						translate(v = [-17.0, -47.0, 1.5]) {
+						translate(v = [-15.0, -45.0, 1.5]) {
 							rotate_extrude(angle = 360) {
-								translate(v = [3.5, 0, 0]) {
+								translate(v = [5.5, 0, 0]) {
 									circle(r = 1.5);
 								}
 							}
 						}
-						translate(v = [17.0, -47.0, 1.5]) {
+						translate(v = [15.0, -45.0, 1.5]) {
 							rotate_extrude(angle = 360) {
-								translate(v = [3.5, 0, 0]) {
+								translate(v = [5.5, 0, 0]) {
 									circle(r = 1.5);
 								}
 							}
 						}
-						translate(v = [17.0, 47.0, 1.5]) {
+						translate(v = [15.0, 45.0, 1.5]) {
 							rotate_extrude(angle = 360) {
-								translate(v = [3.5, 0, 0]) {
+								translate(v = [5.5, 0, 0]) {
 									circle(r = 1.5);
 								}
 							}
 						}
-						translate(v = [-17.0, 47.0, 1.5]) {
+						translate(v = [-15.0, 45.0, 1.5]) {
 							rotate_extrude(angle = 360) {
-								translate(v = [3.5, 0, 0]) {
+								translate(v = [5.5, 0, 0]) {
 									circle(r = 1.5);
 								}
 							}
 						}
-						translate(v = [-17.0, -47.0, 4.5]) {
+						translate(v = [-15.0, -45.0, 4.5]) {
 							rotate_extrude(angle = 360) {
-								translate(v = [3.5, 0, 0]) {
+								translate(v = [5.5, 0, 0]) {
 									circle(r = 1.5);
 								}
 							}
 						}
-						translate(v = [17.0, -47.0, 4.5]) {
+						translate(v = [15.0, -45.0, 4.5]) {
 							rotate_extrude(angle = 360) {
-								translate(v = [3.5, 0, 0]) {
+								translate(v = [5.5, 0, 0]) {
 									circle(r = 1.5);
 								}
 							}
 						}
-						translate(v = [17.0, 47.0, 4.5]) {
+						translate(v = [15.0, 45.0, 4.5]) {
 							rotate_extrude(angle = 360) {
-								translate(v = [3.5, 0, 0]) {
+								translate(v = [5.5, 0, 0]) {
 									circle(r = 1.5);
 								}
 							}
 						}
-						translate(v = [-17.0, 47.0, 4.5]) {
+						translate(v = [-15.0, 45.0, 4.5]) {
 							rotate_extrude(angle = 360) {
-								translate(v = [3.5, 0, 0]) {
+								translate(v = [5.5, 0, 0]) {
 									circle(r = 1.5);
 								}
 							}
 						}
-						translate(v = [-17.0, -47.0, 1.5]) {
+						translate(v = [-15.0, -45.0, 1.5]) {
 							rotate_extrude(angle = 360) {
-								translate(v = [3.5, 0, 0]) {
+								translate(v = [5.5, 0, 0]) {
 									circle(r = 1.5);
 								}
 							}

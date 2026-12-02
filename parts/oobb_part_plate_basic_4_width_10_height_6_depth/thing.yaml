@@ -89,6 +89,7 @@ oobb_details:
   width: 4
 oobb_name: basic
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -296,6 +297,7 @@ thing:
         - 0
         - 0
         - 1.5
+        r: 7
         radius_rounded: 1.5
         shape: rounded_rectangle
         size:
@@ -310,7 +312,7 @@ thing:
         - 0
         - 0
         - 0
-        r: 3.5
+        r: 5.5
         radius_rounded: 1.5
         shape: rounded_rectangle
         size:
@@ -325,7 +327,7 @@ thing:
         - 0
         - 0
         - 4.5
-        r: 3.5
+        r: 5.5
         radius_rounded: 1.5
         shape: rounded_rectangle
         size:
@@ -334,13 +336,13 @@ thing:
         - 1.5
         type: positive
         width: 4
-      - - - depth: 139
-            h: 139
+      - - - depth: 135
+            h: 135
             height: 10
             inclusion: laser
             pos: &id001
             - 28.0
-            - 69.5
+            - 67.5
             - 1.5
             r: 1.5
             radius_rounded: 1.5
@@ -351,8 +353,8 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-          - depth: 139
-            h: 139
+          - depth: 135
+            h: 135
             height: 10
             inclusion: 3dpr
             pos: *id001
@@ -362,8 +364,8 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-          - depth: 139
-            h: 139
+          - depth: 135
+            h: 135
             height: 10
             inclusion: 'true'
             pos: *id001
@@ -374,13 +376,13 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-      - - - depth: 139
-            h: 139
+      - - - depth: 135
+            h: 135
             height: 10
             inclusion: laser
             pos: &id003
             - -28.0
-            - 69.5
+            - 67.5
             - 1.5
             r: 1.5
             radius_rounded: 1.5
@@ -391,8 +393,8 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-          - depth: 139
-            h: 139
+          - depth: 135
+            h: 135
             height: 10
             inclusion: 3dpr
             pos: *id003
@@ -402,8 +404,8 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-          - depth: 139
-            h: 139
+          - depth: 135
+            h: 135
             height: 10
             inclusion: 'true'
             pos: *id003
@@ -414,13 +416,13 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-      - - - depth: 139
-            h: 139
+      - - - depth: 135
+            h: 135
             height: 10
             inclusion: laser
             pos: &id005
             - 28.0
-            - 69.5
+            - 67.5
             - 4.5
             r: 1.5
             radius_rounded: 1.5
@@ -431,8 +433,8 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-          - depth: 139
-            h: 139
+          - depth: 135
+            h: 135
             height: 10
             inclusion: 3dpr
             pos: *id005
@@ -442,8 +444,8 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-          - depth: 139
-            h: 139
+          - depth: 135
+            h: 135
             height: 10
             inclusion: 'true'
             pos: *id005
@@ -454,13 +456,13 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-      - - - depth: 139
-            h: 139
+      - - - depth: 135
+            h: 135
             height: 10
             inclusion: laser
             pos: &id007
             - -28.0
-            - 69.5
+            - 67.5
             - 4.5
             r: 1.5
             radius_rounded: 1.5
@@ -471,8 +473,8 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-          - depth: 139
-            h: 139
+          - depth: 135
+            h: 135
             height: 10
             inclusion: 3dpr
             pos: *id007
@@ -482,8 +484,8 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-          - depth: 139
-            h: 139
+          - depth: 135
+            h: 135
             height: 10
             inclusion: 'true'
             pos: *id007
@@ -494,12 +496,12 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-      - - - depth: 49
-            h: 49
+      - - - depth: 45
+            h: 45
             height: 10
             inclusion: laser
             pos: &id009
-            - -24.5
+            - -22.5
             - 73.0
             - 1.5
             r: 1.5
@@ -511,8 +513,8 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-          - depth: 49
-            h: 49
+          - depth: 45
+            h: 45
             height: 10
             inclusion: 3dpr
             pos: *id009
@@ -522,8 +524,8 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-          - depth: 49
-            h: 49
+          - depth: 45
+            h: 45
             height: 10
             inclusion: 'true'
             pos: *id009
@@ -534,12 +536,12 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-      - - - depth: 49
-            h: 49
+      - - - depth: 45
+            h: 45
             height: 10
             inclusion: laser
             pos: &id011
-            - -24.5
+            - -22.5
             - -73.0
             - 1.5
             r: 1.5
@@ -551,8 +553,8 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-          - depth: 49
-            h: 49
+          - depth: 45
+            h: 45
             height: 10
             inclusion: 3dpr
             pos: *id011
@@ -562,8 +564,8 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-          - depth: 49
-            h: 49
+          - depth: 45
+            h: 45
             height: 10
             inclusion: 'true'
             pos: *id011
@@ -574,12 +576,12 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-      - - - depth: 49
-            h: 49
+      - - - depth: 45
+            h: 45
             height: 10
             inclusion: laser
             pos: &id013
-            - -24.5
+            - -22.5
             - 73.0
             - 4.5
             r: 1.5
@@ -591,8 +593,8 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-          - depth: 49
-            h: 49
+          - depth: 45
+            h: 45
             height: 10
             inclusion: 3dpr
             pos: *id013
@@ -602,8 +604,8 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-          - depth: 49
-            h: 49
+          - depth: 45
+            h: 45
             height: 10
             inclusion: 'true'
             pos: *id013
@@ -614,12 +616,12 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-      - - - depth: 49
-            h: 49
+      - - - depth: 45
+            h: 45
             height: 10
             inclusion: laser
             pos: &id015
-            - -24.5
+            - -22.5
             - -73.0
             - 4.5
             r: 1.5
@@ -631,8 +633,8 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-          - depth: 49
-            h: 49
+          - depth: 45
+            h: 45
             height: 10
             inclusion: 3dpr
             pos: *id015
@@ -642,8 +644,8 @@ thing:
             shape: cylinder
             type: positive
             width: 4
-          - depth: 49
-            h: 49
+          - depth: 45
+            h: 45
             height: 10
             inclusion: 'true'
             pos: *id015
@@ -656,99 +658,108 @@ thing:
             width: 4
       - - - depth: 3.0
             height: 10
-            id: 2.0
+            id: 4.0
             pos:
-            - -24.5
-            - -69.5
+            - -22.5
+            - -67.5
             - 1.5
+            r: 7
             radius_rounded: 1.5
             shape: oring
             type: positive
             width: 4
       - - - depth: 3.0
             height: 10
-            id: 2.0
+            id: 4.0
             pos:
-            - 24.5
-            - -69.5
+            - 22.5
+            - -67.5
             - 1.5
+            r: 7
             radius_rounded: 1.5
             shape: oring
             type: positive
             width: 4
       - - - depth: 3.0
             height: 10
-            id: 2.0
+            id: 4.0
             pos:
-            - 24.5
-            - 69.5
+            - 22.5
+            - 67.5
             - 1.5
+            r: 7
             radius_rounded: 1.5
             shape: oring
             type: positive
             width: 4
       - - - depth: 3.0
             height: 10
-            id: 2.0
+            id: 4.0
             pos:
-            - -24.5
-            - 69.5
+            - -22.5
+            - 67.5
             - 1.5
+            r: 7
             radius_rounded: 1.5
             shape: oring
             type: positive
             width: 4
       - - - depth: 3.0
             height: 10
-            id: 2.0
+            id: 4.0
             pos:
-            - -24.5
-            - -69.5
+            - -22.5
+            - -67.5
             - 4.5
+            r: 7
             radius_rounded: 1.5
             shape: oring
             type: positive
             width: 4
       - - - depth: 3.0
             height: 10
-            id: 2.0
+            id: 4.0
             pos:
-            - 24.5
-            - -69.5
+            - 22.5
+            - -67.5
             - 4.5
+            r: 7
             radius_rounded: 1.5
             shape: oring
             type: positive
             width: 4
       - - - depth: 3.0
             height: 10
-            id: 2.0
+            id: 4.0
             pos:
-            - 24.5
-            - 69.5
+            - 22.5
+            - 67.5
             - 4.5
+            r: 7
             radius_rounded: 1.5
             shape: oring
             type: positive
             width: 4
       - - - depth: 3.0
             height: 10
-            id: 2.0
+            id: 4.0
             pos:
-            - -24.5
-            - 69.5
+            - -22.5
+            - 67.5
             - 4.5
+            r: 7
             radius_rounded: 1.5
             shape: oring
             type: positive
             width: 4
       - depth: 3.0
         height: 10
-        id: 2.0
+        id: 4.0
         pos:
-        - -24.5
-        - -69.5
+        - -22.5
+        - -67.5
         - 1.5
+        r: 7
         radius_rounded: 1.5
         shape: oring
         type: positive
@@ -5452,6 +5463,7 @@ thing:
     - 0
     - 0
     - 0
+    radius: 7
     radius_rounded: 1.5
     run_action: true
     run_oomp: true
@@ -5495,7 +5507,7 @@ thing:
     wait_for_completion: true
     width: 4
   components_string:
-  - oobb_rounded_rectangle_rounded_shape_positive_type_6_depth_true_run_oomp_populate_true_run_oomp_true_run_action_true_run_svg_false_generate_stl_none_save_type_true_generate_png_true_wait_for_completion_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_10_height_basic_oobb_name_4_width_true_generate_dxf_1.5_radius_rounded_59_149_6_size
+  - oobb_rounded_rectangle_rounded_shape_positive_type_6_depth_true_run_oomp_populate_true_run_oomp_true_run_action_true_run_svg_false_generate_stl_none_save_type_true_generate_png_true_wait_for_completion_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_10_height_basic_oobb_name_4_width_true_generate_dxf_7_radius_1.5_radius_rounded_59_149_6_size
   - oobb_holes_shape_p_type_6_depth_true_run_oomp_populate_true_run_oomp_true_run_action_true_run_svg_false_generate_stl_none_save_type_true_generate_png_true_wait_for_completion_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_10_height_basic_oobb_name_4_width_true_generate_dxf_true_both_holes_all_holes
   depth: 6
   description: default basic 4x10x0
@@ -5565,6 +5577,7 @@ thing:
     width: 4
   oobb_name: basic
   oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
     actions:
     - command: text_jinja_template
       convert_to_pdf: false

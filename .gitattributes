@@ -1,7 +1,8 @@
 # Published manifests hash exact artifact bytes. Do not normalize generated files.
 /parts/** -text whitespace=cr-at-eol
 
-# Navigation is portable text and contains no copied CAD artifacts.
+# Keep navigation Markdown portable and printable meshes byte-identical.
 /navigation_oobb/** text eol=lf
+/navigation_oobb/**/*.stl binary
 # Preserve the vendored renderer bytes used by presentation provenance hashes.
 /presentation/scripts/render_catalogue.py -text whitespace=cr-at-eol

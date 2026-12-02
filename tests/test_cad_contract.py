@@ -20,6 +20,20 @@ def load(name,path):
 
 
 class CadContractTests(unittest.TestCase):
+    def test_native_strip_keeps_placement_and_uses_the_long_axis(self):
+        adapter = load("rounded_slot_contract", PROJECT / "components/rounded_slot/working.py")
+        for width, height, angle in ((14, 59, 90), (59, 14, 0)):
+            outline = dict(type="rotation", pos=[3, 2, 1], rot=[10, 20, 30],
+                           objects=[], intent=dict(shape="oobb_rounded_rectangle_rounded",
+                                                  size=[width, height, 6], radius=7, radius_rounded=1.5))
+            result = adapter.slot_outline(outline)
+            self.assertEqual((result["pos"], result["rot"]), (outline["pos"], outline["rot"]))
+            slot, = result["objects"]
+            self.assertEqual((slot["shape"], slot["width"], slot["r"], slot["h"]), ("slot", 45, 7, 6))
+            self.assertEqual(slot["rot"], [0, 0, angle])
+            self.assertEqual(slot["intent"]["radius_rounded"], 1.5)
+            self.assertEqual(outline["objects"], [])
+
     def test_populate_declares_type_and_output_flags(self):
         writer=Mock()
         helpers=SimpleNamespace(build_oomp_id=lambda item:'sample',write_extras=writer)
@@ -66,11 +80,18 @@ class CadContractTests(unittest.TestCase):
         with patch.dict(sys.modules,{'oobb':SimpleNamespace(append_full=append), 'oobb_solidcraft':SimpleNamespace(api=SimpleNamespace(append_full=append)), 'scad_help':SimpleNamespace()}):
             scad=load('scad_recipe_contract',PROJECT/'working_scad.py')
             native=load('native_recipe_contract',PROJECT/'working_solidcraft.py')
-            for width,height,depth in ((1,1,3),(3,3,3),(3,3,6)):
+            for width,height,depth in ((1,1,3),(1,4,3),(4,1,6),(3,3,3),(3,3,6)):
                 a,b={'requests':[]},{'requests':[]}
                 scad.get_plate(a,width=width,height=height,depth=depth)
                 native.get_plate(b,width=width,height=height,depth=depth)
                 self.assertEqual(a,b)
+                outline, holes = a['requests']
+                if width == height == 1:
+                    self.assertEqual(outline['shape'], 'oobb_plate')
+                else:
+                    self.assertEqual(outline['radius'], 7)
+                    self.assertEqual(outline['radius_rounded'], 1.5)
+                self.assertNotIn('radius', holes)
             with patch.object(native,'get_plate',return_value='edited'):
                 self.assertEqual(working_cad.resolve_builder(native,{'oobb_details':{'oobb_type':'plate'}})({}),'edited')
                 self.assertIsNot(working_cad.resolve_builder(scad,{'oobb_details':{'oobb_type':'plate'}}),native.get_plate)

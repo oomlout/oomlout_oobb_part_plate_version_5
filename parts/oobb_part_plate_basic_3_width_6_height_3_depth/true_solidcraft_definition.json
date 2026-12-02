@@ -27,6 +27,7 @@
             89,
             0.0
           ],
+          "radius": 7,
           "pos": [
             0,
             0,
@@ -46,6 +47,7 @@
               89,
               3
             ],
+            "radius": 7,
             "pos": [
               0,
               0,
@@ -65,12 +67,12 @@
             86.0,
             1.5
           ],
+          "radius": 5.5,
           "pos": [
             0,
             0,
             0
           ],
-          "radius": 3.5,
           "intent": {
             "depth": 3,
             "height": 6,
@@ -85,6 +87,7 @@
               89,
               3
             ],
+            "radius": 7,
             "pos": [
               0,
               0,
@@ -104,12 +107,12 @@
             86.0,
             1.5
           ],
+          "radius": 5.5,
           "pos": [
             0,
             0,
             1.5
           ],
-          "radius": 3.5,
           "intent": {
             "depth": 3,
             "height": 6,
@@ -124,6 +127,7 @@
               89,
               3
             ],
+            "radius": 7,
             "pos": [
               0,
               0,
@@ -135,23 +139,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 79,
+            "depth": 75,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
               20.5,
-              39.5,
+              37.5,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               90,
               0,
               0
             ],
             "r": 1.5,
-            "h": 79,
+            "h": 75,
             "inclusion": "laser",
             "intent": {
               "depth": 3,
@@ -167,6 +171,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -177,23 +182,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 79,
+            "depth": 75,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
               20.5,
-              39.5,
+              37.5,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               90,
               0,
               0
             ],
             "r": 1.5,
-            "h": 79,
+            "h": 75,
             "inclusion": "3dpr",
             "intent": {
               "depth": 3,
@@ -209,6 +214,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -219,23 +225,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 79,
+            "depth": 75,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
               20.5,
-              39.5,
+              37.5,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               90,
               0,
               0
             ],
             "r": 1.5,
-            "h": 79,
+            "h": 75,
             "inclusion": "true",
             "intent": {
               "depth": 3,
@@ -251,6 +257,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -263,23 +270,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 79,
+            "depth": 75,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
               -20.5,
-              39.5,
+              37.5,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               90,
               0,
               0
             ],
             "r": 1.5,
-            "h": 79,
+            "h": 75,
             "inclusion": "laser",
             "intent": {
               "depth": 3,
@@ -295,6 +302,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -305,23 +313,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 79,
+            "depth": 75,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
               -20.5,
-              39.5,
+              37.5,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               90,
               0,
               0
             ],
             "r": 1.5,
-            "h": 79,
+            "h": 75,
             "inclusion": "3dpr",
             "intent": {
               "depth": 3,
@@ -337,6 +345,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -347,23 +356,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 79,
+            "depth": 75,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
               -20.5,
-              39.5,
+              37.5,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               90,
               0,
               0
             ],
             "r": 1.5,
-            "h": 79,
+            "h": 75,
             "inclusion": "true",
             "intent": {
               "depth": 3,
@@ -379,6 +388,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -391,23 +401,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 79,
+            "depth": 75,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
               20.5,
-              39.5,
+              37.5,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               90,
               0,
               0
             ],
             "r": 1.5,
-            "h": 79,
+            "h": 75,
             "inclusion": "laser",
             "intent": {
               "depth": 3,
@@ -423,6 +433,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -433,23 +444,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 79,
+            "depth": 75,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
               20.5,
-              39.5,
+              37.5,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               90,
               0,
               0
             ],
             "r": 1.5,
-            "h": 79,
+            "h": 75,
             "inclusion": "3dpr",
             "intent": {
               "depth": 3,
@@ -465,6 +476,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -475,23 +487,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 79,
+            "depth": 75,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
               20.5,
-              39.5,
+              37.5,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               90,
               0,
               0
             ],
             "r": 1.5,
-            "h": 79,
+            "h": 75,
             "inclusion": "true",
             "intent": {
               "depth": 3,
@@ -507,6 +519,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -519,23 +532,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 79,
+            "depth": 75,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
               -20.5,
-              39.5,
+              37.5,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               90,
               0,
               0
             ],
             "r": 1.5,
-            "h": 79,
+            "h": 75,
             "inclusion": "laser",
             "intent": {
               "depth": 3,
@@ -551,6 +564,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -561,23 +575,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 79,
+            "depth": 75,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
               -20.5,
-              39.5,
+              37.5,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               90,
               0,
               0
             ],
             "r": 1.5,
-            "h": 79,
+            "h": 75,
             "inclusion": "3dpr",
             "intent": {
               "depth": 3,
@@ -593,6 +607,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -603,23 +618,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 79,
+            "depth": 75,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
               -20.5,
-              39.5,
+              37.5,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               90,
               0,
               0
             ],
             "r": 1.5,
-            "h": 79,
+            "h": 75,
             "inclusion": "true",
             "intent": {
               "depth": 3,
@@ -635,6 +650,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -647,23 +663,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 34,
+            "depth": 30,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
-              -17.0,
+              -15.0,
               43.0,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               0,
               90,
               0
             ],
             "r": 1.5,
-            "h": 34,
+            "h": 30,
             "inclusion": "laser",
             "intent": {
               "depth": 3,
@@ -679,6 +695,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -689,23 +706,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 34,
+            "depth": 30,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
-              -17.0,
+              -15.0,
               43.0,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               0,
               90,
               0
             ],
             "r": 1.5,
-            "h": 34,
+            "h": 30,
             "inclusion": "3dpr",
             "intent": {
               "depth": 3,
@@ -721,6 +738,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -731,23 +749,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 34,
+            "depth": 30,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
-              -17.0,
+              -15.0,
               43.0,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               0,
               90,
               0
             ],
             "r": 1.5,
-            "h": 34,
+            "h": 30,
             "inclusion": "true",
             "intent": {
               "depth": 3,
@@ -763,6 +781,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -775,23 +794,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 34,
+            "depth": 30,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
-              -17.0,
+              -15.0,
               -43.0,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               0,
               90,
               0
             ],
             "r": 1.5,
-            "h": 34,
+            "h": 30,
             "inclusion": "laser",
             "intent": {
               "depth": 3,
@@ -807,6 +826,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -817,23 +837,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 34,
+            "depth": 30,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
-              -17.0,
+              -15.0,
               -43.0,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               0,
               90,
               0
             ],
             "r": 1.5,
-            "h": 34,
+            "h": 30,
             "inclusion": "3dpr",
             "intent": {
               "depth": 3,
@@ -849,6 +869,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -859,23 +880,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 34,
+            "depth": 30,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
-              -17.0,
+              -15.0,
               -43.0,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               0,
               90,
               0
             ],
             "r": 1.5,
-            "h": 34,
+            "h": 30,
             "inclusion": "true",
             "intent": {
               "depth": 3,
@@ -891,6 +912,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -903,23 +925,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 34,
+            "depth": 30,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
-              -17.0,
+              -15.0,
               43.0,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               0,
               90,
               0
             ],
             "r": 1.5,
-            "h": 34,
+            "h": 30,
             "inclusion": "laser",
             "intent": {
               "depth": 3,
@@ -935,6 +957,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -945,23 +968,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 34,
+            "depth": 30,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
-              -17.0,
+              -15.0,
               43.0,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               0,
               90,
               0
             ],
             "r": 1.5,
-            "h": 34,
+            "h": 30,
             "inclusion": "3dpr",
             "intent": {
               "depth": 3,
@@ -977,6 +1000,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -987,23 +1011,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 34,
+            "depth": 30,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
-              -17.0,
+              -15.0,
               43.0,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               0,
               90,
               0
             ],
             "r": 1.5,
-            "h": 34,
+            "h": 30,
             "inclusion": "true",
             "intent": {
               "depth": 3,
@@ -1019,6 +1043,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -1031,23 +1056,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 34,
+            "depth": 30,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
-              -17.0,
+              -15.0,
               -43.0,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               0,
               90,
               0
             ],
             "r": 1.5,
-            "h": 34,
+            "h": 30,
             "inclusion": "laser",
             "intent": {
               "depth": 3,
@@ -1063,6 +1088,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -1073,23 +1099,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 34,
+            "depth": 30,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
-              -17.0,
+              -15.0,
               -43.0,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               0,
               90,
               0
             ],
             "r": 1.5,
-            "h": 34,
+            "h": 30,
             "inclusion": "3dpr",
             "intent": {
               "depth": 3,
@@ -1105,6 +1131,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -1115,23 +1142,23 @@
           {
             "type": "positive",
             "shape": "cylinder",
-            "depth": 34,
+            "depth": 30,
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 1.5,
             "pos": [
-              -17.0,
+              -15.0,
               -43.0,
               1.5
             ],
-            "radius": 1.5,
             "rot": [
               0,
               90,
               0
             ],
             "r": 1.5,
-            "h": 34,
+            "h": 30,
             "inclusion": "true",
             "intent": {
               "depth": 3,
@@ -1147,6 +1174,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -1163,12 +1191,13 @@
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 7,
             "pos": [
-              -17.0,
-              -39.5,
+              -15.0,
+              -37.5,
               1.5
             ],
-            "id": 2.0,
+            "id": 4.0,
             "intent": {
               "depth": 3,
               "height": 6,
@@ -1183,6 +1212,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -1199,12 +1229,13 @@
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 7,
             "pos": [
-              17.0,
-              -39.5,
+              15.0,
+              -37.5,
               1.5
             ],
-            "id": 2.0,
+            "id": 4.0,
             "intent": {
               "depth": 3,
               "height": 6,
@@ -1219,6 +1250,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -1235,12 +1267,13 @@
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 7,
             "pos": [
-              17.0,
-              39.5,
+              15.0,
+              37.5,
               1.5
             ],
-            "id": 2.0,
+            "id": 4.0,
             "intent": {
               "depth": 3,
               "height": 6,
@@ -1255,6 +1288,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -1271,12 +1305,13 @@
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 7,
             "pos": [
-              -17.0,
-              39.5,
+              -15.0,
+              37.5,
               1.5
             ],
-            "id": 2.0,
+            "id": 4.0,
             "intent": {
               "depth": 3,
               "height": 6,
@@ -1291,6 +1326,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -1307,12 +1343,13 @@
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 7,
             "pos": [
-              -17.0,
-              -39.5,
+              -15.0,
+              -37.5,
               1.5
             ],
-            "id": 2.0,
+            "id": 4.0,
             "intent": {
               "depth": 3,
               "height": 6,
@@ -1327,6 +1364,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -1343,12 +1381,13 @@
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 7,
             "pos": [
-              17.0,
-              -39.5,
+              15.0,
+              -37.5,
               1.5
             ],
-            "id": 2.0,
+            "id": 4.0,
             "intent": {
               "depth": 3,
               "height": 6,
@@ -1363,6 +1402,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -1379,12 +1419,13 @@
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 7,
             "pos": [
-              17.0,
-              39.5,
+              15.0,
+              37.5,
               1.5
             ],
-            "id": 2.0,
+            "id": 4.0,
             "intent": {
               "depth": 3,
               "height": 6,
@@ -1399,6 +1440,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -1415,12 +1457,13 @@
             "height": 6,
             "width": 3,
             "radius_rounded": 1.5,
+            "radius": 7,
             "pos": [
-              -17.0,
-              39.5,
+              -15.0,
+              37.5,
               1.5
             ],
-            "id": 2.0,
+            "id": 4.0,
             "intent": {
               "depth": 3,
               "height": 6,
@@ -1435,6 +1478,7 @@
                 89,
                 3
               ],
+              "radius": 7,
               "pos": [
                 0,
                 0,
@@ -1450,12 +1494,13 @@
           "height": 6,
           "width": 3,
           "radius_rounded": 1.5,
+          "radius": 7,
           "pos": [
-            -17.0,
-            -39.5,
+            -15.0,
+            -37.5,
             1.5
           ],
-          "id": 2.0,
+          "id": 4.0,
           "intent": {
             "depth": 3,
             "height": 6,
@@ -1470,6 +1515,7 @@
               89,
               3
             ],
+            "radius": 7,
             "pos": [
               0,
               0,
@@ -1492,6 +1538,7 @@
           89,
           3
         ],
+        "radius": 7,
         "pos": [
           0,
           0,
@@ -7647,6 +7694,7 @@
         89,
         3
       ],
+      "radius": 7,
       "pos": [
         0,
         0,
@@ -7671,7 +7719,7 @@
     }
   ],
   "components_string": [
-    "{'depth': 3, 'height': 6, 'oobb_name': 'basic', 'width': 3, 'mode': 'true', 'type': 'positive', 'shape': 'oobb_rounded_rectangle_rounded', 'radius_rounded': 1.5, 'size': [44, 89, 3], 'pos': [0, 0, 0]}",
+    "{'depth': 3, 'height': 6, 'oobb_name': 'basic', 'width': 3, 'mode': 'true', 'type': 'positive', 'shape': 'oobb_rounded_rectangle_rounded', 'radius_rounded': 1.5, 'size': [44, 89, 3], 'radius': 7, 'pos': [0, 0, 0]}",
     "{'depth': 3, 'height': 6, 'oobb_name': 'basic', 'width': 3, 'mode': 'true', 'type': 'p', 'shape': 'oobb_holes', 'both_holes': True, 'holes': 'all', 'pos': [0, 0, 0]}"
   ],
   "bip_39_2_word_array": [
@@ -7745,6 +7793,7 @@
     "width": 3
   },
   "oomlout_ai_roboclick_1": {
+    "action_name": "step_0_jinja_template_label_oomp.svg",
     "actions": [
       {
         "command": "text_jinja_template",
@@ -7991,6 +8040,7 @@
       "width": 3
     },
     "oomlout_ai_roboclick_1": {
+      "action_name": "step_0_jinja_template_label_oomp.svg",
       "actions": [
         {
           "command": "text_jinja_template",
@@ -8193,6 +8243,7 @@
           89,
           3
         ],
+        "radius": 7,
         "pos": [
           0,
           0,
@@ -8522,7 +8573,7 @@
   },
   "builder": {
     "path": "C:\\gh\\oomlout_oobb_part_plate_version_5\\working_solidcraft.py",
-    "sha256": "bad3642e24463e17591a0fbcca16fc9f55800daaa4d06ad9f4d84acca12ca551",
+    "sha256": "f2ad6a41dae72f9e928ce65721b28e6fde84e91658a3db3310f57abeedd35875",
     "function": "get_plate",
     "api": "solidcraft"
   },

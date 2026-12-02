@@ -26,7 +26,8 @@ The image envelope is measured from the mesh, not a hole-spacing specification.
 Each part has `3dpr_presentation.png` and `true_presentation.png`, 1600 × 1000 px,
 beside the production meshes. Both include an AI notice. Canonical part pages
 show the print-adjusted sheet; both variants are available in the part folder.
-Navigation references the same images without copying them.
+Navigation links to those images. Each size leaf also contains the print-adjusted
+`3dpr_solidcraft.stl`, copied byte for byte from its canonical part folder.
 
 `catalogue.json` records source and image SHA256 hashes, measured dimensions,
 the Blender version and worker hash. Unchanged published sheets are reused.
@@ -40,7 +41,7 @@ sheets including small, thin, long and thick plates. Digital rendering does not
 establish physical print quality or fit.
 
 Run `python presentation/scripts/verify_plates.py` after generation. It checks
-all source/image hashes, image sizes, README links and lightweight navigation,
+all source/image hashes, image sizes, local README links and navigation STL hashes,
 then writes contact sheets and an audit to ignored `build/presentation/qa/`.
 
 ## Build review — 14 November 2026

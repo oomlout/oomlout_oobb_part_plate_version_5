@@ -33,8 +33,9 @@ class NavigationTests(unittest.TestCase):
         (obsolete / "large.stl").write_bytes(b"old duplicate")
         navigation.generate_navigation(self.parts)
         leaf = self.root / "navigation_oobb/oobb/plate/5_width"
-        self.assertEqual({p.name for p in leaf.iterdir()}, {"README.md", "oomp_id.txt"})
+        self.assertEqual({p.name for p in leaf.iterdir()}, {"README.md", "oomp_id.txt", "3dpr_solidcraft.stl"})
         self.assertEqual((leaf / "oomp_id.txt").read_text(), self.part_id + "\n")
+        self.assertEqual((leaf / "3dpr_solidcraft.stl").read_bytes(), b"test mesh")
         self.assertFalse(obsolete.exists())
         self.assertEqual((self.part / "3dpr_solidcraft.stl").read_bytes(), b"test mesh")
         self.assertIn("All details are retained", (leaf / "README.md").read_text())
@@ -43,6 +44,8 @@ class NavigationTests(unittest.TestCase):
         for page in self.root.rglob("*.md"):
             self.assertNotIn("| File | Bytes |", page.read_text())
             for target in re.findall(r'\]\(([^)]+)\)', page.read_text()):
+                if target.startswith("https://"):
+                    continue
                 self.assertTrue((page.parent / unquote(target)).exists(), (page, target))
                 self.assertFalse(target.endswith("README.md"), (page, target))
         for page in (self.root / "README.md", self.part / "README.md"):

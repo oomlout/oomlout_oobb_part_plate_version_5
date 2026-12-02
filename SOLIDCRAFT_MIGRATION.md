@@ -261,7 +261,10 @@ Native builds export and verify STEP. STL export is off by default; enable it wi
 ## Geometry decisions and failed approaches worth remembering
 
 The 3x3x3 plate is **44 x 44 x 3 mm**, centered in XY, with Z from 0 to 3 mm.
-Its outline has 5 mm plan-view corner radius and 1.5 mm upper/lower edge rounding.
+Its outline has a 7 mm plan-view corner radius and 1.5 mm upper/lower edge rounding.
+On a 14 mm-wide strip the corner arcs meet to form semicircular ends. The project
+worker extrudes a constrained slot sketch and fillets its top and bottom rims.
+The 1×1 plate uses its existing 14 mm diameter cylindrical base.
 The 25 through-holes comprise nine large holes on the 15 mm grid and sixteen
 smaller intermediate holes on the 7.5 mm grid. Mode-specific radii come from the
 actual builder and catalog, not newly typed nominal measurements.
@@ -278,7 +281,7 @@ are still rejected, rather than silently approximated.
 **Do not simply join all the tangent rim pieces in SolidCraft.** The first pilot
 attempts failed Boolean union, or produced a kernel warning about displacement /
 rotation retries. Such warnings fail the native health check. The working native
-construction is one box, four vertical 5 mm fillets, then the top and bottom rim
+construction for larger rectangular plates is one box, four vertical 7 mm fillets, then the top and bottom rim
 fillets at the exact 1.5 mm radius. SolidCraft follows the tangent rim chain from
 one exact edge midpoint per rim. Then translate to the legacy XY origin and apply
 the native hole-family features. The native plan retains the expanded legacy CSG for
@@ -295,7 +298,7 @@ testing changes family radii in separate verification documents, never in the de
 Legacy `oring.id` is misleadingly named: its renderer uses
 `major_radius = id + depth/2`, and `minor_radius = depth/2`.
 Do not divide `id` by two during migration. The plate's corner toruses therefore
-have major radius 3.5 mm and minor radius 1.5 mm.
+have major radius 5.5 mm and minor radius 1.5 mm.
 
 ## Independent validation details
 

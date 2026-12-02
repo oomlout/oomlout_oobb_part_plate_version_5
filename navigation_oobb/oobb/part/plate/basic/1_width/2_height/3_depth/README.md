@@ -1,14 +1,14 @@
 # Oobb Part Plate Basic 1 Width 2 Height 3 Depth
 
-AI-generated images and instructions. Errors possible.
+AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
 
 A single-piece OOBB plate for modular prototyping and mounting. The plate has a regular hole grid and is supplied as editable CAD, printable meshes and a laser-cut outline.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-![AI-generated CAD preview of Oobb Part Plate Basic 1 Width 2 Height 3 Depth](../../../../../../../../parts/oobb_part_plate_basic_1_width_2_height_3_depth/3dpr_presentation.png)
+[![CAD preview of Oobb Part Plate Basic 1 Width 2 Height 3 Depth](../../../../../../../../parts/oobb_part_plate_basic_1_width_2_height_3_depth/3dpr_presentation.png)](../../../../../../../../parts/oobb_part_plate_basic_1_width_2_height_3_depth/)
 
 ## Details
 
@@ -99,6 +99,7 @@ oobb_details:
   run_solidcraft: true
   width: 1
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -272,8 +273,10 @@ width: 1
 
 ## Parts
 
-One printed plate. The nominal and print-adjusted models are alternatives. No mounting hardware is specified for this standalone part.
+One printed plate.
+
+[Print-adjusted STL](../../../../../../../../parts/oobb_part_plate_basic_1_width_2_height_3_depth/3dpr_solidcraft.stl) · [Laser-cut DXF](../../../../../../../../parts/oobb_part_plate_basic_1_width_2_height_3_depth/laser_flat.dxf) · [Nominal STEP](../../../../../../../../parts/oobb_part_plate_basic_1_width_2_height_3_depth/true.step) · [Editable SolidCraft model](../../../../../../../../parts/oobb_part_plate_basic_1_width_2_height_3_depth/true.solidcraft) · [OpenSCAD source](../../../../../../../../parts/oobb_part_plate_basic_1_width_2_height_3_depth/3dpr.scad)
 
 ## Assembly
 
-This is a single-piece part; no assembly is required. Download the print-adjusted SolidCraft STL for slicing, or the DXF for a laser-cut outline.
+The plate prints as one piece. Choose mounting hardware to suit the application.

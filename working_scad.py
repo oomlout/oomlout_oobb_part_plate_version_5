@@ -178,6 +178,7 @@ def get_plate(thing, **kwargs):
             hei = (height *15)-1
             dep = depth
             size = [wid, hei, dep]
+            p3.setdefault("radius", min(7, wid / 2, hei / 2))
             p3["radius_rounded"] = 1.5
             p3["size"] = size
             #p3["holes"] = True         uncomment to include default holes

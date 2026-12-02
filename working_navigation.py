@@ -1,7 +1,8 @@
-"""Generate Markdown navigation and OOMP ID text files from active parts only."""
+"""Publish catalogue pages and printable navigation leaves from active parts."""
 import os
 from pathlib import Path
 import re
+import shutil
 import tempfile
 from urllib.parse import quote
 
@@ -9,9 +10,11 @@ import yaml
 
 START = "<!-- oobb-presentation:start -->"
 END = "<!-- oobb-presentation:end -->"
-NOTICE = "AI-generated images and instructions. Errors possible."
-ORIGIN = ("This is an entirely AI-generated coding project. The generated outputs are included and usually work, "
-          "but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.")
+NOTICE = "AI-generated CAD images and instructions. Errors possible."
+ORIGIN = ("This is an entirely AI-generated coding project. The source code is largely unreadable by humans, "
+          "but usable generated files are included. It is published so others can use their own AI tools "
+          "to understand, modify and regenerate the design.")
+PRINT_STL = "3dpr_solidcraft.stl"
 
 
 def generated_markdown(path, body):
@@ -58,7 +61,7 @@ def part_page(part, source, page, navigation):
              "", ORIGIN, ""]
     for name in ("3dpr_presentation.png", "3dpr_solidcraft.png", "3dpr.png", "true_solidcraft.png", "initial_generated.png"):
         if (source / name).is_file():
-            lines += [f"![AI-generated CAD preview of {text(title)}]({link(source / name, page)})", ""]
+            lines += [f"[![CAD preview of {text(title)}]({link(source / name, page)})]({link(source, page)}/)", ""]
             break
     lines += ["## Details", "", f"**Full OOMP ID:** `{part_id}`", "",
               f"[Part folder]({link(source, page)}/) · "
@@ -78,10 +81,13 @@ def part_page(part, source, page, navigation):
     fence = "`" * max(3, max((len(m[0]) + 1 for m in re.finditer(r"`+", metadata)), default=3))
     lines += ["", "<details>", "<summary>Full part details: all working.yaml fields</summary>",
               "", f"{fence}yaml", metadata, fence, "", "</details>", ""]
-    lines += ["## Parts", "", "One printed plate. The nominal and print-adjusted models are alternatives. "
-              "No mounting hardware is specified for this standalone part.", "",
-              "## Assembly", "", "This is a single-piece part; no assembly is required. "
-              "Download the print-adjusted SolidCraft STL for slicing, or the DXF for a laser-cut outline.", ""]
+    lines += ["## Parts", "", "One printed plate.", ""]
+    downloads = [(PRINT_STL, "Print-adjusted STL"), ("laser_flat.dxf", "Laser-cut DXF"),
+                 ("true.step", "Nominal STEP"), ("true.solidcraft", "Editable SolidCraft model"),
+                 ("3dpr.scad", "OpenSCAD source")]
+    lines += [" · ".join(f"[{label}]({link(source / name, page)})"
+                         for name, label in downloads if (source / name).is_file()),
+              "", "## Assembly", "", "The plate prints as one piece. Choose mounting hardware to suit the application.", ""]
     return "\n".join(lines)
 
 
@@ -120,6 +126,7 @@ def generate_navigation(folder="parts", sort=None):
     if any(a != b and a in b.parents for a in leaves for b in leaves):
         raise ValueError("A part navigation path cannot also be a category")
 
+    meshes = {}
     pages = {}
     canonical_pages = {}
     directories = {Path(".")}
@@ -128,6 +135,8 @@ def generate_navigation(folder="parts", sort=None):
         directories.update(relative.parents)
         pages[relative / "README.md"] = part_page(part, source, navigation / relative / "README.md", navigation)
         pages[relative / "oomp_id.txt"] = part.get("id", source.name) + "\n"
+        if (source / PRINT_STL).is_file():
+            meshes[relative / PRINT_STL] = source / PRINT_STL
         canonical = source / "README.md"
         canonical_pages[canonical] = generated_markdown(canonical, part_page(part, source, canonical, navigation))
     for relative in sorted(directories, key=str):
@@ -160,11 +169,11 @@ def generate_navigation(folder="parts", sort=None):
         if not preview.is_file():
             preview = source / "3dpr_solidcraft.png"
         if preview.is_file():
-            hero = [f"![AI-generated CAD preview of an OOBB plate]({link(preview, project / 'README.md')})", "",
+            hero = [f"[![CAD preview of an OOBB plate]({link(preview, project / 'README.md')})]({link(source, project / 'README.md')}/)", "",
                     f"Representative plate: [{text(source.name)}]({link(source, project / 'README.md')}/).", ""]
             break
     root_lines = ["# OOBB plates", "", NOTICE, "", "## Summary", "",
-                  "Parametric OOBB plates for modular prototyping and mounting. "
+                  "Mount components on the 15 mm hole grid used by the [OOBB system](https://github.com/oomlout/oomlout_oobb_version_5). "
                   "This repository includes editable SolidCraft and OpenSCAD sources, print-adjusted STL files and laser-cut outlines.",
                   "", ORIGIN, "", *hero, "## Details", "",
                   f"The current generated catalogue contains **{len(leaves)} {'part' if len(leaves) == 1 else 'parts'}**. "
@@ -172,11 +181,12 @@ def generate_navigation(folder="parts", sort=None):
                   "Run `python action_make_all.py` to rebuild the configured selection. "
                   "Run `python working_navigation.py` to refresh only documentation and navigation.", "",
                   "OpenSCAD STL export is disabled in make-all; printable meshes come from SolidCraft. "
-                  "Navigation contains Markdown and OOMP ID text files linking to the canonical files in `parts`.", "",
+                  "Each size folder in navigation includes its print-adjusted STL.", "",
                   "Run `python render_plates.py` to refresh the studio renders and documentation. "
                   "Unchanged meshes reuse their existing renders."]
     root_lines += ["", "Width and height use the 15 mm OOBB grid. Depth is in millimetres. "
-                   "Each part folder contains its files and complete metadata.", "", "## Parts", "",
+                   "Plate corners have a 7 mm radius. One-cell-wide strips have semicircular ends, and 1×1 plates are 14 mm diameter discs. "
+                   "The files have been checked digitally. Physical fit has not been tested for this release.", "", "## Parts", "",
                    "Choose one plate for the required size. Native nominal and print-adjusted models are alternatives. "
                    "Application-specific mounting hardware is not included in this catalogue.", "", "## Assembly", "",
                    "Each plate is a single piece. Download its print-adjusted STL and prepare it in your slicer, "
@@ -193,23 +203,26 @@ def generate_navigation(folder="parts", sort=None):
             target = replacement / relative
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_text(content, encoding="utf-8")
+        for relative, source in meshes.items():
+            shutil.copyfile(source, replacement / relative)
+        outputs = pages.keys() | meshes.keys()
         assert navigation.parent == project and stage.parent == project
         for target, content in canonical_pages.items():
             target.write_text(content, encoding="utf-8")
         navigation.mkdir(exist_ok=True)
-        for relative in pages:
+        for relative in outputs:
             target = navigation / relative
             target.parent.mkdir(parents=True, exist_ok=True)
             os.replace(replacement / relative, target)
         for target in navigation.rglob("*"):
-            if target.is_file() and target.relative_to(navigation) not in pages:
+            if target.is_file() and target.relative_to(navigation) not in outputs:
                 assert target.resolve().is_relative_to(navigation)
                 target.unlink()
         for target in sorted((p for p in navigation.rglob("*") if p.is_dir()), key=lambda p: len(p.parts), reverse=True):
             if not any(target.iterdir()):
                 assert target.resolve().is_relative_to(navigation)
                 target.rmdir()
-    result = {"parts": len(leaves), "navigation_files": len(pages),
+    result = {"parts": len(leaves), "navigation_files": len(outputs),
               "navigation_bytes": sum(p.stat().st_size for p in navigation.rglob("*") if p.is_file())}
     print(f"Generated OOBB navigation: {result}")
     return result
