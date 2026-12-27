@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_3_height_9_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 3 - 9 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/r66vea_1
+  bip: https://oom.lt/bip/battle_scheme_traffic_fresh_1
+  md5: https://oom.lt/md5/135817_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_3_height_9_depth_1
+stl_sha256: 037f2f8d0d6c49478a9841576352ab588d8fff743786e0aa39a9327a92279639
+scad_sha256: acd8a8fe07c785844f4462cb3d9c857a8086a51f0a02635a4665325676763eb8
+filament: 1
+quantity: 1
+png_sha256: 10bde376cb7afffa9f805f7af076690b73f39436dcf45a9f998c7d5b5f48bc42

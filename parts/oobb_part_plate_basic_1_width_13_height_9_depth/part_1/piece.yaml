@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_13_height_9_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 13 - 9 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/7bsm1i_1
+  bip: https://oom.lt/bip/rookie_gospel_enough_soap_1
+  md5: https://oom.lt/md5/bbcc99_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_13_height_9_depth_1
+stl_sha256: c1ce1e6e66174a35d197f0bfa6694d9862cf27559dae281c6b8378fcd260c843
+scad_sha256: 8172494e979a512967b45ca79f6ed0ac52e730f21f82f53129dae80200261f47
+filament: 1
+quantity: 1
+png_sha256: 678a9ea9316dc3a46cc2232038a8683c5183663b6c31749f9aeaff4353f01b19

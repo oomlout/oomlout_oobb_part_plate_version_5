@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_11_width_3_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 11 x 3 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/9k29le_1",
+      "bip": "https://oom.lt/bip/visual_mesh_know_salon_1",
+      "md5": "https://oom.lt/md5/f4f179_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_11_width_3_height_6_depth_1"
+    },
+    "stl_sha256": "d9fa9d70c41bb8fbf0bce4508e20859dca38f32ea284e0e8ec70d084a2aec95b",
+    "scad_sha256": "c1f9214d5fd1186348accc0ddbddc83e3febbd667edd9de64e2556b2561a2545",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "ca562f8e4d75ecba31aef490f483be41ad8ee57713ee0f66931db639769e0386"
+  }
+]

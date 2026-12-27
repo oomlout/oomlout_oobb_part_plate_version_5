@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_14_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 14 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3todfl_1",
+      "bip": "https://oom.lt/bip/ginger_brown_vanish_wall_1",
+      "md5": "https://oom.lt/md5/6203a3_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_14_height_3_depth_1"
+    },
+    "stl_sha256": "7e6379f8dc236ed3a0d595f8581a74a399d27cc0180ad7e7e2d78ddf617edcc2",
+    "scad_sha256": "b8d6c4ea8b0c15a85d9255dbffb869976817ff112b8d7a2d90a6da928749cee9",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "3a7b2d2264f79d8376a802668c539b0b5982cf0a7ce89d65d937508247c5f85f"
+  }
+]

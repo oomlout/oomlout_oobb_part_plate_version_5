@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_3_width_5_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 3 x 5 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/5p83jk_1",
+      "bip": "https://oom.lt/bip/must_spin_want_frost_1",
+      "md5": "https://oom.lt/md5/921a3f_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_3_width_5_height_6_depth_1"
+    },
+    "stl_sha256": "49021284408287068c9130dc4459e5ab99647fe437db464179b2832f10eecf65",
+    "scad_sha256": "3cd849da1d496b26ba879386bd41be7555aa18b66d1dac53dea4204badd2035d",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "66861ebd111f63c69ca182992416c5cc9e2da349365607caefe0542f7b6a6cb3"
+  }
+]

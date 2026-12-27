@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_7_height_6_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 7 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/91lmnk_1
+  bip: https://oom.lt/bip/treat_grass_unknown_piano_1
+  md5: https://oom.lt/md5/e7ccbf_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_7_height_6_depth_1
+stl_sha256: cf958f7939c29b7330820f2f41630875608904c403e117ef901f55739dc328a6
+scad_sha256: 8a397bf45bb0b66321c04f600180a431e60ab7ae6dd71ca1ad9a6821c307fb94
+filament: 1
+quantity: 1
+png_sha256: c5a005b0fcb6810e5516c4c68cf91794b68cf60690b3e9bf143feacef7b9ad2e

@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_13_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 13 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2mx4jd_1",
+      "bip": "https://oom.lt/bip/drum_office_victory_garden_1",
+      "md5": "https://oom.lt/md5/439333_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_13_height_3_depth_1"
+    },
+    "stl_sha256": "1ccb3865c72f20a85f6ab7291c54ab638fd13314ecf4258d5c31d9df79656949",
+    "scad_sha256": "a2230f3f79bcd3c84599be9c3584809539e7d476803fd1fe57737b12ad7a02ff",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "0895076513e0d901debf3601ed994a8604f248d5e38eb29858c796c88274f24d"
+  }
+]

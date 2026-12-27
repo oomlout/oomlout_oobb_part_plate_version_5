@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_12_height_9_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 12 - 9 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/5evjuv_1",
+      "bip": "https://oom.lt/bip/melt_tide_mom_wear_1",
+      "md5": "https://oom.lt/md5/8abc3a_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_12_height_9_depth_1"
+    },
+    "stl_sha256": "ecd1dbb00e9e7f192d82e04d47875194a3fe4d002665168b15adabc49815c9e0",
+    "scad_sha256": "e617359cbdb3e054a1bb7b3c604317a66c768f128623a0365f383957464698f1",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "18fd711ba6f56fc853fdfa3cc071168bf3377278d0fbc5ef8921be56b0a6872c"
+  }
+]

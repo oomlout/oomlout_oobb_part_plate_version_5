@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_10_width_10_height_6_depth
+index: 1
+role: plate
+name: OOBB plate 10 x 10 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/50hzon_1
+  bip: https://oom.lt/bip/letter_absent_asthma_object_1
+  md5: https://oom.lt/md5/808014_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_10_width_10_height_6_depth_1
+stl_sha256: 1fd37719c4238a4d99159877de9318e803cb0511a6c14180a405ac852d9c58fb
+scad_sha256: e1acd0f07b93a29d1875ce676d3496d99dce0908515e6ae72dea0f704a1de819
+filament: 1
+quantity: 1
+png_sha256: 45b4ec04f1a2f1c37d75b9af986ec43f269c20ca771450527e1167e4589d0c52

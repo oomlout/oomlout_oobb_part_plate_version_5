@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_10_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 10 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/tugdfk_1",
+      "bip": "https://oom.lt/bip/benefit_window_faculty_between_1",
+      "md5": "https://oom.lt/md5/153f6d_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_10_height_6_depth_1"
+    },
+    "stl_sha256": "aa9ab3764fc02556728330a23e632f760700cf4878161c413d98fee0180035d3",
+    "scad_sha256": "b583b3fd137c98060e1eaf22f8b0f63a404a1dc2bf9b12566f0ed16567d3f94f",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "4ed87d867df3e731a10a6c56f64f27c670bb7e0521bddfd096611dcf308673c9"
+  }
+]

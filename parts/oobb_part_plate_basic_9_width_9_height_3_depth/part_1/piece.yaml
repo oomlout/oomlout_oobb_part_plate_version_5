@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_9_width_9_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 9 x 9 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/7u5erc_1
+  bip: https://oom.lt/bip/silver_upper_simple_prize_1
+  md5: https://oom.lt/md5/c8dde3_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_9_width_9_height_3_depth_1
+stl_sha256: 76664f52b6abe09e90b192cfa9663da1e6fa398b259380b52ddb34ebdce1ae13
+scad_sha256: 68f89beb4f22404ff54802de795919495ef7d108e4535ea6e2c444f3a974b74f
+filament: 1
+quantity: 1
+png_sha256: 78002ca8112af6e5d0ecac35351a1fa20320186ca986e9719bfa2bb8f2fd5005

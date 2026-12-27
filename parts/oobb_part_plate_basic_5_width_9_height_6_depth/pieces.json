@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_5_width_9_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 5 x 9 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/nerajq_1",
+      "bip": "https://oom.lt/bip/awful_father_nephew_paper_1",
+      "md5": "https://oom.lt/md5/10aa76_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_5_width_9_height_6_depth_1"
+    },
+    "stl_sha256": "b98dd035251db69c2447e4101bc1e93d93e4fc2d52475852486a42e79e3cea03",
+    "scad_sha256": "a0d7b5e948858f2e05efc7c44d17ca943995773e31a5859b54802d28fd81cbf4",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "017c2a19efa3ec3bf57562e228a58c0986a845f8bd554e8762a0487a42780287"
+  }
+]

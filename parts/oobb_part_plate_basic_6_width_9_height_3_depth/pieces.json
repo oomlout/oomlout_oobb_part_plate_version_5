@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_6_width_9_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 6 x 9 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/8nv28f_1",
+      "bip": "https://oom.lt/bip/task_chimney_digital_orient_1",
+      "md5": "https://oom.lt/md5/de0500_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_6_width_9_height_3_depth_1"
+    },
+    "stl_sha256": "1011ddc3fa19b5921fbe80d788364a498ad0c88d7ff4fe356469e1337b6858c5",
+    "scad_sha256": "805279a78f64a4cb4eb0f364e687b53b1444aa2743dacc1235c992cd45d53274",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "5b498c5678c84f3fef6bb36a79601f35370b315410d8f1c14bad402715768f09"
+  }
+]

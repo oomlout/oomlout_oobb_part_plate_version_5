@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_11_height_15_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 11 - 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/7usv1f_1",
+      "bip": "https://oom.lt/bip/sing_pilot_february_resist_1",
+      "md5": "https://oom.lt/md5/c9549d_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_11_height_15_depth_1"
+    },
+    "stl_sha256": "532ea49def546fcb291fc358bfc624f634a45ab41dd56b9aa31f1fa978723711",
+    "scad_sha256": "c25e174a935ffd1e0c0b3002f31563be10dc7c0c845888feae12fab40b6aa6e6",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "15f957f2e27579a91907df335e3d0d9fa6e4baa96f9155a8da64e23b2c1ac3a3"
+  }
+]

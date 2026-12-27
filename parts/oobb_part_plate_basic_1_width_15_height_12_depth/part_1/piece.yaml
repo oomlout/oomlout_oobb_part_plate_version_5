@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_15_height_12_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 15 - 12 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/5yq1ep_1
+  bip: https://oom.lt/bip/occur_tunnel_reward_shine_1
+  md5: https://oom.lt/md5/98dd52_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_15_height_12_depth_1
+stl_sha256: c904ec50fb249e5062f4d201dceb38b85c14ae944f545ea46195ded26f9767c6
+scad_sha256: 49c547087d4737ebdba54f4eb792c8f6db9407696a64fc138efc7d1bf68df2be
+filament: 1
+quantity: 1
+png_sha256: 412a3ef2290bd58b0ef87aedd9b0dfd74901ac3ccdeb6b065d29ca2b4818f113

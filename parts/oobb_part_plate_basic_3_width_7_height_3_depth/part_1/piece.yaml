@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_3_width_7_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 3 x 7 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/51szgx_1
+  bip: https://oom.lt/bip/lift_husband_brass_art_1
+  md5: https://oom.lt/md5/816dfc_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_3_width_7_height_3_depth_1
+stl_sha256: d4c9e247786eb1eaad88971587dbf7c90d075a46cca2e62629d4479e813d4da2
+scad_sha256: 1d14523c989a041e95413c7a1d670fa7cea7f257c9b5768f8a026b61086b09f8
+filament: 1
+quantity: 1
+png_sha256: 63a944c3a4bba1222f3d72afab0b2a03d1226141f6d69f4ee75ef775ec01759b

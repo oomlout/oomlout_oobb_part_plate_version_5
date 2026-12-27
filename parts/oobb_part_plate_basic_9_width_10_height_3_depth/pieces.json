@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_9_width_10_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 9 x 10 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2ltucx_1",
+      "bip": "https://oom.lt/bip/drift_glance_dish_unusual_1",
+      "md5": "https://oom.lt/md5/42cc54_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_9_width_10_height_3_depth_1"
+    },
+    "stl_sha256": "33bb80bf042f9ac6c1cf170ce4d5b7b288ef5f3f99c96dc959c97c65617fe353",
+    "scad_sha256": "99155e513947aee5b142ba3e6c8f60c1e2379690a308c651b49396d9607a0b5e",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "fb1b65c8d8d74f4377f3fb2c0b66e171eff888714d29ba172d258065c32b0b0b"
+  }
+]

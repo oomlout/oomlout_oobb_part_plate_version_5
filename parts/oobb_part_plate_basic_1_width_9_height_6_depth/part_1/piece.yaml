@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_9_height_6_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 9 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6h36wy_1
+  bip: https://oom.lt/bip/planet_local_car_truck_1
+  md5: https://oom.lt/md5/a5f068_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_9_height_6_depth_1
+stl_sha256: 3ae1bf5b715590cc06b4aa4b5f5e7e6dcf27673674e4326f43554c132264dce6
+scad_sha256: 8950810e36434ba344ddd7b4ab90bf9382b2a579f0ce628d793b1150bca83b29
+filament: 1
+quantity: 1
+png_sha256: 67dd837c12643d177fff73524f838b6937c388b788b5a9d96788a68b3daffa3a

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_4_width_4_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 4 x 4 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/4lca0i_1
+  bip: https://oom.lt/bip/interest_prize_bargain_tongue_1
+  md5: https://oom.lt/md5/75b568_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_4_width_4_height_3_depth_1
+stl_sha256: fb3ec72c810926ba275f7f71670343aa579cb3b1faebddbb62199903c04132c3
+scad_sha256: 95e77e26401a420522bc047accd44cfaa2c98d77fbb51b94327ba0133ce49e44
+filament: 1
+quantity: 1
+png_sha256: ce31cb699b69dc4d7b0044edefc964c4149a481ee3e5c98d5edf73410da4459e

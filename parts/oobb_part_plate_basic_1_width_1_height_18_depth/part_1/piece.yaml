@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_1_height_18_depth
+index: 1
+role: plate
+name: OOBB disc 1 x 1 - 18 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/9z1tmo_1
+  bip: https://oom.lt/bip/zebra_treat_outside_cruel_1
+  md5: https://oom.lt/md5/ff9cfa_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_1_height_18_depth_1
+stl_sha256: ddd3c4ea3ddd1e4bf7804bb262791351fc4a749a51312757013f33a06f13d848
+scad_sha256: 8dca38b3bcf9f50009ae48b1b5cb3504d27b8db9f46f0b2268060943671f8898
+filament: 1
+quantity: 1
+png_sha256: 5007242a919749be1382e8b3b5fd19feed935c960fb435fd38fef04628847a62

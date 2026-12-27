@@ -174,4 +174,4 @@ if __name__ == "__main__":
     args = parser.parse_args()
     main(part_filter=args.filter, force=args.force, blender=args.blender, workers=args.workers)
     import working_navigation
-    working_navigation.generate_navigation(ROOT / "parts")
+    working_navigation.generate_navigation(ROOT / "parts", selected=args.filter)

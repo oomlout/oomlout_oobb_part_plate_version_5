@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_1_height_60_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB disc 1 x 1 - 60 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1wofnr_1",
+      "bip": "https://oom.lt/bip/couch_cereal_unknown_lumber_1",
+      "md5": "https://oom.lt/md5/30e4b3_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_1_height_60_depth_1"
+    },
+    "stl_sha256": "c296bf6cd43ddf32a3d49ae947692da452d49ed7d15a268f107bd52e4ebaaabe",
+    "scad_sha256": "e6128f2f148e312bdb0b2a3bae52bd79595ec04b5ce2112d0455b61f3a703c88",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "e6bdb8b453aa2067eb8ebbe302d0b78d8a169a648dbff205ee07081a04cc3842"
+  }
+]

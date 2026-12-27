@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_7_height_9_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 7 - 9 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/22u4kv_1",
+      "bip": "https://oom.lt/bip/crystal_deal_awful_more_1",
+      "md5": "https://oom.lt/md5/354704_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_7_height_9_depth_1"
+    },
+    "stl_sha256": "7f09a4e90f6e5657a9b4b828bc7ca558c0fca5e1cfaa6ec5d9c322a154ab169a",
+    "scad_sha256": "57ec7ba137f2f1ec0b572d2f542cc560f105c008c042b8f4995fbce1f53d63d8",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "972c20f96f8fd404a697b5c556e1430fb0ed00ba6985ce7a78f5aa53bd7ab895"
+  }
+]

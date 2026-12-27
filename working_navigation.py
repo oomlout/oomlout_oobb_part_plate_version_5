@@ -58,6 +58,9 @@ def category_order(path):
 def part_page(part, source, page, navigation):
     part_id = part.get("id", source.name)
     title = part.get("name_proper", part.get("name", part_id))
+    indexed = "fabrication" in part and (source/"pieces.json").is_file()
+    if indexed:
+        title = f"OOBB {part['fabrication']['form']} {part['width']} × {part['height']}, {part['depth']} mm"
     lines = [f"# {text(title)}", "", NOTICE, "", "## Summary", "",
              "A single-piece OOBB plate for modular prototyping and mounting. "
              "The plate has a regular hole grid and is supplied as editable CAD, printable meshes and a laser-cut outline.",
@@ -69,7 +72,7 @@ def part_page(part, source, page, navigation):
     lines += ["## Details", "", f"**Full OOMP ID:** `{part_id}`", "",
               f"[Part folder]({link(source, page)}/) · "
               f"[OOBB navigation]({link(navigation, page)}/)", "",
-              "`3dpr` includes printing allowances; `true` is nominal geometry.", "",
+              "`3dpr` includes printing allowances and `true` is nominal geometry.", "",
               "| Field | Value |", "| --- | --- |"]
     details = part.get("oobb_details") or {}
     for key in ("item_specific", "width", "height", "depth"):
@@ -85,6 +88,9 @@ def part_page(part, source, page, navigation):
     lines += ["", "<details>", "<summary>Full part details: all working.yaml fields</summary>",
               "", f"{fence}yaml", metadata, fence, "", "</details>", ""]
     lines += ["## Parts", "", "One printed plate.", ""]
+    if indexed:
+        from working_readmes import part_links
+        lines += part_links(source, part, page, link)
     downloads = [(PRINT_STL, "Print-adjusted STL"), ("laser_flat.dxf", "Laser-cut DXF"),
                  ("true.step", "Nominal STEP"), ("true.solidcraft", "Editable SolidCraft model"),
                  ("3dpr.scad", "OpenSCAD source")]
@@ -98,12 +104,13 @@ def part_page(part, source, page, navigation):
     return "\n".join(lines)
 
 
-def generate_navigation(folder="parts", sort=None):
+def generate_navigation(folder="parts", sort=None, *, selected=""):
     source_root = Path(folder).absolute()
     if not source_root.is_dir() or is_link(source_root):
         raise ValueError(f"Expected an ordinary parts directory: {source_root}")
     source_root = source_root.resolve()
     project = source_root.parent
+    modular = (project / "config/part_details").is_dir()
     navigation = project / "navigation_oobb"
     if source_root == navigation or is_link(navigation):
         raise ValueError("Navigation must be a separate, ordinary project directory")
@@ -133,6 +140,15 @@ def generate_navigation(folder="parts", sort=None):
     if any(a != b and a in b.parents for a in leaves for b in leaves):
         raise ValueError("A part navigation path cannot also be a category")
 
+    if modular:
+        from working_readmes import notes, picker
+        from working_printed_pieces import main as publish_pieces
+        expected = {p.parent.name for p in (project/"config/part_details").glob("*/working.yaml")}
+        present = {source.name for source, _ in leaves.values()}
+        if present - expected or any(selected in key for key in expected - present):
+            raise ValueError("Active IDs differ from the generated parts. Materialize all definitions first.")
+        publish_pieces(root=project, filter=selected)
+        notes(list(leaves.values()), project)
     meshes = {}
     pages = {}
     canonical_pages = {}
@@ -177,7 +193,7 @@ def generate_navigation(folder="parts", sort=None):
             preview = source / "3dpr_solidcraft.png"
         if preview.is_file():
             hero = [f"[![CAD preview of an OOBB plate]({link(preview, project / 'README.md')})]({link(source, project / 'README.md')}/)", "",
-                    f"Representative plate: [{text(source.name)}]({link(source, project / 'README.md')}/).", ""]
+                    f"[Open the example plate]({link(source, project / 'README.md')}/)", ""]
             break
     root_lines = ["# OOBB plates", "", NOTICE, "", "## Summary", "",
                   "Mount components on the 15 mm hole grid used by the [OOBB system](https://github.com/oomlout/oomlout_oobb_version_5). "
@@ -187,7 +203,7 @@ def generate_navigation(folder="parts", sort=None):
                   f"[Browse OOBB navigation by size]({discovery_url}).", "",
                   "Run `python action_make_all.py` to rebuild the configured selection. "
                   "Run `python working_navigation.py` to refresh only documentation and navigation.", "",
-                  "OpenSCAD STL export is disabled in make-all; printable meshes come from SolidCraft. "
+                  "SolidCraft generates the printable meshes. The OpenSCAD files are editable alternatives. "
                   "Each size folder in navigation includes its print-adjusted STL.", "",
                   "Run `python render_plates.py` to refresh the studio renders and documentation. "
                   "Unchanged meshes reuse their existing renders."]
@@ -198,6 +214,14 @@ def generate_navigation(folder="parts", sort=None):
                    "Application-specific mounting hardware is not included in this catalogue.", "", "## Assembly", "",
                    "Each plate is a single piece. Download its print-adjusted STL and prepare it in your slicer, "
                    "or use the flat DXF for laser cutting.", ""]
+    if modular:
+        quick = "[Choose a size](#choose-a-size)"
+        if (project / "output/main/README.md").is_file():
+            quick += " · [Find a printer project](output/main/)"
+        root_lines[2:2] = [quick, ""]
+        root_lines[root_lines.index("## Parts")+2:root_lines.index("## Parts")+2] = picker(leaves.values(), project, link)
+        root_lines[root_lines.index("## Details")+2:root_lines.index("## Details")+2] = [
+            "[Editable sizes](config/part_details/) · [Regeneration notes](README_AI.md) · [Build setup](presentation/)", ""]
     if (project / "output/main/README.md").is_file():
         assembly = root_lines.index("## Assembly")
         root_lines[assembly:assembly] = ["## 3D Print", "",

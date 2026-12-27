@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_2_width_9_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 2 x 9 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/vmabst_1",
+      "bip": "https://oom.lt/bip/bird_behind_thunder_trick_1",
+      "md5": "https://oom.lt/md5/168293_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_2_width_9_height_3_depth_1"
+    },
+    "stl_sha256": "7ef33e5bc40a303f0f6d69724805f409eb914376cca5676767898ad66277c144",
+    "scad_sha256": "ced9880098c69abadd688d8e774f6b1465d524d8777cede85a873ff9a657d07d",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "aa57a67b56cfae928709ad10a8786ecfd927ed1ae47b31edde2e41557749ea65"
+  }
+]

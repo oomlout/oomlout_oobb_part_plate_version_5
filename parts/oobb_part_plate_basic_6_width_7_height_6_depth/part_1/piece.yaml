@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_6_width_7_height_6_depth
+index: 1
+role: plate
+name: OOBB plate 6 x 7 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/5fsixw_1
+  bip: https://oom.lt/bip/merge_bone_frog_enjoy_1
+  md5: https://oom.lt/md5/8b6329_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_6_width_7_height_6_depth_1
+stl_sha256: 43ad528a31a7668fbdd2e64b3a049b2d58d5e133f29a8ec247be330a74a8b02e
+scad_sha256: 79d292c4417645b532aee06906ddb29c9bcc0654e9d6688aac848dfc908697a6
+filament: 1
+quantity: 1
+png_sha256: 4dd5240e0558be8e74d07fa3f6d77c5beebac2c85f899e3be0fb7716c9b35b0f

@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_5_width_9_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 5 x 9 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/9e6max_1",
+      "bip": "https://oom.lt/bip/valid_avoid_runway_laundry_1",
+      "md5": "https://oom.lt/md5/f0c202_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_5_width_9_height_3_depth_1"
+    },
+    "stl_sha256": "27ee1b2584c22312335df4e2ba1056a117233e316dfc066c5c99ae6eb99fd512",
+    "scad_sha256": "ebd6e5798215a046540d6dc85c77891aae0d338b15585cd18db0978f0e3f0193",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "579fee42b8fa427e96599119018cf1d6bc3ca6f78b3e1c18728911cd8d392e34"
+  }
+]

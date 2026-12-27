@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_9_height_15_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 9 - 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/83rvld_1",
+      "bip": "https://oom.lt/bip/soul_sample_doll_truly_1",
+      "md5": "https://oom.lt/md5/cfb7e1_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_9_height_15_depth_1"
+    },
+    "stl_sha256": "366cb804115aef4266581d13de5ad88cc543b3481cdc10ce54969a63a8c7df26",
+    "scad_sha256": "d6e91b76dccec1f6ccda31fb1bd840b9300b607bc248a625dd6ea7620f7a601c",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "40be80d44f795f23d11f17c4565092439df4fe904edff726eef607506d1a3dc9"
+  }
+]

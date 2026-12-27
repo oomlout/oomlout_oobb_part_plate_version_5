@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_3_width_5_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 3 x 5 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/5c59ix_1",
+      "bip": "https://oom.lt/bip/match_festival_road_save_1",
+      "md5": "https://oom.lt/md5/88caa6_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_3_width_5_height_3_depth_1"
+    },
+    "stl_sha256": "baf434a582400cc7034f9671641fb1a34589403e2e924cf80063c0f135dad156",
+    "scad_sha256": "e533cfd920f806e0c12d35c6d4094b135357aae2e805228b028579e7cc24ebea",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "2499ca3c254842817ad68b4e0fe451e62ff1cd594ac462bb81c4509d8a08911d"
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_3_width_8_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 3 x 8 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/9is6xo_1",
+      "bip": "https://oom.lt/bip/village_dove_inject_index_1",
+      "md5": "https://oom.lt/md5/f40839_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_3_width_8_height_6_depth_1"
+    },
+    "stl_sha256": "675e54dbce3a9a5241f4f7a0c9889ac6ce6c877f9f0c96a80031453ebcb3a70e",
+    "scad_sha256": "10c1f09f95087d3bc5111364d9d302cba46f28a884fd9850948022fbe51268a2",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "306d881917030bdb4ff171769c1a3f810ee4faa7ff54da12d5a6f056c4f19603"
+  }
+]

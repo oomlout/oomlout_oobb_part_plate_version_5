@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_6_height_12_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 6 - 12 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/7fh9nt_1",
+      "bip": "https://oom.lt/bip/salmon_genuine_shrimp_donkey_1",
+      "md5": "https://oom.lt/md5/be6c2b_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_6_height_12_depth_1"
+    },
+    "stl_sha256": "e603f66ff69a4f7a34d07951a8f6469f3a58ca1791d18ed10c2d3759bf4e7bf6",
+    "scad_sha256": "f4153ed0d5d6cac60135cab18a1cfc7dc02a78e30f4234d718b7ad6722f895b4",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "d48d22cced23bdcdb2b0f8ace35794c33fec57278d61e1be2d46a070b22a997b"
+  }
+]

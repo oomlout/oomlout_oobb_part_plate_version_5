@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_2_width_2_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 2 x 2 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1k0dze_1
+  bip: https://oom.lt/bip/chief_zero_unfair_path_1
+  md5: https://oom.lt/md5/27dff7_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_2_width_2_height_3_depth_1
+stl_sha256: 8e823189ec6cede9fb0bc9ff3446be8f9dd2f68439949f766241f321d47855e9
+scad_sha256: e5096da41ff4b45a7e8d646bafd4d6083ef046b13a8adf9cce3dae5017a30bbe
+filament: 1
+quantity: 1
+png_sha256: 92362c10caddd7cde7c432af058fabd0b01262d61a1a83b601d82a00397c4407

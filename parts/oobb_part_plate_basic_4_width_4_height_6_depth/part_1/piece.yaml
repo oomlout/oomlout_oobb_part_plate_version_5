@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_4_width_4_height_6_depth
+index: 1
+role: plate
+name: OOBB plate 4 x 4 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/7z5fgd_1
+  bip: https://oom.lt/bip/small_hazard_bamboo_frost_1
+  md5: https://oom.lt/md5/cc6d3c_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_4_width_4_height_6_depth_1
+stl_sha256: 75bbbae49aeb850f1eecbc0afd096d77a0ca0d07fb2eb6b8a8ce956fad61cae3
+scad_sha256: 88f62b80026f686fa91f0276b7a7842eedf94fc5e4ea1370cc28f703bb66d863
+filament: 1
+quantity: 1
+png_sha256: 549eaf592d72a383ec2756842fda5fda205af4ff0cc6ba6235c246f8393cf6ba

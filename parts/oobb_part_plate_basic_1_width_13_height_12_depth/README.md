@@ -1,5 +1,5 @@
 <!-- oobb-presentation:start -->
-# Oobb Part Plate Basic 1 Width 13 Height 12 Depth
+# OOBB strip 1 × 13, 12 mm
 
 AI-generated CAD images and instructions. Errors possible.
 
@@ -9,7 +9,7 @@ A single-piece OOBB plate for modular prototyping and mounting. The plate has a 
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-[![CAD preview of Oobb Part Plate Basic 1 Width 13 Height 12 Depth](3dpr_presentation.png)](./)
+[![CAD preview of OOBB strip 1 × 13, 12 mm](3dpr_presentation.png)](./)
 
 ## Details
 
@@ -17,7 +17,7 @@ This is an entirely AI-generated coding project. The source code is largely unre
 
 [Part folder](./) · [OOBB navigation](../../navigation_oobb/)
 
-`3dpr` includes printing allowances; `true` is nominal geometry.
+`3dpr` includes printing allowances and `true` is nominal geometry.
 
 | Field | Value |
 | --- | --- |
@@ -44,6 +44,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: jobstadiumcatalog
 bip_39_3_word_space: job stadium catalog
 bip_39_3_word_underscore: job_stadium_catalog
+bip_39_4_word_array:
+- job
+- stadium
+- catalog
+- column
+bip_39_4_word_no_space: jobstadiumcatalogcolumn
+bip_39_4_word_space: job stadium catalog column
+bip_39_4_word_underscore: job_stadium_catalog_column
 bip_39_full_array:
 - job
 - stadium
@@ -63,26 +71,32 @@ bip_39_full_space: job stadium catalog column notice honey visit suspect pulp sw
 bip_39_full_underscore: job_stadium_catalog_column_notice_honey_visit_suspect_pulp_swim_twist_deer
 depth: 12
 directory: parts/oobb_part_plate_basic_1_width_13_height_12_depth
-filter: ''
-generate_png: true
-generate_stl: false
+fabrication:
+  assembly: false
+  cut_stock: false
+  edge_allowance_mm: 1
+  evidence: Published nominal and print-adjusted SolidCraft meshes and measurements
+  form: strip
+  grid_mm: 15
+  open_checks: Check printed hole clearances and mounting fit on your printer.
 height: 13
 id: oobb_part_plate_basic_1_width_13_height_12_depth
 id_no_class: oobb_part_plate_basic_1_width_13_height_12_depth
 id_no_size: oobb_part_plate_basic_1_width_13_height_12_depth
 id_no_type: oobb_part_plate_basic_1_width_13_height_12_depth
 item_specific: basic
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_basic_1_width_13_height_12_depth
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_basic_1_width_13_height_12_depth
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_basic_1_width_13_height_12_depth
+link_github: https://github.com/oomlout/oomlout_oobb_part_plate_version_5/tree/main/parts/oobb_part_plate_basic_1_width_13_height_12_depth
+link_main: https://github.com/oomlout/oomlout_oobb_part_plate_version_5/tree/main/parts/oobb_part_plate_basic_1_width_13_height_12_depth
+link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_version_5/tree/main/parts/oobb_part_plate_basic_1_width_13_height_12_depth
 md5: 781a7c8f96e96eda7d36d6ad7b7fae1c
 md5_10: 781a7c8f96
 md5_10_upper: 781A7C8F96
 md5_5: 781a7
 md5_5_upper: 781A7
 md5_6: 781a7c
-md5_6_alpha: 4opdo
-md5_6_alpha_upper: 4OPDO
+md5_6_alpha: 4opdom
+md5_6_alpha_legacy: 4opdo
+md5_6_alpha_upper: 4OPDOM
 md5_6_upper: 781A7C
 name: Oobb Part Plate Basic 1 Width 13 Height 12 Depth
 name_no_class: Oobb Part Plate Basic 1 Width 13 Height 12 Depth
@@ -96,9 +110,18 @@ oobb_details:
   height: 13
   oobb_name: basic
   oobb_type: plate
+  printed_pieces:
+  - index: 1
+    name: OOBB strip 1 x 13 - 12 mm
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
   run_scad: true
   run_solidcraft: true
   width: 1
+oobb_type: plate
 oomlout_ai_roboclick_1:
   action_name: step_0_jinja_template_label_oomp.svg
   actions:
@@ -108,6 +131,14 @@ oomlout_ai_roboclick_1:
     dict_data:
       depth: 12
       directory: parts\oobb_part_plate_basic_1_width_13_height_12_depth
+      fabrication:
+        assembly: false
+        cut_stock: false
+        edge_allowance_mm: 1
+        evidence: Published nominal and print-adjusted SolidCraft meshes and measurements
+        form: strip
+        grid_mm: 15
+        open_checks: Check printed hole clearances and mounting fit on your printer.
       height: 13
       item_specific: basic
       name: oobb_part_plate_basic_1_width_13_height_12_depth
@@ -119,9 +150,20 @@ oomlout_ai_roboclick_1:
         height: 13
         oobb_name: basic
         oobb_type: plate
+        printed_pieces:
+        - index: 1
+          name: OOBB strip 1 x 13 - 12 mm
+          plate: 1
+          quantity: 1
+          role: plate
+          slot: 1
+          source: 3dpr
         run_scad: true
         run_solidcraft: true
         width: 1
+      oobb_type: plate
+      run_scad: true
+      run_solidcraft: true
       taxonomy_1: oobb
       taxonomy_10: ''
       taxonomy_11: ''
@@ -137,6 +179,10 @@ oomlout_ai_roboclick_1:
       taxonomy_7: 12_depth
       taxonomy_8: ''
       taxonomy_9: ''
+      units:
+        depth: mm
+        height: OOBB
+        width: OOBB
       url_chat: ''
       width: 1
     dict_data_files: {}
@@ -147,12 +193,8 @@ oomlout_ai_roboclick_1:
   file_test: label_oomp.pdf
   retries_until_complete: 0
 oomp_key: oomp_oobb_part_plate_basic_1_width_13_height_12_depth
-run_action: true
-run_oomp: true
-run_oomp_populate: true
 run_scad: true
-run_svg: true
-save_type: none
+run_solidcraft: true
 taxonomy_1: oobb
 taxonomy_10: ''
 taxonomy_11: ''
@@ -266,6 +308,10 @@ taxonomy_7_upper_length_4: 12_D
 taxonomy_7_upper_length_5: 12_DE
 taxonomy_8: ''
 taxonomy_9: ''
+units:
+  depth: mm
+  height: OOBB
+  width: OOBB
 url_chat: ''
 width: 1
 ```
@@ -276,17 +322,23 @@ width: 1
 
 One printed plate.
 
+[<img src="part_1/3dpr.png" alt="OOBB strip 1 x 13 - 12 mm" width="180">](part_1/)
+
+[OOBB strip 1 x 13 - 12 mm](part_1/) · Plate 1 · Slot 1 · [Code 4opdom_1](https://oom.lt/a/4opdom_1)
+
+The outside dimensions are 14 × 194 × 12 mm. The 15 mm grid has 13 M6 positions and 12 additional M3 positions.
+
+[Editable definition](../../config/part_details/oobb_part_plate_basic_1_width_13_height_12_depth/working.yaml) · [Build notes](README_AI.md) · [Nominal view](true_presentation.png) · [Label](label_oomp.svg)
+
 [Print-adjusted STL](3dpr_solidcraft.stl) · [Laser-cut DXF](laser_flat.dxf) · [Nominal STEP](true.step) · [Editable SolidCraft model](true.solidcraft) · [OpenSCAD source](3dpr.scad)
 
 ### Print plates
 
 Bambu Lab P1S · 0.4 mm nozzle · PLA
 
-**[working.3mf](working.3mf)**
+**[working.3mf](working.3mf)** · Plate 1 · OOBB plate 1 x 13 - 12 mm · 1 piece
 
-| Plate | Design | Pieces | Print notes |
-| --- | --- | --- | --- |
-| 1 | OOBB plate 1 x 13 - 12 mm | 1 | Print one copy in its supplied orientation. |
+Print one copy in its supplied orientation.
 
 [Plate details (YAML)](plates.yaml)
 

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_1_height_70_depth
+index: 1
+role: plate
+name: OOBB disc 1 x 1 - 70 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/899s5r_1
+  bip: https://oom.lt/bip/squirrel_athlete_glory_relief_1
+  md5: https://oom.lt/md5/d3a1c5_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_1_height_70_depth_1
+stl_sha256: 500f2d8d08b54f8e44d9f3c835200f756e93c2991da22d487af5bf5fd922cbfb
+scad_sha256: 3a151170d6a7c4f9b6716d864825399b8049e921647aeab44dd01ef0d6b07332
+filament: 1
+quantity: 1
+png_sha256: 8f6c213360bc88967ada5f37dd0b2218099690eb38a264d9ceeb74029d72f250

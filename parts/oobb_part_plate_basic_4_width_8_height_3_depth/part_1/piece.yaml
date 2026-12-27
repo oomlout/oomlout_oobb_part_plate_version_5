@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_4_width_8_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 4 x 8 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6n9z3o_1
+  bip: https://oom.lt/bip/prevent_sea_shiver_hair_1
+  md5: https://oom.lt/md5/aa583f_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_4_width_8_height_3_depth_1
+stl_sha256: c37afe65cbbb73094ded897769df326a959e95461a2c94de85f3fa182fa95759
+scad_sha256: c71c2b9919a84663c618cfa1870d38c0896d90dcf946693dee6fb566c430780c
+filament: 1
+quantity: 1
+png_sha256: 6a8c31bb03899dc259230e9140e053e1ce85a039f8b5e92bdd406cea4962246e

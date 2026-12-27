@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_13_width_13_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 13 x 13 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/5kjyqk_1",
+      "bip": "https://oom.lt/bip/mom_decade_nature_print_1",
+      "md5": "https://oom.lt/md5/8ec712_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_13_width_13_height_6_depth_1"
+    },
+    "stl_sha256": "0ed6978fc50541ffc875c79dfcd5fa5d24007d934b00c4628f38a300c2324d6a",
+    "scad_sha256": "a585d1e4fb26db61a1d31b0ac8f766fb4fb412abfba826c3a83d27b1ae1ffa7a",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "d2498e99f499f988dd01d491ac1bda25ef33aa64bd686b8970fddbf3d0c0ae80"
+  }
+]

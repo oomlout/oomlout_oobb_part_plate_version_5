@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_5_width_10_height_6_depth
+index: 1
+role: plate
+name: OOBB plate 5 x 10 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6jdohx_1
+  bip: https://oom.lt/bip/pole_mosquito_hand_runway_1
+  md5: https://oom.lt/md5/a79201_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_5_width_10_height_6_depth_1
+stl_sha256: 2e4c8390dcba2bd6eed5e8510bdfa16f412e4bab8b9a41060264506d21d1303f
+scad_sha256: 502af71eb50b490a58ca34554fa46d81d5c5b8eeaa6ab8f4e1ff2d0518544d81
+filament: 1
+quantity: 1
+png_sha256: 2f9aed490916de1cf998e791b20da98c1d63af38e7939bfad1886aa2f10600e1

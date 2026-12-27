@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_1_height_21_depth
+index: 1
+role: plate
+name: OOBB disc 1 x 1 - 21 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/92x0fs_1
+  bip: https://oom.lt/bip/trim_top_tennis_oblige_1
+  md5: https://oom.lt/md5/e8bc9f_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_1_height_21_depth_1
+stl_sha256: 3cb74a456c4f9927a4ce9450bb31e0db20f9df48ee30643eae88a8a820680ced
+scad_sha256: cba6efc56f67a1e925114f9de3556b98f954c99597204c8d87fda22231510505
+filament: 1
+quantity: 1
+png_sha256: 50308ed49650a72bed5850c2b4f2789c6fff6bb65cda32a523b60346b18b49f7

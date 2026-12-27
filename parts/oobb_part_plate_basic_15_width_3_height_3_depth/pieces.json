@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_15_width_3_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 15 x 3 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/8136la_1",
+      "bip": "https://oom.lt/bip/soccer_indicate_drill_ten_1",
+      "md5": "https://oom.lt/md5/cdce5d_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_15_width_3_height_3_depth_1"
+    },
+    "stl_sha256": "3b74c1714e2d62ace19601827b3de874b1dc428b2264f1fde737014ef44daec5",
+    "scad_sha256": "f3e9dd16106f12b5264658794da0e0a8a3611f9f1798653c540e8ccfb7285157",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "b07a30eaad6cfeae7a4f3f6d4cb8061d2326e383751c8752b0ba93601d72f02b"
+  }
+]

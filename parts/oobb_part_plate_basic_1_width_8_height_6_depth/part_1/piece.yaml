@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_8_height_6_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 8 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1914pe_1
+  bip: https://oom.lt/bip/cactus_jelly_frog_cross_1
+  md5: https://oom.lt/md5/200ef9_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_8_height_6_depth_1
+stl_sha256: 707d4088b08bff8021d29b0c57dbfcdb0eb4ff3a3a8601ab2ae2132a1ceafbb4
+scad_sha256: 75c31f1da499363888889d1cf3b0dc2201d2cb69db512b90e780a3d0fb4d46f2
+filament: 1
+quantity: 1
+png_sha256: 2c3ca187694c7e13704aed59348dacadb111d6babaa727a7d0f4d29a799f0bca

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_11_width_3_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 11 x 3 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/5zt1ag_1
+  bip: https://oom.lt/bip/often_bicycle_replace_only_1
+  md5: https://oom.lt/md5/99a2be_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_11_width_3_height_3_depth_1
+stl_sha256: 011aff1b26a7040fb40ce2f26afa3c9df51e4289aa8aa8b7cb5daebe00bc24f9
+scad_sha256: ccb294ff77d7e45b690aedd943e2624837239b7cd4b65de44369b1012c883d24
+filament: 1
+quantity: 1
+png_sha256: 8dba554b898303ddbe8f969bdb6b9ed6e5199446ea58be6994e879e85a0568d4

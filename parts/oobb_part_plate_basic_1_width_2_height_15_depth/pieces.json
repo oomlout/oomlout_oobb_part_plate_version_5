@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_2_height_15_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 2 - 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/8r2w3k_1",
+      "bip": "https://oom.lt/bip/theory_kitchen_window_large_1",
+      "md5": "https://oom.lt/md5/e04f63_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_2_height_15_depth_1"
+    },
+    "stl_sha256": "06c5f883030e586375ce31f4a7d684696e962192a7f0eb6def7f0af5bf1029a0",
+    "scad_sha256": "19490bab2af7b39d93b5c32de2932d27b4e5a7142f991d6aba131eef360fd157",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "00664da0d6b1ca0b7af1c246633e4e7437a4333c4c3b779b3a273b36e408f3c2"
+  }
+]

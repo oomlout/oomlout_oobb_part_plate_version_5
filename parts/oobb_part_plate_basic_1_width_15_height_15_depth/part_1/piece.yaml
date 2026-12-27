@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_15_height_15_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 15 - 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/9cweop_1
+  bip: https://oom.lt/bip/allow_erase_sadness_pear_1
+  md5: https://oom.lt/md5/06a98e_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_15_height_15_depth_1
+stl_sha256: 689ae600a57953ec5523d75976a15ce96c3039b80b13e7d749a3f29d4541faae
+scad_sha256: 28504c336ffe6abacdd888d0a0d9d6768c8aa255b9c4ca11363d5a5a7442ac2a
+filament: 1
+quantity: 1
+png_sha256: 03b5dd74fcf878bf329bc295a73a0cebeb083b32c64529c8ee54cdc1393755a7

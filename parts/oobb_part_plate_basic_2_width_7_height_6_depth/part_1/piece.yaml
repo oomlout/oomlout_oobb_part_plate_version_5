@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_2_width_7_height_6_depth
+index: 1
+role: plate
+name: OOBB plate 2 x 7 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1howvv_1
+  bip: https://oom.lt/bip/change_slab_vast_flip_1
+  md5: https://oom.lt/md5/26395f_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_2_width_7_height_6_depth_1
+stl_sha256: 59016a9abc73bad99c2239b833e571bd52b3b7a08b7ed8d4717c7013e57fe524
+scad_sha256: e6795d948d6d290ab86b0082f2eb8e5a2c5e6a675e93d7144878b04f4afb175c
+filament: 1
+quantity: 1
+png_sha256: f99fecffe239a7f7d734284a0a5709fc4c9ca1a42123fd1e53adc53800b2f23a

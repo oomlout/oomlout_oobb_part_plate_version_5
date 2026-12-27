@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_7_width_7_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 7 x 7 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/8iv99l_1
+  bip: https://oom.lt/bip/surprise_remove_indoor_initial_1
+  md5: https://oom.lt/md5/da76bd_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_7_width_7_height_3_depth_1
+stl_sha256: 12bf2268daa40ebfc233edf416d50855382a2363275fad18a151131f89fa9bce
+scad_sha256: dd40d3d5c25215b7500c6f33b565f6d16d4ff400d35016e705d0eef7be974242
+filament: 1
+quantity: 1
+png_sha256: 35d5b28058ae4725e448de18983c79083004164258fa111005fd50ac74d1a699

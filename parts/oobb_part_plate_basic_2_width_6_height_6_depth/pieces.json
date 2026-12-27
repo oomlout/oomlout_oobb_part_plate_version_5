@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_2_width_6_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 2 x 6 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/64iyek_1",
+      "bip": "https://oom.lt/bip/ostrich_waste_panda_dinosaur_1",
+      "md5": "https://oom.lt/md5/9cfef6_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_2_width_6_height_6_depth_1"
+    },
+    "stl_sha256": "8452e9fd8433e253af55963f235406df7484529f7cec30277b51eeb6f912372f",
+    "scad_sha256": "faa35cd6dc90a4a4f5e0e011322f8f72c67ccd6ad301262a0ba899f9a2b0b338",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "50562bf03c828ce1142345e58cc4ae45ac7ca9d8423eae823404127adbf134bb"
+  }
+]

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_2_width_4_height_6_depth
+index: 1
+role: plate
+name: OOBB plate 2 x 4 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1m4kjh_1
+  bip: https://oom.lt/bip/city_artist_short_draw_1
+  md5: https://oom.lt/md5/2961a3_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_2_width_4_height_6_depth_1
+stl_sha256: a5bbbb22425cb634ef589859068ad4ce3283e81130f140e6a28dbca122b2352b
+scad_sha256: dc158b65ef5422c5e1725e17990057a8105f5adac3fe59870f7e8b022e263285
+filament: 1
+quantity: 1
+png_sha256: fd4d2f43a9788ec85769034980e4a8f90e23c8343a9a08232d81ea3ab9c07dbd

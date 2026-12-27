@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_6_width_6_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 6 x 6 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6bb49k_1
+  bip: https://oom.lt/bip/peace_obscure_jazz_club_1
+  md5: https://oom.lt/md5/a1d309_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_6_width_6_height_3_depth_1
+stl_sha256: 60f9eac47717f1cc4b1708dc94a9c9d25087f5e3492be151cfd58b396882b031
+scad_sha256: 4196aa2227b5806f0648ee644b0719a940764529152c83c77f003bfecb936dd6
+filament: 1
+quantity: 1
+png_sha256: a624c0d8203f5c861a132b51aaee9b010b3ea651cee4a4913846fdf66daf4c1a

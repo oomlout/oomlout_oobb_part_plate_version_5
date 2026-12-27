@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_7_height_15_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 7 - 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/em01gu_1
+  bip: https://oom.lt/bip/apology_damage_ecology_novel_1
+  md5: https://oom.lt/md5/0a66e1_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_7_height_15_depth_1
+stl_sha256: cc2dfb2912eced3773528d6e9a0eac5f26820f8c8b418aab720beece9c3c8027
+scad_sha256: 7832c2bd17d32cef962a3278e99a264c91b09e312294092e3eb0363683915058
+filament: 1
+quantity: 1
+png_sha256: 42d5e4cf0d14a7b72109c35ed7c361f35b84be29a0a85cbf8843a06d78882827

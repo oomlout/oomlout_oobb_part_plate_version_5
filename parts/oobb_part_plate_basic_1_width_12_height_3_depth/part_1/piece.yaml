@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_12_height_3_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 12 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/7ecf8w_1
+  bip: https://oom.lt/bip/rural_twenty_chicken_photo_1
+  md5: https://oom.lt/md5/bd9d64_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_12_height_3_depth_1
+stl_sha256: 748e0c4d7bac54f91eb208248e12a5120b39b8358373517f173e52e8da016240
+scad_sha256: f6eb25d6a350f29d58f51ca134066ed92e18ff52621a71b75ae8dd0a533e757d
+filament: 1
+quantity: 1
+png_sha256: 4ce5d93c1eae889b37e027a30bf641911e8f0b032eea4fc15cb1a4a23bfbc361

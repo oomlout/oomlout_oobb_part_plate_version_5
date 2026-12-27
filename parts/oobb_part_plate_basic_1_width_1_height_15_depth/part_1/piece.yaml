@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_1_height_15_depth
+index: 1
+role: plate
+name: OOBB disc 1 x 1 - 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/8ljasy_1
+  bip: https://oom.lt/bip/sword_tray_bean_anxiety_1
+  md5: https://oom.lt/md5/dc5cf4_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_1_height_15_depth_1
+stl_sha256: 28caa8d77059239330202ab1078b8fe09dcff0a81bc07a845e53f26616a8e57f
+scad_sha256: deb244206cc792503575f3173fe9878c80ebdbe9234e7d090b53a57b128720ea
+filament: 1
+quantity: 1
+png_sha256: d8c863fa9f02715c834b2e7b263d4c7e80f8965c204c78430754c18e909b9f49

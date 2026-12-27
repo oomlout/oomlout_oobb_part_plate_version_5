@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_1_height_54_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB disc 1 x 1 - 54 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1vcvrj_1",
+      "bip": "https://oom.lt/bip/copper_panic_wrestle_chimney_1",
+      "md5": "https://oom.lt/md5/2ff3f7_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_1_height_54_depth_1"
+    },
+    "stl_sha256": "ac1cebc74176871ca957d503bad00ebdb8e334a814f065dc5004a831218897ae",
+    "scad_sha256": "29558389bb1c263734fbbad1814e78c66e9473d56f249cd89c52883a4c41b23b",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "4881abf71636c60d5f9dbd67a5432ee9252766fae0a91555b9de9c622dd20eea"
+  }
+]

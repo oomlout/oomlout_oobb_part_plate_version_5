@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_10_height_12_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 10 - 12 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/sbjatr_1
+  bip: https://oom.lt/bip/before_enroll_sample_tribe_1
+  md5: https://oom.lt/md5/142966_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_10_height_12_depth_1
+stl_sha256: 9192aa6102ec1916d0ac4738c661a61142690abbd31617bd8abe3bf34a2fcf13
+scad_sha256: c05e9af17ed77195e22dffe943e268ad07b219808029e7bd6cffeeaeb8ead2ed
+filament: 1
+quantity: 1
+png_sha256: dba09d50586ffca8a4869d8e402aa0f4d344fa44f458115b36cab80a562f73b7

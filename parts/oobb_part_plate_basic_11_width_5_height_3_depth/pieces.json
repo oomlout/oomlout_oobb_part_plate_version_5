@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_11_width_5_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 11 x 5 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/p8kctf_1",
+      "bip": "https://oom.lt/bip/ball_rude_club_lamp_1",
+      "md5": "https://oom.lt/md5/11f79c_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_11_width_5_height_3_depth_1"
+    },
+    "stl_sha256": "a0c71e09acd29fe2e2fb857071740dea665031e1d1f91f71ed3b2065ced8616a",
+    "scad_sha256": "563694cc45dc3a4ec9ddc87b3a790f4096872aa916a6dc8393ca02e283ff5e39",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "b7e526e6092c59cb5c389690b04d96b3de58aeec84db8c724cbcce0e5ae387c6"
+  }
+]

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_15_width_5_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 15 x 5 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/671m9a_1
+  bip: https://oom.lt/bip/paddle_exhibit_fine_sponsor_1
+  md5: https://oom.lt/md5/9ec9f1_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_15_width_5_height_3_depth_1
+stl_sha256: 7f474cd1b629af207546b0a2fc779018fc5c26b28f0bd30e5b5d7aad4ea968a1
+scad_sha256: f80ea57ab151c1e0a329310235d98c965b87ed61634c1e66df6bb54636ccacf4
+filament: 1
+quantity: 1
+png_sha256: 50e1bb7cbdaf04eaf15fa1b6b5983bfc4973807836ebd4d04b00c8611f69a1d4

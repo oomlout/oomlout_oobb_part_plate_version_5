@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_8_width_9_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 8 x 9 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/82uqgv_1",
+      "bip": "https://oom.lt/bip/someone_liar_cloud_pipe_1",
+      "md5": "https://oom.lt/md5/cf1018_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_8_width_9_height_3_depth_1"
+    },
+    "stl_sha256": "b243d16f151e70989ca470be0f1e6d749ed81ed02934d51e12febef1267fb64a",
+    "scad_sha256": "452af4ef5c1266f73a0df465050a3a08028d941faf035d7dc661ed0328dac08a",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "456bba8de5e0f602077a55aa024d1f42e6bb150c43ec413782e1ca881014c80c"
+  }
+]

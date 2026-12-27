@@ -1,4 +1,4 @@
-# Oobb Part Plate Basic 2 Width 2 Height 6 Depth
+# OOBB plate 2 × 2, 6 mm
 
 AI-generated CAD images and instructions. Errors possible.
 
@@ -8,7 +8,7 @@ A single-piece OOBB plate for modular prototyping and mounting. The plate has a 
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-[![CAD preview of Oobb Part Plate Basic 2 Width 2 Height 6 Depth](../../../../../../../../parts/oobb_part_plate_basic_2_width_2_height_6_depth/3dpr_presentation.png)](../../../../../../../../parts/oobb_part_plate_basic_2_width_2_height_6_depth/)
+[![CAD preview of OOBB plate 2 × 2, 6 mm](../../../../../../../../parts/oobb_part_plate_basic_2_width_2_height_6_depth/3dpr_presentation.png)](../../../../../../../../parts/oobb_part_plate_basic_2_width_2_height_6_depth/)
 
 ## Details
 
@@ -16,7 +16,7 @@ This is an entirely AI-generated coding project. The source code is largely unre
 
 [Part folder](../../../../../../../../parts/oobb_part_plate_basic_2_width_2_height_6_depth/) · [OOBB navigation](../../../../../../../)
 
-`3dpr` includes printing allowances; `true` is nominal geometry.
+`3dpr` includes printing allowances and `true` is nominal geometry.
 
 | Field | Value |
 | --- | --- |
@@ -43,6 +43,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: talkbouncetrap
 bip_39_3_word_space: talk bounce trap
 bip_39_3_word_underscore: talk_bounce_trap
+bip_39_4_word_array:
+- talk
+- bounce
+- trap
+- author
+bip_39_4_word_no_space: talkbouncetrapauthor
+bip_39_4_word_space: talk bounce trap author
+bip_39_4_word_underscore: talk_bounce_trap_author
 bip_39_full_array:
 - talk
 - bounce
@@ -62,26 +70,32 @@ bip_39_full_space: talk bounce trap author ranch cradle universe scheme claim ad
 bip_39_full_underscore: talk_bounce_trap_author_ranch_cradle_universe_scheme_claim_adapt_hold_payment
 depth: 6
 directory: parts/oobb_part_plate_basic_2_width_2_height_6_depth
-filter: ''
-generate_png: true
-generate_stl: false
+fabrication:
+  assembly: false
+  cut_stock: false
+  edge_allowance_mm: 1
+  evidence: Published nominal and print-adjusted SolidCraft meshes and measurements
+  form: plate
+  grid_mm: 15
+  open_checks: Check printed hole clearances and mounting fit on your printer.
 height: 2
 id: oobb_part_plate_basic_2_width_2_height_6_depth
 id_no_class: oobb_part_plate_basic_2_width_2_height_6_depth
 id_no_size: oobb_part_plate_basic_2_width_2_height_6_depth
 id_no_type: oobb_part_plate_basic_2_width_2_height_6_depth
 item_specific: basic
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_basic_2_width_2_height_6_depth
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_basic_2_width_2_height_6_depth
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_basic_2_width_2_height_6_depth
+link_github: https://github.com/oomlout/oomlout_oobb_part_plate_version_5/tree/main/parts/oobb_part_plate_basic_2_width_2_height_6_depth
+link_main: https://github.com/oomlout/oomlout_oobb_part_plate_version_5/tree/main/parts/oobb_part_plate_basic_2_width_2_height_6_depth
+link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_version_5/tree/main/parts/oobb_part_plate_basic_2_width_2_height_6_depth
 md5: dd834f9d07bb1863fb760529a061b250
 md5_10: dd834f9d07
 md5_10_upper: DD834F9D07
 md5_5: dd834
 md5_5_upper: DD834
 md5_6: dd834f
-md5_6_alpha: 8n5fz
-md5_6_alpha_upper: 8N5FZ
+md5_6_alpha: 8n5fze
+md5_6_alpha_legacy: 8n5fz
+md5_6_alpha_upper: 8N5FZE
 md5_6_upper: DD834F
 name: Oobb Part Plate Basic 2 Width 2 Height 6 Depth
 name_no_class: Oobb Part Plate Basic 2 Width 2 Height 6 Depth
@@ -95,9 +109,18 @@ oobb_details:
   height: 2
   oobb_name: basic
   oobb_type: plate
+  printed_pieces:
+  - index: 1
+    name: OOBB plate 2 x 2 - 6 mm
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
   run_scad: true
   run_solidcraft: true
   width: 2
+oobb_type: plate
 oomlout_ai_roboclick_1:
   action_name: step_0_jinja_template_label_oomp.svg
   actions:
@@ -107,6 +130,14 @@ oomlout_ai_roboclick_1:
     dict_data:
       depth: 6
       directory: parts\oobb_part_plate_basic_2_width_2_height_6_depth
+      fabrication:
+        assembly: false
+        cut_stock: false
+        edge_allowance_mm: 1
+        evidence: Published nominal and print-adjusted SolidCraft meshes and measurements
+        form: plate
+        grid_mm: 15
+        open_checks: Check printed hole clearances and mounting fit on your printer.
       height: 2
       item_specific: basic
       name: oobb_part_plate_basic_2_width_2_height_6_depth
@@ -118,9 +149,20 @@ oomlout_ai_roboclick_1:
         height: 2
         oobb_name: basic
         oobb_type: plate
+        printed_pieces:
+        - index: 1
+          name: OOBB plate 2 x 2 - 6 mm
+          plate: 1
+          quantity: 1
+          role: plate
+          slot: 1
+          source: 3dpr
         run_scad: true
         run_solidcraft: true
         width: 2
+      oobb_type: plate
+      run_scad: true
+      run_solidcraft: true
       taxonomy_1: oobb
       taxonomy_10: ''
       taxonomy_11: ''
@@ -136,6 +178,10 @@ oomlout_ai_roboclick_1:
       taxonomy_7: 6_depth
       taxonomy_8: ''
       taxonomy_9: ''
+      units:
+        depth: mm
+        height: OOBB
+        width: OOBB
       url_chat: ''
       width: 2
     dict_data_files: {}
@@ -146,12 +192,8 @@ oomlout_ai_roboclick_1:
   file_test: label_oomp.pdf
   retries_until_complete: 0
 oomp_key: oomp_oobb_part_plate_basic_2_width_2_height_6_depth
-run_action: true
-run_oomp: true
-run_oomp_populate: true
 run_scad: true
-run_svg: true
-save_type: none
+run_solidcraft: true
 taxonomy_1: oobb
 taxonomy_10: ''
 taxonomy_11: ''
@@ -265,6 +307,10 @@ taxonomy_7_upper_length_4: 6_DE
 taxonomy_7_upper_length_5: 6_DEP
 taxonomy_8: ''
 taxonomy_9: ''
+units:
+  depth: mm
+  height: OOBB
+  width: OOBB
 url_chat: ''
 width: 2
 ```
@@ -275,17 +321,23 @@ width: 2
 
 One printed plate.
 
+[<img src="../../../../../../../../parts/oobb_part_plate_basic_2_width_2_height_6_depth/part_1/3dpr.png" alt="OOBB plate 2 x 2 - 6 mm" width="180">](../../../../../../../../parts/oobb_part_plate_basic_2_width_2_height_6_depth/part_1/)
+
+[OOBB plate 2 x 2 - 6 mm](../../../../../../../../parts/oobb_part_plate_basic_2_width_2_height_6_depth/part_1/) · Plate 1 · Slot 1 · [Code 8n5fze_1](https://oom.lt/a/8n5fze_1)
+
+The outside dimensions are 29 × 29 × 6 mm. The 15 mm grid has 4 M6 positions and 5 additional M3 positions.
+
+[Editable definition](../../../../../../../../config/part_details/oobb_part_plate_basic_2_width_2_height_6_depth/working.yaml) · [Build notes](../../../../../../../../parts/oobb_part_plate_basic_2_width_2_height_6_depth/README_AI.md) · [Nominal view](../../../../../../../../parts/oobb_part_plate_basic_2_width_2_height_6_depth/true_presentation.png) · [Label](../../../../../../../../parts/oobb_part_plate_basic_2_width_2_height_6_depth/label_oomp.svg)
+
 [Print-adjusted STL](../../../../../../../../parts/oobb_part_plate_basic_2_width_2_height_6_depth/3dpr_solidcraft.stl) · [Laser-cut DXF](../../../../../../../../parts/oobb_part_plate_basic_2_width_2_height_6_depth/laser_flat.dxf) · [Nominal STEP](../../../../../../../../parts/oobb_part_plate_basic_2_width_2_height_6_depth/true.step) · [Editable SolidCraft model](../../../../../../../../parts/oobb_part_plate_basic_2_width_2_height_6_depth/true.solidcraft) · [OpenSCAD source](../../../../../../../../parts/oobb_part_plate_basic_2_width_2_height_6_depth/3dpr.scad)
 
 ### Print plates
 
 Bambu Lab P1S · 0.4 mm nozzle · PLA
 
-**[working.3mf](../../../../../../../../parts/oobb_part_plate_basic_2_width_2_height_6_depth/working.3mf)**
+**[working.3mf](../../../../../../../../parts/oobb_part_plate_basic_2_width_2_height_6_depth/working.3mf)** · Plate 1 · OOBB plate 2 x 2 - 6 mm · 1 piece
 
-| Plate | Design | Pieces | Print notes |
-| --- | --- | --- | --- |
-| 1 | OOBB plate 2 x 2 - 6 mm | 1 | Print one copy in its supplied orientation. |
+Print one copy in its supplied orientation.
 
 [Plate details (YAML)](../../../../../../../../parts/oobb_part_plate_basic_2_width_2_height_6_depth/plates.yaml)
 

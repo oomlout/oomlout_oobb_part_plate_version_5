@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_2_width_5_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 2 x 5 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/62qyve_1",
+      "bip": "https://oom.lt/bip/option_subway_stay_ketchup_1",
+      "md5": "https://oom.lt/md5/9bbb07_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_2_width_5_height_6_depth_1"
+    },
+    "stl_sha256": "c162c8d09aa05ec6b45c128f8bd657dc8b535d37294c6bc83ad2ccdf0f9e5518",
+    "scad_sha256": "bddb0f619324cf396ee039227d7dfcc21b99d37457890d119650b99ee46ebd8f",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "0d2a90428d6537bb4ccebc31b0a29bb778e733ab3c5207119de9048383616155"
+  }
+]

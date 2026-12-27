@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_13_width_13_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 13 x 13 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/5kr72g_1",
+      "bip": "https://oom.lt/bip/moment_frost_leopard_sock_1",
+      "md5": "https://oom.lt/md5/8eebae_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_13_width_13_height_3_depth_1"
+    },
+    "stl_sha256": "4f5fd7b812016b5a1a98f6840e0159ba60ee6801f794db5183e8b19cece66dea",
+    "scad_sha256": "ec88a8f3bfd5b8cb40dab302b42a7ef5afcf86beb7475fd878c20fcf57d0071b",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "886f4b5a21c1c8a8cd0a56160721515b0f2542f3eef5f0b8b711ffccf8001543"
+  }
+]

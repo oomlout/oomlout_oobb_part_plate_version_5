@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_6_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 6 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/18om1b_1",
+      "bip": "https://oom.lt/bip/cabin_lamp_fruit_prepare_1",
+      "md5": "https://oom.lt/md5/1fcf99_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_6_height_3_depth_1"
+    },
+    "stl_sha256": "d4a766d705bcec3eac79d3ab33fe3c1e6f8c5ac7bf353587a1bb3f8d5dcdfdf4",
+    "scad_sha256": "e7e63039126bbed5fd970a11d35f0842e5162baeb2597c9052bef605e108669d",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "3b1e530a2f2d472cf80a2b62313134734209e0fcbcd64d5ba97393f20555e37f"
+  }
+]

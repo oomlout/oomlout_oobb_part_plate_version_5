@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_6_width_9_height_6_depth
+index: 1
+role: plate
+name: OOBB plate 6 x 9 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/88dmre_1
+  bip: https://oom.lt/bip/spray_way_swarm_lamp_1
+  md5: https://oom.lt/md5/d2ff03_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_6_width_9_height_6_depth_1
+stl_sha256: fdb1be3194eaf71d2f006141fa5951d286c66e66d5f6156f0f4fe20ca6445bcb
+scad_sha256: 7aef9e7ead3bb485f327e2d2fb4e4d8b4d3767c325263ed1ed1ef62c1d8accbd
+filament: 1
+quantity: 1
+png_sha256: e7244741098cb75770843a6bf77616699ccc7411baaff9e483f67d7f87389380

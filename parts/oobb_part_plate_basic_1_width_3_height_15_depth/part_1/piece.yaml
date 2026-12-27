@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_3_height_15_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 3 - 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/88tm0p_1
+  bip: https://oom.lt/bip/spy_leg_boy_shine_1
+  md5: https://oom.lt/md5/d34fe8_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_3_height_15_depth_1
+stl_sha256: 1b118796fcb287145a5414f2dc3e2716b6611e86273eca8ecb2842f9e38bf750
+scad_sha256: 4792fd6eed83f2844a0fc6f9e7625fcf76330ffb50900a03cf94481e3447d8f5
+filament: 1
+quantity: 1
+png_sha256: cb45f594d1d612cdda3f74246e4595f7dd83d52c9751ec9ce64d40e6572845f7

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_12_height_12_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 12 - 12 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1pafeb_1
+  bip: https://oom.lt/bip/close_aware_rain_pave_1
+  md5: https://oom.lt/md5/2ba20a_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_12_height_12_depth_1
+stl_sha256: 33d14d538742c8b41bc5844e91dbc4e4a6e63e6756233ad50fb988c27e9e40d4
+scad_sha256: a6aee6aa61eb90c9c4faf708747fdbde21cc6bce06a6b6062baa0bf744924e8e
+filament: 1
+quantity: 1
+png_sha256: 0320b0db7c55751ea046376dd34afdaae541719bdc636d2e42d383942ffa5b59

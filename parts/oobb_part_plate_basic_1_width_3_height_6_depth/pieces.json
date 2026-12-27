@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_3_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 3 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1imemq_1",
+      "bip": "https://oom.lt/bip/cheap_blast_machine_peace_1",
+      "md5": "https://oom.lt/md5/26e2ee_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_3_height_6_depth_1"
+    },
+    "stl_sha256": "bbf3516192a0290d76aa2accb835d0fd849d1bd876472183c6de4bf763d2f897",
+    "scad_sha256": "a89755dcbbb865628218dd23449385526894dfc98a9fa6072cec1cce7e70094f",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "ec0458a174a340cf497fe32911aa87283849fb1b46b46c8f41a658f83c63deef"
+  }
+]

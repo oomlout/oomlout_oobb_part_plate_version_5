@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_11_width_11_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 11 x 11 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/90dswl_1",
+      "bip": "https://oom.lt/bip/tragic_jacket_design_write_1",
+      "md5": "https://oom.lt/md5/e6eee0_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_11_width_11_height_3_depth_1"
+    },
+    "stl_sha256": "9af897ce95a37e39bd65208356e2f403ba804d3779c23395efc865b76c6a7ba6",
+    "scad_sha256": "59d29043a8377add9098826f1bd234d00a0359cc4d3420083772641a870bce94",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "4b50c0c5acd4dd779f0a42fc72b9080b29bf187c14446aee4909f7d28ba5c773"
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_1_height_48_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB disc 1 x 1 - 48 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3x08xd_1",
+      "bip": "https://oom.lt/bip/good_beef_farm_actual_1",
+      "md5": "https://oom.lt/md5/646281_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_1_height_48_depth_1"
+    },
+    "stl_sha256": "2472241a0999e6d81c45da7a44e28617a8c18794c39f1176fb6c8e7bc723313c",
+    "scad_sha256": "357913d520df83301e01ee2bfe07f60c91fc4caafea7a4211fb82bcf36bb5a6f",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "eace709e46c85398e59e8e84a6e6a240e716d0fe0246126dce12c244bb44a191"
+  }
+]

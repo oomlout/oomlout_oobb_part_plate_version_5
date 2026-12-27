@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_6_width_8_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 6 x 8 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1phvyw_1",
+      "bip": "https://oom.lt/bip/cloth_dinosaur_process_sniff_1",
+      "md5": "https://oom.lt/md5/2bc7ce_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_6_width_8_height_3_depth_1"
+    },
+    "stl_sha256": "906432676e84f7ab168145926ac6ccf62c6e3ae84c1f8882a27826f97e522ece",
+    "scad_sha256": "e12cb57eeea0af67bf7cc50d0950a9713313bdf54b51517bd6897122417e8105",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "8a342699f72519ac812b00b8f42ed5087a30e6eeff272867352c193663a73f93"
+  }
+]

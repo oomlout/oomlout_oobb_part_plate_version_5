@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_10_height_9_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 10 - 9 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1d420v_1
+  bip: https://oom.lt/bip/carry_rent_clerk_crane_1
+  md5: https://oom.lt/md5/22f6c8_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_10_height_9_depth_1
+stl_sha256: ddf220b08bbe8c8ac8731889c11c61b4f61b62630ea141b5f8cf2f568fec5c4e
+scad_sha256: 652b07a805a318f600aa76231c1e82599ce6fafaf40618cbcf10612c948cfd2c
+filament: 1
+quantity: 1
+png_sha256: dde21be4208a30682c6d6df209e8fe4460d0847e05ba84fbde57c14c7f8e5610

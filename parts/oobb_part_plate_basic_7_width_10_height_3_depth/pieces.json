@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_7_width_10_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 7 x 10 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/5blhzd_1",
+      "bip": "https://oom.lt/bip/mask_cruise_vintage_guard_1",
+      "md5": "https://oom.lt/md5/886697_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_7_width_10_height_3_depth_1"
+    },
+    "stl_sha256": "93f8b31b3a1320d3e306c181e218dbc42980cd2e99c819ed975a05c39e61653a",
+    "scad_sha256": "7e6f966dd07ac52f6fe3d53d8ff189775a0d83f31a62916b3c28110d69af554e",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "bcb95c0cd4f2ed46742c8b0bdac3e7754025453871238e1a42c92c6bdb8483a9"
+  }
+]

@@ -8,3 +8,6 @@
 /presentation/scripts/render_catalogue.py -text whitespace=cr-at-eol
 
 *.3mf binary
+
+/parts/**/*.stl binary
+/bip_39_wordlist.txt text eol=lf

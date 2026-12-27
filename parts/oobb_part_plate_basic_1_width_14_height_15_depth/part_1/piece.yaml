@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_14_height_15_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 14 - 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6xomum_1
+  bip: https://oom.lt/bip/range_amateur_lesson_across_1
+  md5: https://oom.lt/md5/b1c0f6_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_14_height_15_depth_1
+stl_sha256: a474e18383fa75f4b307891db701c6ae9e6f68ef512cf769501986f662846208
+scad_sha256: f9150fa85378483523b8dfad3a6b011fa2a8e24eee1dbcb18fc458913a1059bb
+filament: 1
+quantity: 1
+png_sha256: e445f1822313479a3b24af829e8c0868ac2c0d6ba9564eeb284060fe568a98e8

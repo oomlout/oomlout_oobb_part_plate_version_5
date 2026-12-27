@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_2_width_3_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 2 x 3 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/6kgq4f_1",
+      "bip": "https://oom.lt/bip/portion_runway_clean_tackle_1",
+      "md5": "https://oom.lt/md5/a857ac_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_2_width_3_height_6_depth_1"
+    },
+    "stl_sha256": "271ea67a0ab121f73a16050323fc7b6b18423191a0394dcd7728b692b3ec079f",
+    "scad_sha256": "19ecf8a478a6f2bfe4cf5668af02e827078e095f73128ba2b7820c17560c9e3d",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "c44d3c769748f6a609be0f94c121aeab8ff44dab7e99d82b75e8fe85efaa89b8"
+  }
+]

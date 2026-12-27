@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_14_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 14 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/9zekjb_1",
+      "bip": "https://oom.lt/bip/zone_ugly_thunder_brave_1",
+      "md5": "https://oom.lt/md5/ffdd83_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_14_height_6_depth_1"
+    },
+    "stl_sha256": "b77dc2227b1f45dc8b08a2698cc22abf0b46242e840f81250f57c539c0c98807",
+    "scad_sha256": "68491861f18a6e4e1364cb8616efa9f83fe218e6936f25d9df2368c13155ccf0",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "891dfb8ad03dc68bbe3207dce96f1aaa787fd4703935be77f8d082b2772fcfad"
+  }
+]

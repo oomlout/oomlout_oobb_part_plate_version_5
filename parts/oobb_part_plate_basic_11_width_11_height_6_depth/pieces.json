@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_11_width_11_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 11 x 11 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/9p3mjq_1",
+      "bip": "https://oom.lt/bip/weasel_devote_tourist_entire_1",
+      "md5": "https://oom.lt/md5/f8879b_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_11_width_11_height_6_depth_1"
+    },
+    "stl_sha256": "562e15f0b279c0c95ede2759b8d959aa0518e4ebc093da8a2015d219ef0a2900",
+    "scad_sha256": "fe53b588580fd14c9147c53d5c88efc15012b7a6b4bfde95343e45b30cde3bb8",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "e8a124544051a47abd16cc90b0269a8e51920b36a89f06ec0fca0e9954ebebe6"
+  }
+]

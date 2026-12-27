@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_5_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 5 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/88hlut_1",
+      "bip": "https://oom.lt/bip/spread_october_panther_suspect_1",
+      "md5": "https://oom.lt/md5/d31322_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_5_height_3_depth_1"
+    },
+    "stl_sha256": "f6b1f4d8aa05e05b69cb3b8b7753f41efee3986888ce34813f3db7c860acab42",
+    "scad_sha256": "9defcfc12874a1b3008046a4b2909c73fdcd894e00d08c6058e7b41153b343db",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "da12ebc2b811c2aa66387b8d9866748f51bdaf68cba846716f36f3b2ca8ea4bd"
+  }
+]

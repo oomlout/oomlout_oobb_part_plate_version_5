@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_11_height_9_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 11 - 9 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/6vg40g_1",
+      "bip": "https://oom.lt/bip/rabbit_enhance_broken_pair_1",
+      "md5": "https://oom.lt/md5/b02950_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_11_height_9_depth_1"
+    },
+    "stl_sha256": "175a0f797cb47ad82c1eb331cd6995a5ba84ac04cb6d3d6dfdab8bc2d0f23fb2",
+    "scad_sha256": "8d999195b5909574ac681e4162d0ada6cc91d2880057f6f9e7815324288eac3c",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "9cb5b0cdd6490fd06335ffc60c9cba0d6bbfabbfa902d9ecdb5a70a5dfa365b2"
+  }
+]

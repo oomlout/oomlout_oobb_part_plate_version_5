@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_6_width_6_height_6_depth
+index: 1
+role: plate
+name: OOBB plate 6 x 6 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/9ngvpa_1
+  bip: https://oom.lt/bip/warrior_vast_eager_tank_1
+  md5: https://oom.lt/md5/f75e35_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_6_width_6_height_6_depth_1
+stl_sha256: 70a2f5da6b378e325a3284cb678d67701673be282f0b36a0707c6037c94f897d
+scad_sha256: 0dd59102085232a250cc9e627be48f15751ad66c8dde900a11ff4d8c3e20d1dc
+filament: 1
+quantity: 1
+png_sha256: db2bb6861fc1cc992e9162e0401ab4de56c48a54677ef7b8b20ef8ef04fe4991

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_4_width_5_height_6_depth
+index: 1
+role: plate
+name: OOBB plate 4 x 5 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1ch8vf_1
+  bip: https://oom.lt/bip/card_bounce_vivid_senior_1
+  md5: https://oom.lt/md5/22834f_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_4_width_5_height_6_depth_1
+stl_sha256: f3cb56ddae07fd81b6bd070b025947c1885f9f72c90b76e29151c1f4fc211113
+scad_sha256: e2aa7f1710d76bd4ab27a70b8608cab4a98831bbbf0bf53b4e3bd45fda107853
+filament: 1
+quantity: 1
+png_sha256: 80fc5563dacae6e74f2563210f21903a81ff33f300ad27ccef7f80cab0435eea

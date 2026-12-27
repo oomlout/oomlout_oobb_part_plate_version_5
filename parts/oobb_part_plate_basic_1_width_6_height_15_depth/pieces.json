@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_6_height_15_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 6 - 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/37bmpr_1",
+      "bip": "https://oom.lt/bip/faith_snack_filter_soul_1",
+      "md5": "https://oom.lt/md5/5219a1_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_6_height_15_depth_1"
+    },
+    "stl_sha256": "b953aec899ee2a3d524a7dd01d335aa3d13c02568c00acc9232efebb35c32c9b",
+    "scad_sha256": "aaa4b0f4bfeecd3ea5b530196e42328479c3d701d635b4b6f2bd84aed2af9ec1",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "aac442788e1840fafd93cb5848a9827c48d1728727e045ec18f94464f64222cd"
+  }
+]

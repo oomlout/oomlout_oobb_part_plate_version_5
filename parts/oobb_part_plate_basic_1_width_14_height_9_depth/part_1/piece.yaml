@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_14_height_9_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 14 - 9 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/ans3sf_1
+  bip: https://oom.lt/bip/always_require_second_lend_1
+  md5: https://oom.lt/md5/0796e3_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_14_height_9_depth_1
+stl_sha256: 0670fa93e0c94469e4490e45d676abcdc46fb988190ae99a0f169d9c69ec3d38
+scad_sha256: 216f795832de417725296dd0ff935f3d24e7517be0d8ff8a83dabffe204eb71b
+filament: 1
+quantity: 1
+png_sha256: fad4eb71b9f3fb380ef86fff0590195606c930e17cf578fd1dfa5667ae7eaedb

@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_12_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 12 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/41iy1r_1",
+      "bip": "https://oom.lt/bip/guide_spend_health_culture_1",
+      "md5": "https://oom.lt/md5/679a29_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_12_height_6_depth_1"
+    },
+    "stl_sha256": "0fc96eb9a3842db6c5dc5f5a2286f92a6ba23fc37a2a2c46ae920d12af1016e4",
+    "scad_sha256": "ea5e5174ffeb08afda61f740de5d1c28b32b0608443a1df880975360d046f7fc",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "b319484e0ac95bc4a6d44641953d606598e97c739d4f1b39e0914317c7ac8f42"
+  }
+]

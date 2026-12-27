@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_7_width_9_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 7 x 9 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/2o339a_1
+  bip: https://oom.lt/bip/dutch_diamond_furnace_inspire_1
+  md5: https://oom.lt/md5/4467a5_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_7_width_9_height_3_depth_1
+stl_sha256: 8a044f2bab47e52aa40dcf2abd2a8a20ec01c0438ee4127295bcc75b3ea32846
+scad_sha256: 50a407b39182851085b56be8408f92258dc1eb420ca2df57885bdeb901dd124c
+filament: 1
+quantity: 1
+png_sha256: fa19cc9bd6a6b2eaee97bf670940fd50afab188747a2011543c60f4dc9a6fbc2

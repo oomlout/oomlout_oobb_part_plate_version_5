@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_3_width_8_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 3 x 8 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/10msfx_1
+  bip: https://oom.lt/bip/borrow_pepper_stumble_boat_1
+  md5: https://oom.lt/md5/1a145f_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_3_width_8_height_3_depth_1
+stl_sha256: 19d7b787f4e1af71d890cb7a810939cb6c1db16c5b4aebe34121a4f7cf727099
+scad_sha256: fb1e6050d93b2d96db9d2f49fae80d4c0767396189c37d0bac2f9beca77e08fa
+filament: 1
+quantity: 1
+png_sha256: 45ab8da894e640431daf328466d8783554c2a1a581c19e47d9375801a34fea43

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_1_height_24_depth
+index: 1
+role: plate
+name: OOBB disc 1 x 1 - 24 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/4s13ic_1
+  bip: https://oom.lt/bip/kidney_settle_raven_shield_1
+  md5: https://oom.lt/md5/7a788e_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_1_height_24_depth_1
+stl_sha256: 91fa7c2beaec92a2bd6b7f08faae1f5f5384b5f121f3b341c1d676ff64f6b1ae
+scad_sha256: 9474e8326811572332935597e3a85e4bb057c4adca7e1afaf4ef6b1a5ddc85d7
+filament: 1
+quantity: 1
+png_sha256: 7ad57214ae46c8b65fa24be9279bde8910dd3d1390e3961cb92c1c77fd4a67d7

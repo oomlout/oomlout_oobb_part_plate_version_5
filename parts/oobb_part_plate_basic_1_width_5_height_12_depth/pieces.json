@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_5_height_12_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 5 - 12 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/6ige3q_1",
+      "bip": "https://oom.lt/bip/plunge_envelope_wide_deposit_1",
+      "md5": "https://oom.lt/md5/a6e97b_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_5_height_12_depth_1"
+    },
+    "stl_sha256": "c4e42032f27f748339c56af0eae4f12b1528cdb6778bb878cf04c432602b79e7",
+    "scad_sha256": "5f75c1eb6053846266c3d589a6f690af60d99fee20c0b1f0e2cd3fd919884489",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "64e5cff9f29ec95c2399eeab4e8b2bb75b2c2b90976c9198c7a39d1436658bb5"
+  }
+]

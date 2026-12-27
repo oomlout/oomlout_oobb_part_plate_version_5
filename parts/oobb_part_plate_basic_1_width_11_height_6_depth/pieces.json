@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_11_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 11 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/5gb1mu_1",
+      "bip": "https://oom.lt/bip/mesh_also_palm_twice_1",
+      "md5": "https://oom.lt/md5/8bc0ea_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_11_height_6_depth_1"
+    },
+    "stl_sha256": "87f505ddb2262d4e13a962cbc770e7fdcace462e74cd6c95ece76ae0931ddf57",
+    "scad_sha256": "2640981c1a12e272b550804dd9db0df5083baf05ce21436b3a5c8fabaec1380c",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "2d979a2a26e8412de8e8c5c04c950d8d223313ce2c785c3c9b3fe01627f913c1"
+  }
+]

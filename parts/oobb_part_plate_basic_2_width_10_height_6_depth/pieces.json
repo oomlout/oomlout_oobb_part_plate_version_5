@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_2_width_10_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 2 x 10 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/112tyr_1",
+      "bip": "https://oom.lt/bip/bounce_coach_margin_loan_1",
+      "md5": "https://oom.lt/md5/1a6596_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_2_width_10_height_6_depth_1"
+    },
+    "stl_sha256": "90cf15cb0df8f97ded71e8ced9158364d5801bf7125d62b5cce599d42ca2fd9b",
+    "scad_sha256": "d4c1a82fc8b81495a13a0370c286de5c4d4f3e2d428623349e869c45f3a67e7d",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "c75a8a5a8430a20bd5eaec72bfbc66a8286385f365f64fb940478774beda3bb3"
+  }
+]

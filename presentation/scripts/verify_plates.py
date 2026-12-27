@@ -49,7 +49,7 @@ def main():
         assert {p.name for p in identifier.parent.iterdir()} == {"README.md", "oomp_id.txt", "3dpr_solidcraft.stl"}
         assert sha(identifier.parent / "3dpr_solidcraft.stl") == sha(ROOT / "parts" / identifier.read_text().strip() / "3dpr_solidcraft.stl")
     qa = ROOT / "build/presentation/qa"
-    qa.mkdir(exist_ok=True)
+    qa.mkdir(parents=True, exist_ok=True)
     # Both variants, ordered in pairs; only derived review thumbnails live here.
     for start in range(0, len(records), 48):
         canvas = Image.new("RGB", (1536, 1488), "white")

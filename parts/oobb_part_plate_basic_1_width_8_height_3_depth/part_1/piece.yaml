@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_8_height_3_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 8 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/7tb47z_1
+  bip: https://oom.lt/bip/sign_category_tunnel_puppy_1
+  md5: https://oom.lt/md5/c84487_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_8_height_3_depth_1
+stl_sha256: b60f5372923be1f72d295fa7bc98fc8296c4ac765dbf89eedc1d1631745d8f9a
+scad_sha256: 80821074446d1ba306eb0248923a1f0a31261d1c25ed882d204d6071eba3390f
+filament: 1
+quantity: 1
+png_sha256: 4efb794d0d64522194c411e175d4fc2ecf38811755689dbb11393dbfa3221cd9

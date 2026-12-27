@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_1_height_42_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB disc 1 x 1 - 42 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/6wu03c_1",
+      "bip": "https://oom.lt/bip/raise_congress_suggest_write_1",
+      "md5": "https://oom.lt/md5/b125e3_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_1_height_42_depth_1"
+    },
+    "stl_sha256": "f0e49002bd12d4df8cb6633146da82758bb3eebf4919db83afc3c1088236dc11",
+    "scad_sha256": "4c400dc4ab9d699e37888f3e047611061b0e04434b165425b6f74dba2b7fc936",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "7daa60c5685bac2f45ba950dc14349bba5c806c05f210c77a753c74ef6266d71"
+  }
+]

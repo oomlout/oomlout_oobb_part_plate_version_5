@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_11_height_12_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 11 - 12 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1n5z0f_1",
+      "bip": "https://oom.lt/bip/claw_wave_cube_swamp_1",
+      "md5": "https://oom.lt/md5/2a1efc_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_11_height_12_depth_1"
+    },
+    "stl_sha256": "74e9cb8c8ec65b67d0ffa51d1d0bb6b01c4c1268fcef292ff0c70a56996c06a7",
+    "scad_sha256": "10c0b7655ebd10d3e62f339dc0bb539e74a49f17342a75d0ca9d3ed612695c72",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "99ea48ad310ad7937874593bc40f31f647f08ac0a4a0bc7e98f1bec5fd8817e8"
+  }
+]

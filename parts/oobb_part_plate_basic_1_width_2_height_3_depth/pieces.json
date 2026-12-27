@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_2_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 2 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/67nsih_1",
+      "bip": "https://oom.lt/bip/afford_girl_arrive_lady_1",
+      "md5": "https://oom.lt/md5/046c48_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_2_height_3_depth_1"
+    },
+    "stl_sha256": "53de18f24b253a42389651064d75671283fc35b6197598a0458b1d1ac82aa69f",
+    "scad_sha256": "a0fa7ed6ac6c4a963e35e9dc16ebb88cc274cdc8ed2fe132a1fce8363f7aba50",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "438c7535a5afe95bdb961473f8ff3aea3cfa853140c1f72e7f49b84aa234233a"
+  }
+]

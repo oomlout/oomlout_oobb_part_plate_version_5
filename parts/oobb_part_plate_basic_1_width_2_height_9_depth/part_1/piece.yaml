@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_2_height_9_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 2 - 9 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/7238yd_1
+  bip: https://oom.lt/bip/reject_buzz_release_impact_1
+  md5: https://oom.lt/md5/b4e3f2_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_2_height_9_depth_1
+stl_sha256: e1581e2f003947e5d6323956c64b2ce8bf6794ed48fbc85a607b20096c63a93b
+scad_sha256: 647c325028c7206a06f4e947979ce9490b5400a882a4724190c4ca3735386e6c
+filament: 1
+quantity: 1
+png_sha256: 2581430706d34c6ec63075e485439a4273765b6b8d58a26162e98e329f96f23f

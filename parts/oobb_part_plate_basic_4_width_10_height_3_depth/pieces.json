@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_4_width_10_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 4 x 10 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/6yoh0r_1",
+      "bip": "https://oom.lt/bip/raven_rebel_axis_noodle_1",
+      "md5": "https://oom.lt/md5/b27664_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_4_width_10_height_3_depth_1"
+    },
+    "stl_sha256": "729f1fc7305f3aa1ce3f3b2db6b351829cfa3d0864dd80b033bfa1533c6b42aa",
+    "scad_sha256": "421a1ae3b1d3a597e76842ca45c55f0733d907a346d93a0b86c967022534cf63",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "33089b99cce2639435f72fc8c71e9504eaf4a8c1866e6cd03a14c799a34a62d7"
+  }
+]

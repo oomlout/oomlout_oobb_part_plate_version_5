@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_10_height_3_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 10 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3n4cmm_1
+  bip: https://oom.lt/bip/front_shiver_motion_horror_1
+  md5: https://oom.lt/md5/5d58c6_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_10_height_3_depth_1
+stl_sha256: 07b7128168d6b174602e81cea14dd5a38afbd6427cb7764c7b6b597e683be11e
+scad_sha256: 58ea6afed5d5750978d1a6f1bfab878ad57ceea4d48e2cfd9e445d4f599faffc
+filament: 1
+quantity: 1
+png_sha256: 0ef4dd49232872f9c31c0a5ed7e92debef5ba3c3d13aaec3eb79e1330abdd158

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_12_height_15_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 12 - 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6s29zn_1
+  bip: https://oom.lt/bip/punch_aerobic_there_high_1
+  md5: https://oom.lt/md5/adc087_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_12_height_15_depth_1
+stl_sha256: 6d4b795ad99c40a39c8782288fb67230805952ac63ad57bd0c44af003e84ae56
+scad_sha256: b97e248261d0f024d6f23c6000634f18cb011e558e01a3d4c7f48c2ebf97e2ee
+filament: 1
+quantity: 1
+png_sha256: 35dbac67024e1e3d9bd1d474f8e90ab83db3872b3ddbeb2c7d9025c0dc990a6c

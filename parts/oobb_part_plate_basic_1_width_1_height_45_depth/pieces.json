@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_1_height_45_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB disc 1 x 1 - 45 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/8zetbi_1",
+      "bip": "https://oom.lt/bip/tower_unknown_weapon_decade_1",
+      "md5": "https://oom.lt/md5/e63dbf_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_1_height_45_depth_1"
+    },
+    "stl_sha256": "ba00ddaf417974fc32e63b2106f9e54e68cc39c651fe4feb2a4e33e8207b9962",
+    "scad_sha256": "cf1d19468b63f7cfb34e27af1efed2fddc1674024e3b31b6d1a96372c88c6e73",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "f94e011bbeeebe85e8ca50719a7399b537c0305ee48602a6215432661ec1d4cc"
+  }
+]

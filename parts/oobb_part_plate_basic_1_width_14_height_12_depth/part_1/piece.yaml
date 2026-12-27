@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_14_height_12_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 14 - 12 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/7ccdzm_1
+  bip: https://oom.lt/bip/rotate_mad_twice_trap_1
+  md5: https://oom.lt/md5/bc30b7_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_14_height_12_depth_1
+stl_sha256: 74788f0662b099a8c724caa7dcebcd540944433fda2b9ce8568a89de7801f0c7
+scad_sha256: 795fd9f873a9b7b454ff27cff708f77cf9fbcb91170cc34271dde732566aa7d7
+filament: 1
+quantity: 1
+png_sha256: 80b9c4721cbd0bdf74f1b25fa77da7936bdaa5b205249ecdd601b7746099c0a4

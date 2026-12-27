@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_3_height_12_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 3 - 12 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1lliqu_1",
+      "bip": "https://oom.lt/bip/cinnamon_another_rude_bomb_1",
+      "md5": "https://oom.lt/md5/290132_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_3_height_12_depth_1"
+    },
+    "stl_sha256": "af1f549c71a81de021fd3af1a1b545a6ad160381042baccbcf982dd5484aa69f",
+    "scad_sha256": "d98ad1d860758d6c5a6cd00ded1c1e6893e7a2a59c6655af2a6ff66b7cc89b08",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "c052a72d87faa58cd9fc9325f4fccb6b3d0a479fc56bb130ac0d1397a0a18a97"
+  }
+]

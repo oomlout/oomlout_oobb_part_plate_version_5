@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_4_width_6_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 4 x 6 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/8hlx3s_1",
+      "bip": "https://oom.lt/bip/sunset_meadow_track_student_1",
+      "md5": "https://oom.lt/md5/d99137_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_4_width_6_height_6_depth_1"
+    },
+    "stl_sha256": "b325d43c8d2c6b8b1fc3c8daea037eef8ba2b1cadc7ff19fe3136ccdb83ed400",
+    "scad_sha256": "f96864950e7ecf24854a88fac88f2cd6cbee8033aa37d1028ac8f9efae3c629c",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "5089c0133e2df089c5c220a23b1ce94e4e5a9427bb5046c00647852eebfe0b31"
+  }
+]

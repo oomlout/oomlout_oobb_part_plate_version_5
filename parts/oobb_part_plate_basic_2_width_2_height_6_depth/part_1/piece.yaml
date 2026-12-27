@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_2_width_2_height_6_depth
+index: 1
+role: plate
+name: OOBB plate 2 x 2 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/8n5fze_1
+  bip: https://oom.lt/bip/talk_bounce_trap_author_1
+  md5: https://oom.lt/md5/dd834f_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_2_width_2_height_6_depth_1
+stl_sha256: fb1684bc56b4b2179fffaf2523a52a9dd044b6e4e0c90ed6307d0209e7107536
+scad_sha256: c69dc10c5bf7975d53ecb49bd77726216b55fc0611498e0ef0cc126d70e4123c
+filament: 1
+quantity: 1
+png_sha256: 136b552972c272d577d3126e973f489bf915e3323107ec2eb239b5afc4d02a30

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_4_width_10_height_6_depth
+index: 1
+role: plate
+name: OOBB plate 4 x 10 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/4jn5xa_1
+  bip: https://oom.lt/bip/innocent_ability_edge_about_1
+  md5: https://oom.lt/md5/748005_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_4_width_10_height_6_depth_1
+stl_sha256: 797825625b6b5d0056f27af7a15b113b3326b6a23e59156ba95a2dafe90e29af
+scad_sha256: e4e2e5403ceb8b277560265a9a1cee65ca96ba93652dbc7cc49714f691acae25
+filament: 1
+quantity: 1
+png_sha256: 3f92b705cb827d19e7198ee8a18d355e5693cd755ad18d2a090ddf84434ebb01

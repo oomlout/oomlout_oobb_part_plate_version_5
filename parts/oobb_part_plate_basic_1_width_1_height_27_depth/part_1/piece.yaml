@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_1_height_27_depth
+index: 1
+role: plate
+name: OOBB disc 1 x 1 - 27 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3657it_1
+  bip: https://oom.lt/bip/eyebrow_black_mutual_elite_1
+  md5: https://oom.lt/md5/5142de_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_1_height_27_depth_1
+stl_sha256: ebeb048d669246fa8791ed7bf7dcd28918b51926dc98f0deec14618fc1dcb0d0
+scad_sha256: 568bf1f8bdb0f68d8c37116258d5811dd63cab84a16a1507bf1a83aab84be026
+filament: 1
+quantity: 1
+png_sha256: 62bc10dae39b4ed27dfb2dcd1ee55d7678fa2557aff45e7b0e26bdd443ba1ead

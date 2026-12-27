@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_5_width_7_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 5 x 7 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3ncndu_1
+  bip: https://oom.lt/bip/frown_bind_explain_manual_1
+  md5: https://oom.lt/md5/5d82c9_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_5_width_7_height_3_depth_1
+stl_sha256: 21faf3a5f35ddb15d017c6227031dfc45604ab86dc0d2a1e1bfc03ecf73b9b05
+scad_sha256: 20b9cee2dd28f9ca93428896af250c14ca1f87b9540a55837d565e6f30df8697
+filament: 1
+quantity: 1
+png_sha256: 14e622de615cb168e0d8415a4fc507f5359683e741c79752736e5fbc95fe8c10

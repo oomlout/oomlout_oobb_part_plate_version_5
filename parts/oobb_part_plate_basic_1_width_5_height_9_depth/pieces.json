@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_5_height_9_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 5 - 9 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2jvdbt_1",
+      "bip": "https://oom.lt/bip/door_detect_verb_oval_1",
+      "md5": "https://oom.lt/md5/41678f_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_5_height_9_depth_1"
+    },
+    "stl_sha256": "8e0908b146db9b6208212a351bb3df5703c3e7e597433a5b1d14ddb354c19a8d",
+    "scad_sha256": "b611ad174750fc9c5485f6a7ea8f3673c00c32a377480bb4c0dd80ffc9499a25",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "66ef701efb939ea956788e37eb9ed64a7ca7213ce49694e448fac161bbe3dae7"
+  }
+]

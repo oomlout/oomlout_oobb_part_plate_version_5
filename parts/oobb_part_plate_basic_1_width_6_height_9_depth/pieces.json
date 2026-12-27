@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_6_height_9_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 6 - 9 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/vrupoa_1",
+      "bip": "https://oom.lt/bip/bird_voyage_escape_ecology_1",
+      "md5": "https://oom.lt/md5/169ec1_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_6_height_9_depth_1"
+    },
+    "stl_sha256": "00da6b017f3d3bd16e7be25c7f254edb579c49c66990e0e204b69a31447c1b4e",
+    "scad_sha256": "426592ad235052df086037c4f0fd5602d81566b7fd4377b68a1fe2e28f410946",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "845f7c8099a02234f1b2fb427dc1b962adeb77660270935941c544225dee4e2a"
+  }
+]

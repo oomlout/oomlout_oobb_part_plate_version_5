@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_15_width_3_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 15 x 3 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/8nl3dx_1",
+      "bip": "https://oom.lt/bip/tape_nephew_hotel_inspire_1",
+      "md5": "https://oom.lt/md5/ddd289_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_15_width_3_height_6_depth_1"
+    },
+    "stl_sha256": "cb98b0b474e34b0475bf0187794f94fb1ff58ea51862e0b060559396e99617aa",
+    "scad_sha256": "9d6d65c23338982e1068b8369afe564987e5a963f41c96937385bdcdc8382a1e",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "8c6c03c26c50812362797ed27b718875e9b3822ffcb1da96d71db1c60a798680"
+  }
+]

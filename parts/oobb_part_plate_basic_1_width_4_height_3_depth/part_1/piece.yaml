@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_4_height_3_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 4 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/2z3q9l_1
+  bip: https://oom.lt/bip/equip_wonder_fork_govern_1
+  md5: https://oom.lt/md5/4c3fa1_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_4_height_3_depth_1
+stl_sha256: 2f99c5edf9bcda54ffaaa6be3b36bfcdc13ba3e945e7fdb4d63d0733b89b795b
+scad_sha256: f40f3c1e1ceec7e7710f605c46381e13a191be88861ac14d86a07a355f898e16
+filament: 1
+quantity: 1
+png_sha256: b4352f3e6c79d42d1b1e3cfeb7e819f1e8da5a2de4fcc265f69ed7779b733249

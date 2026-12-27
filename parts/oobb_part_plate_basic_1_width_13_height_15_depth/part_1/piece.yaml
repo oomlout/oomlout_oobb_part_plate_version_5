@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_13_height_15_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 13 - 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/7y9a3n_1
+  bip: https://oom.lt/bip/slim_fatigue_side_jeans_1
+  md5: https://oom.lt/md5/cbca7b_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_13_height_15_depth_1
+stl_sha256: 1c93d1b9588fa55a9f7c8b6d540777c8470c7817c7f7958ebb1df3c9fc277c53
+scad_sha256: b12f325f967bfc2dd97c89faaa1039a4b17d08544dcd993ad7858e5a3a91c6da
+filament: 1
+quantity: 1
+png_sha256: 26aba24d7d011b365fb57741f74870f06c4de4ca022b57e588e5fb52efa43c71

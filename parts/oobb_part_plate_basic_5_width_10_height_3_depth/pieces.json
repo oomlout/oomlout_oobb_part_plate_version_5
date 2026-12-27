@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_5_width_10_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 5 x 10 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/wav1ia_1",
+      "bip": "https://oom.lt/bip/black_wave_lady_slab_1",
+      "md5": "https://oom.lt/md5/16fefd_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_5_width_10_height_3_depth_1"
+    },
+    "stl_sha256": "5f3ce25d7112029be8e0e02232f6c1b8a35b63221739c174f3cd63640dee6997",
+    "scad_sha256": "e0a82f15c500c1895defbca35c79edf46dbb4f7f0c628c851807424e3d37d9f2",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "d90f97a86c2a81eaf02946b54073b4f08f323f41037d756a82e0b6209a3e5d77"
+  }
+]

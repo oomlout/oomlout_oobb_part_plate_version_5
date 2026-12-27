@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_3_width_4_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 3 x 4 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/5t9z0s_1",
+      "bip": "https://oom.lt/bip/neutral_tourist_breeze_will_1",
+      "md5": "https://oom.lt/md5/94fcbc_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_3_width_4_height_6_depth_1"
+    },
+    "stl_sha256": "97c7ebd816c33937a8e1c6d83c0109841a11581af5c02c074ec5b291fc915d82",
+    "scad_sha256": "5b4c48e8109099c8c7c32496786fa944fca9eea2a7bb4a69d68a5b1a412dc482",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "ad07492618adf0568c5af66403e687d004ea2ceed30f35c443de9b290c79fca9"
+  }
+]

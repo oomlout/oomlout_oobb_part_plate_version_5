@@ -27,6 +27,8 @@ def main(**kwargs):
 
 def run(**kwargs):
 
+    publish = kwargs.pop("run_publication", False)
+    slice_profiles = kwargs.pop("slice_profiles", False)
     presentation = kwargs.pop("run_presentation", False)
     printer_projects = kwargs.pop("run_3mf", False)
     native = kwargs.pop("run_solidcraft", False)
@@ -70,16 +72,20 @@ def run(**kwargs):
 
     if printer_projects:
         import working_3mf
-        working_3mf.main(filter=kwargs.get("filter", ""))
+        options = dict(filter=kwargs.get("filter", ""))
+        if slice_profiles:
+            options["slice_profiles"] = True
+        working_3mf.main(**options)
 
     if presentation:
         import render_plates
         render_plates.main(part_filter=kwargs.get("filter", ""))
 
-    if kwargs.get("run_scad", False) and kwargs.get("navigation", True):
+    if (publish or kwargs.get("run_scad", False)) and kwargs.get("navigation", True):
         # Refresh after actions and native publication so every download is listed.
         import working_navigation
-        working_navigation.generate_navigation()
+        options = dict(selected=kwargs["filter"]) if kwargs.get("filter") else {}
+        working_navigation.generate_navigation(**options)
 
 
 

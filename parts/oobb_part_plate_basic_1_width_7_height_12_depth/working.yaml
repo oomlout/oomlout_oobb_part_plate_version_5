@@ -11,6 +11,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: slushfatseries
 bip_39_3_word_space: slush fat series
 bip_39_3_word_underscore: slush_fat_series
+bip_39_4_word_array:
+- slush
+- fat
+- series
+- stereo
+bip_39_4_word_no_space: slushfatseriesstereo
+bip_39_4_word_space: slush fat series stereo
+bip_39_4_word_underscore: slush_fat_series_stereo
 bip_39_full_array:
 - slush
 - fat
@@ -30,26 +38,32 @@ bip_39_full_space: slush fat series stereo giant drop cattle shove warrior save 
 bip_39_full_underscore: slush_fat_series_stereo_giant_drop_cattle_shove_warrior_save_permit_hole
 depth: 12
 directory: parts/oobb_part_plate_basic_1_width_7_height_12_depth
-filter: ''
-generate_png: true
-generate_stl: false
+fabrication:
+    assembly: false
+    cut_stock: false
+    edge_allowance_mm: 1
+    evidence: Published nominal and print-adjusted SolidCraft meshes and measurements
+    form: strip
+    grid_mm: 15
+    open_checks: Check printed hole clearances and mounting fit on your printer.
 height: 7
 id: oobb_part_plate_basic_1_width_7_height_12_depth
 id_no_class: oobb_part_plate_basic_1_width_7_height_12_depth
 id_no_size: oobb_part_plate_basic_1_width_7_height_12_depth
 id_no_type: oobb_part_plate_basic_1_width_7_height_12_depth
 item_specific: basic
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_basic_1_width_7_height_12_depth
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_basic_1_width_7_height_12_depth
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_basic_1_width_7_height_12_depth
+link_github: https://github.com/oomlout/oomlout_oobb_part_plate_version_5/tree/main/parts/oobb_part_plate_basic_1_width_7_height_12_depth
+link_main: https://github.com/oomlout/oomlout_oobb_part_plate_version_5/tree/main/parts/oobb_part_plate_basic_1_width_7_height_12_depth
+link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_version_5/tree/main/parts/oobb_part_plate_basic_1_width_7_height_12_depth
 md5: cc4a6f106ac61a86c91638f757fa8cb6
 md5_10: cc4a6f106a
 md5_10_upper: CC4A6F106A
 md5_5: cc4a6
 md5_5_upper: CC4A6
 md5_6: cc4a6f
-md5_6_alpha: 7yyjz
-md5_6_alpha_upper: 7YYJZ
+md5_6_alpha: 7yyjzk
+md5_6_alpha_legacy: 7yyjz
+md5_6_alpha_upper: 7YYJZK
 md5_6_upper: CC4A6F
 name: Oobb Part Plate Basic 1 Width 7 Height 12 Depth
 name_no_class: Oobb Part Plate Basic 1 Width 7 Height 12 Depth
@@ -63,9 +77,18 @@ oobb_details:
     height: 7
     oobb_name: basic
     oobb_type: plate
+    printed_pieces:
+    -   index: 1
+        name: OOBB strip 1 x 7 - 12 mm
+        plate: 1
+        quantity: 1
+        role: plate
+        slot: 1
+        source: 3dpr
     run_scad: true
     run_solidcraft: true
     width: 1
+oobb_type: plate
 oomlout_ai_roboclick_1:
     action_name: step_0_jinja_template_label_oomp.svg
     actions:
@@ -75,6 +98,16 @@ oomlout_ai_roboclick_1:
         dict_data:
             depth: 12
             directory: parts\oobb_part_plate_basic_1_width_7_height_12_depth
+            fabrication:
+                assembly: false
+                cut_stock: false
+                edge_allowance_mm: 1
+                evidence: Published nominal and print-adjusted SolidCraft meshes and
+                    measurements
+                form: strip
+                grid_mm: 15
+                open_checks: Check printed hole clearances and mounting fit on your
+                    printer.
             height: 7
             item_specific: basic
             name: oobb_part_plate_basic_1_width_7_height_12_depth
@@ -86,9 +119,20 @@ oomlout_ai_roboclick_1:
                 height: 7
                 oobb_name: basic
                 oobb_type: plate
+                printed_pieces:
+                -   index: 1
+                    name: OOBB strip 1 x 7 - 12 mm
+                    plate: 1
+                    quantity: 1
+                    role: plate
+                    slot: 1
+                    source: 3dpr
                 run_scad: true
                 run_solidcraft: true
                 width: 1
+            oobb_type: plate
+            run_scad: true
+            run_solidcraft: true
             taxonomy_1: oobb
             taxonomy_10: ''
             taxonomy_11: ''
@@ -104,6 +148,10 @@ oomlout_ai_roboclick_1:
             taxonomy_7: 12_depth
             taxonomy_8: ''
             taxonomy_9: ''
+            units:
+                depth: mm
+                height: OOBB
+                width: OOBB
             url_chat: ''
             width: 1
         dict_data_files: {}
@@ -114,12 +162,8 @@ oomlout_ai_roboclick_1:
     file_test: label_oomp.pdf
     retries_until_complete: 0
 oomp_key: oomp_oobb_part_plate_basic_1_width_7_height_12_depth
-run_action: true
-run_oomp: true
-run_oomp_populate: true
 run_scad: true
-run_svg: true
-save_type: none
+run_solidcraft: true
 taxonomy_1: oobb
 taxonomy_10: ''
 taxonomy_11: ''
@@ -233,5 +277,9 @@ taxonomy_7_upper_length_4: 12_D
 taxonomy_7_upper_length_5: 12_DE
 taxonomy_8: ''
 taxonomy_9: ''
+units:
+    depth: mm
+    height: OOBB
+    width: OOBB
 url_chat: ''
 width: 1

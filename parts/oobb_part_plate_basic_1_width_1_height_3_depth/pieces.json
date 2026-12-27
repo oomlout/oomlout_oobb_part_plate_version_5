@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_1_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB disc 1 x 1 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2t4q6c_1",
+      "bip": "https://oom.lt/bip/elevator_west_name_force_1",
+      "md5": "https://oom.lt/md5/47ff2e_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_1_height_3_depth_1"
+    },
+    "stl_sha256": "b2010c416b6222163e6fcdc2083daf9233dcee49b466a488b98cfbf9bdc42485",
+    "scad_sha256": "d69324484ad8b97ea52bd989a155f247c6e4a01d456a59a27ddbdcbf5e9f6a68",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "758d0d05e0e535bd4b89d8d3dc1c972dae03c894edb68989466f7e80b56a9bb6"
+  }
+]

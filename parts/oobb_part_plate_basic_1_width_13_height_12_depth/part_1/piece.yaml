@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_13_height_12_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 13 - 12 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/4opdom_1
+  bip: https://oom.lt/bip/job_stadium_catalog_column_1
+  md5: https://oom.lt/md5/781a7c_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_13_height_12_depth_1
+stl_sha256: 1a346187fb09a0be411c1a1ee5484b2c534f5e0f9bc5c20de069f42274f336df
+scad_sha256: edef2c0661ee62e973e0caa147bee4cd2d0cd281b78219fa9ac2a8a02bef64ca
+filament: 1
+quantity: 1
+png_sha256: 915fde36f13aa7239aa45da6f8231fc5f3fbe1150887e54e66136253aaa0d44c

@@ -29,6 +29,33 @@ show the print-adjusted sheet; both variants are available in the part folder.
 Navigation links to those images. Each size leaf also contains the print-adjusted
 `3dpr_solidcraft.stl`, copied byte for byte from its canonical part folder.
 
+## Editing dimensions and refreshing existing plates
+
+Each [source record](../config/part_details/) declares the dimensions, units,
+taxonomy, one physical piece and its manufacturing route. The 15 mm pitch and
+1 mm total edge allowance are shared across this family. The laser outline
+is an optional way to make the same plate. A printed plate requires no stock
+cutting, joining or additional hardware.
+
+For the full CAD pipeline, use the [native build setup](../SOLIDCRAFT_MIGRATION.md)
+with the shared OOBB, OOMP and Roboclick libraries on the Python path.
+For a metadata refresh on the complete checkout, use the following commands.
+Keep the plate-specific P1S placement rule in project_summary.py when updating
+shared print tools. It moves the 224 mm square clear of the front-left exclusion.
+
+~~~powershell
+python action_make_all.py --reuse-cad
+python action_make_all.py --reuse-cad --filter oobb_part_plate_basic_5_width_5_height_3_depth --slice
+python working_verify.py --require-slice --scad
+python -m unittest discover -s tests
+~~~
+
+The first command reuses previously exported meshes and studio sheets and
+rebuilds print projects in width, height and depth order. The second refreshes
+and slices one selected size. A changed 3MF needs a fresh slice. Run the
+full build with `python action_make_all.py --slice` after a geometry edit.
+Use OpenSCAD with the Manifold backend for the independent SCAD checks.
+
 ## Editable printer projects
 
 The [print index](../output/main/README.md) lists the plate number and download

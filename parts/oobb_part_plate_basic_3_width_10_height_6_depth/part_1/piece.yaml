@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_3_width_10_height_6_depth
+index: 1
+role: plate
+name: OOBB plate 3 x 10 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/8mmypo_1
+  bip: https://oom.lt/bip/tag_come_ladder_they_1
+  md5: https://oom.lt/md5/dd25c1_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_3_width_10_height_6_depth_1
+stl_sha256: d402a9ca565b887f460d6033052de3dda5e977ad2634add049e6fd61842a6d5a
+scad_sha256: 8ddc29c5c37df79edc3345dbcadc5d27b0fea6c1f65a81856149025ffcf6e4c6
+filament: 1
+quantity: 1
+png_sha256: 347653ec5bcf6101de3806d01bafe3fe4b2978bcb645985450961574676f9f68

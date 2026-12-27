@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_9_height_3_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 9 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3ol7ia_1
+  bip: https://oom.lt/bip/fury_carry_narrow_bitter_1
+  md5: https://oom.lt/md5/5e645e_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_9_height_3_depth_1
+stl_sha256: ffa5b96ba58edc23200b98777a7357e65dfbf844efe7601c4cce60c4478f8419
+scad_sha256: 6b0a228c5eef751698f33e325da17c32ef20c2ec76433a7c1a35f1ef8cd984cc
+filament: 1
+quantity: 1
+png_sha256: 2d33e95b4d500b609c31477d5e94591192fc4936e39187eb12448c19c820b39d

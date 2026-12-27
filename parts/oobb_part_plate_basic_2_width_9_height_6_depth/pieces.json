@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_2_width_9_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 2 x 9 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/5lsh3o_1",
+      "bip": "https://oom.lt/bip/moral_drip_soon_front_1",
+      "md5": "https://oom.lt/md5/8fa867_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_2_width_9_height_6_depth_1"
+    },
+    "stl_sha256": "539a0910e37f6dcf8e2034fa16ddb758208748561a1ad65777473c71e333e6e3",
+    "scad_sha256": "1464786a47da19ed78ad8d7fc0ff3abd5225cd54de17e27148fa6538c24c5e9b",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "4498552f28d31398d576d20eda4a59015e6102efcdc77a9a4491bd9b631b69bf"
+  }
+]

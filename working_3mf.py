@@ -16,11 +16,10 @@ def main(**kwargs):
     kwargs.setdefault("filter", "")
     kwargs.setdefault("slice_profiles", False)
     plates = []
-    records = [yaml.safe_load(path.read_bytes()) for path in (ROOT / "parts").glob("*/working.yaml")]
-    for record in sorted(records, key=lambda r: (r["width"], r["height"], r["depth"])):
-        part_id = record["id"]
-        if kwargs["filter"] not in part_id:
-            continue
+    from working_populate import records
+    for folder, record in records(filter=kwargs["filter"]):
+        part_id = folder.name
+        piece, = record["oobb_details"]["printed_pieces"]
         source = Path("parts") / part_id / "3dpr_solidcraft.stl"
         mesh = trimesh.load_mesh(ROOT / source)
         if mesh.body_count != 1 or not mesh.is_volume:
@@ -32,6 +31,7 @@ def main(**kwargs):
             name=name,
             pieces=[(name, mesh)],
             source_stls=[source.as_posix()],
+            filaments=[piece["slot"]],
             notes="Print one copy in its supplied orientation.",
         ))
     indexes = publish_print_projects(
@@ -47,6 +47,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--filter", default="")
     parser.add_argument("--slice", action="store_true", dest="slice_profiles")
-    main(**vars(parser.parse_args()))
+    args = parser.parse_args()
+    main(**vars(args))
     from working_navigation import generate_navigation
-    generate_navigation(ROOT / "parts")
+    generate_navigation(ROOT / "parts", selected=args.filter)

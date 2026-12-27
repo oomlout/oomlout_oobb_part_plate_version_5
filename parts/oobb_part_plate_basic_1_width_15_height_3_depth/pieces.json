@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_15_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 15 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/7n74hm_1",
+      "bip": "https://oom.lt/bip/sentence_final_gorilla_turkey_1",
+      "md5": "https://oom.lt/md5/c3ead1_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_15_height_3_depth_1"
+    },
+    "stl_sha256": "add5b4f3ab7614ec2b1d0e03c5053a9524249477693441a9c85bf4f0b2cac7be",
+    "scad_sha256": "56c4d83d3f5e4928a8bb0fa0588632793cc23975fa17085476d13378bddf903b",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "50c1d088c45bab62b8aad8f177f6f7643a63cfbc5fad507c18b394fb792446d5"
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_2_width_4_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 2 x 4 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/58y4am_1",
+      "bip": "https://oom.lt/bip/make_build_online_couple_1",
+      "md5": "https://oom.lt/md5/8683ba_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_2_width_4_height_3_depth_1"
+    },
+    "stl_sha256": "773ea6f9fb26d7958eceba3faea9c068213d2582c2c9d95b86de10d997ef20da",
+    "scad_sha256": "2f754205e4583e3a722492452505f7154156e3682b16b0f1d669c57bbafb74d9",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "cb906ee2fa4a76e081fb35aed151b2629384d0ab817f6786af5efe93a6be0863"
+  }
+]

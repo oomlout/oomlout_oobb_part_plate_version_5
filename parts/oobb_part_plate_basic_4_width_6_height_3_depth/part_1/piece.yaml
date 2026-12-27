@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_4_width_6_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 4 x 6 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/9qpwxk_1
+  bip: https://oom.lt/bip/whale_intact_frame_sentence_1
+  md5: https://oom.lt/md5/f9aeb1_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_4_width_6_height_3_depth_1
+stl_sha256: d971f1cb0350e761f291845d05aee585e74c30a6ca6ed7ee87b57b93a07ddb2f
+scad_sha256: 23ff3f89d3affc128e16b4142aea4b6e0ad2320388276f1c74cb422ad04fb31d
+filament: 1
+quantity: 1
+png_sha256: c9a6ed1ddec315dd5cf134a74565abcbfdecf29b08cdd6efb5f6078b69c83b10

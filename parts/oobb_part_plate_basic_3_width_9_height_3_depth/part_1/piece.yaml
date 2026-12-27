@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_3_width_9_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 3 x 9 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/8ufmiw_1
+  bip: https://oom.lt/bip/tired_network_pole_license_1
+  md5: https://oom.lt/md5/e2b29a_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_3_width_9_height_3_depth_1
+stl_sha256: 84293c393480f4b61e804a42b1fd52f4a19248efb6c51951211154477d3125b8
+scad_sha256: 131029fa8204e1f4b52ce18c4efdb0fc3f80f715888e13604b6a48076e406fee
+filament: 1
+quantity: 1
+png_sha256: 3ce26a7bd41e2be73e56ba083599dc5580fa9c53bb264120fb396b5600bb0774

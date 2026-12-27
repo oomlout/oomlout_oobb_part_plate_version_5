@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_1_height_36_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB disc 1 x 1 - 36 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1u4lbh_1",
+      "bip": "https://oom.lt/bip/congress_over_wine_odor_1",
+      "md5": "https://oom.lt/md5/2f13bf_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_1_height_36_depth_1"
+    },
+    "stl_sha256": "75c0d33e4a744c8bed4e850b1d415d8b0d28a126638e864ad016646b8c0d7138",
+    "scad_sha256": "a4da35b7441dab16684b2a5e8423a13f0d37fa548913956b66c08a5b7753cccf",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "e95224e3d56481a162c7164b9c150d0be790ba13d22936a956da854461b5140f"
+  }
+]

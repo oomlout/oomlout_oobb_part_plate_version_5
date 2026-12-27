@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_15_height_9_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 15 - 9 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/8kigco_1",
+      "bip": "https://oom.lt/bip/sweet_beach_cook_top_1",
+      "md5": "https://oom.lt/md5/dba26c_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_15_height_9_depth_1"
+    },
+    "stl_sha256": "46f392322010d28d8d272acfea66d477753fab6659dd8095b8f034a3df7ecb04",
+    "scad_sha256": "fd90d32d2b5ebd3953bf8ee3a87f03bf3fa13f010556bb633826bb3d64a6481d",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "175b5eb8c3336476db04bc9b15c4a8495b3946f90a1813b19db8af1ef05916dc"
+  }
+]

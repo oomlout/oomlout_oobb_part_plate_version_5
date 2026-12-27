@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_2_width_6_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 2 x 6 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/5lss5v_1
+  bip: https://oom.lt/bip/moral_exile_govern_embark_1
+  md5: https://oom.lt/md5/8fa9f5_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_2_width_6_height_3_depth_1
+stl_sha256: 8c1807aee91fed0edce2a05614de81e389e9d416d8cb18c4bbe288836264d727
+scad_sha256: 5af36a9a5b5c7740615c85b32ac9665241d6a3b973630cb87ce0e094ff2ac6f5
+filament: 1
+quantity: 1
+png_sha256: 3520d85cb554e3c29963847a75c54f13fd740cb7dde578381924057041983087

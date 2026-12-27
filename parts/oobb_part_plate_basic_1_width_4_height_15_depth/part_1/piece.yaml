@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_4_height_15_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 4 - 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/4vtl9p_1
+  bip: https://oom.lt/bip/large_fragile_job_help_1
+  md5: https://oom.lt/md5/7d2b8d_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_4_height_15_depth_1
+stl_sha256: bb66a828dfb9192f9b1227358ca744ee6c73506d3769a28ac635f012a5278ab0
+scad_sha256: 26f974046b6b581f3ef7a63de147d93333355b1dc2354fa5d085cdd12b284299
+filament: 1
+quantity: 1
+png_sha256: 9ac2086103f5cc76629a029d8984291e8383c4145a075b6978996eb199c60516

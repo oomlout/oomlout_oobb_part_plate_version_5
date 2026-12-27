@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_5_width_7_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 5 x 7 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/5gao3i_1",
+      "bip": "https://oom.lt/bip/merry_way_width_gloom_1",
+      "md5": "https://oom.lt/md5/8bbf03_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_5_width_7_height_6_depth_1"
+    },
+    "stl_sha256": "bfa8c5c4e825158acdb67120443f404b0d48cc25d401e5b380e7f3d8ce1f9387",
+    "scad_sha256": "5d9c6b9ff4d956751fedd97b717777b9b7e72bd3eb666e20eb2ff8f0df81070a",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "28b58b329f903ee47ab17dc982a5b993b7b7eed4814c0b6252077f241d5a3cee"
+  }
+]

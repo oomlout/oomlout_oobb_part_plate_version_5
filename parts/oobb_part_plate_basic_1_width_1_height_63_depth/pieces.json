@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_1_height_63_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB disc 1 x 1 - 63 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/819lum_1",
+      "bip": "https://oom.lt/bip/social_jacket_olympic_very_1",
+      "md5": "https://oom.lt/md5/cdeee2_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_1_height_63_depth_1"
+    },
+    "stl_sha256": "67d8a081c592271f4441ad1096a17927180f43382e2c5d7822c7b49ce9831ca1",
+    "scad_sha256": "a1c60d3f9e105b3e43ab0be397140d573f4b842e79256efbb0583fad90c352fc",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "374cb20e7f61361b1853f05c1df69c0837c7524619fbc49fafca15d2fdefc003"
+  }
+]

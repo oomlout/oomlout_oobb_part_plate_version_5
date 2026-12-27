@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_8_width_8_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 8 x 8 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6uad1q_1
+  bip: https://oom.lt/bip/quantum_quick_elevator_topic_1
+  md5: https://oom.lt/md5/af55f5_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_8_width_8_height_3_depth_1
+stl_sha256: a6a368d3577a14a77a53b0e36f62857a87205430b7aa48b9c2d41206249b5d57
+scad_sha256: 4f20ac247d1d0d4d0647a848de0e971989a5da0a75b2883f3d5b5c8ef3e4cf0e
+filament: 1
+quantity: 1
+png_sha256: e2e1d1413f1b50ef3c6ff02e0c69b4b6d318e9d54cd369710c107d9a7d7ca9a1

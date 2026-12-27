@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_4_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 4 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3iv0uc_1",
+      "bip": "https://oom.lt/bip/fog_love_maze_item_1",
+      "md5": "https://oom.lt/md5/5a508e_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_4_height_6_depth_1"
+    },
+    "stl_sha256": "cd21c14a5d401d9c06035f6c73b4a4cda9111e65b0e5cf26f8b75c71dc8de29e",
+    "scad_sha256": "c5a166c00f6776040b57e6d4ad80b75f0b1668ca6458696dbb7f6bd2c5b180db",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "cc60ef7db54ddf85a19182fbf93cf1c1a2c7fb03db33a9c0acc72df0c9523ac6"
+  }
+]

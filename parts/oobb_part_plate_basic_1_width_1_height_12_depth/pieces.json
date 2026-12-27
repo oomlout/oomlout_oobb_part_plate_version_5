@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_1_height_12_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB disc 1 x 1 - 12 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/5g2b9q_1",
+      "bip": "https://oom.lt/bip/merit_pizza_fetch_suggest_1",
+      "md5": "https://oom.lt/md5/8b94b5_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_1_height_12_depth_1"
+    },
+    "stl_sha256": "081eabc1b2228b02fdc72fe5e7d71d65b0946bae183ef547e43b5f1ba9a60956",
+    "scad_sha256": "624aea86549989a16303d102aa5ab40dac247ab96a19d26268d359b0490d6129",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "6e6a5cad06eefe1d6b750a09c89504afeea819763ff139ccc29e88aacdae3c53"
+  }
+]

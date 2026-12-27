@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_2_width_10_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 2 x 10 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/4tti1p_1",
+      "bip": "https://oom.lt/bip/knife_visit_infant_pupil_1",
+      "md5": "https://oom.lt/md5/7bbe99_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_2_width_10_height_3_depth_1"
+    },
+    "stl_sha256": "a2d212aa01a88a1ef92a81f3681054cfc77d72ce4c8207b23f017ae1e7ec3483",
+    "scad_sha256": "2de08c01d7b78e43325ecef2f70cb866e147b269987844ee7c0d2241843cbbf2",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "af340717e5a75c7485e687d2f7494ddee0135346a756d46bd85ed270b38731ab"
+  }
+]

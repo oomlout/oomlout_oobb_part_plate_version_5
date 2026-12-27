@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_2_width_8_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 2 x 8 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/6z0imm_1",
+      "bip": "https://oom.lt/bip/razor_online_mushroom_movie_1",
+      "md5": "https://oom.lt/md5/b2b35e_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_2_width_8_height_3_depth_1"
+    },
+    "stl_sha256": "bec36275e60bd7b6605b474ed64e8e0ff7eb99f2401bb5212d871fa3063a9e47",
+    "scad_sha256": "fcb7387367e652988246ded53a2afa8aa229782d0362033704a35705d6906e7f",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "7b093fd4746f73f1c279eaeeca2773de7e14b63673a3d0492dfa57958dc96721"
+  }
+]

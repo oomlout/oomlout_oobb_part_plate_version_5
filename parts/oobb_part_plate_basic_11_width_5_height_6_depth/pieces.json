@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_11_width_5_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 11 x 5 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/8cuu8c_1",
+      "bip": "https://oom.lt/bip/stomach_jungle_brain_kingdom_1",
+      "md5": "https://oom.lt/md5/d62f20_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_11_width_5_height_6_depth_1"
+    },
+    "stl_sha256": "d1e9179be6d67197f95d355a5850873b7a9fd30fa7a7067563ab750d47cdd68e",
+    "scad_sha256": "e904aacabd81e9971801cb20301bf8f3b29b25d5f9da3d5fc2a8c01d0b818059",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "a186d185637288bf48366b9b3333acc8e14080958bc8091cb46f6b0c23d5ef39"
+  }
+]

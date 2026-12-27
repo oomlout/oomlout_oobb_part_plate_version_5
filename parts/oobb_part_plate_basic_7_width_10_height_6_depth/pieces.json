@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_7_width_10_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 7 x 10 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/biyxfc_1",
+      "bip": "https://oom.lt/bip/amused_play_grocery_seven_1",
+      "md5": "https://oom.lt/md5/0834c9_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_7_width_10_height_6_depth_1"
+    },
+    "stl_sha256": "e0c78e9ae76ea69edc367d4717de20d5e82533bfc63bd78da0e8f24cfa23f49b",
+    "scad_sha256": "3d3177e7fec92899f89bd3078d82c1388ff1f967837773d6c8f9cedfc3885222",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "e5d149e787e2dfd6471af526783e1cc42603952cc86e5cca524b1f77da49c02c"
+  }
+]

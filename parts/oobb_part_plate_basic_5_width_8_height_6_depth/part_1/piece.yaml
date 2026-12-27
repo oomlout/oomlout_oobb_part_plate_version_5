@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_5_width_8_height_6_depth
+index: 1
+role: plate
+name: OOBB plate 5 x 8 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/64e15v_1
+  bip: https://oom.lt/bip/ostrich_core_horse_universe_1
+  md5: https://oom.lt/md5/9ce609_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_5_width_8_height_6_depth_1
+stl_sha256: 310d8345ab8dc4dd523b7911b6856fec7072dd39dd642cd36aaa027bd4746ef7
+scad_sha256: 75a4f12fb5c25bbb1738cbb1bd9fd9b74b8991da611b82b19cb84660c257373a
+filament: 1
+quantity: 1
+png_sha256: 0981477f940e47ce564e4e41b81479a2a747320dee8977bbe219cc7c146f1503

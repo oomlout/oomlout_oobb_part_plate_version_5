@@ -1,5 +1,3 @@
-import copy
-
 from oomp_populate_helper import build_oomp_id, write_extras
 
 
@@ -29,60 +27,11 @@ def apply_taxonomy(option):
 
 
 def main(**kwargs):
-    options = []
-
-    #basic all sizes: height >= width ensures no duplicate transpositions
-    depths = [3, 6]
-    for depth in depths:
-        for width in range(2, 11):
-            for height in range(width, 11):
-                options.append({"item_specific": "basic", "width": width, "height": height, "depth": depth})
-
-
-    #basic extra desirable sizes in 3 and 6 mm depths
-    depths = [3, 6]
-    extra_sizes = [(11, 11), (13, 13), (15, 15), (11, 3), (15, 3), (11, 5), (13, 5), (15, 5)]
-    for depth in depths:
-        for width, height in extra_sizes:
-            options.append({"item_specific": "basic", "width": width, "height": height, "depth": depth})
-
-    #basic singles (width=1): extra depths, height >= width always true
-    depths = [3, 6, 9, 12, 15]
-    for depth in depths:
-        for height in range(1, 16):
-            options.append({"item_specific": "basic", "width": 1, "height": height, "depth": depth})
-    # Optional manual entries can still be merged in when needed.
-    
-    #deep 1x1 to act as spacer
-        depths = [18,21,24,27,30,36,42,45,48,54,60,63,70,75]
-        for depth in depths:
-            options.append({"item_specific": "basic", "width": 1, "height": 1, "depth": depth})
-        # Optional manual entries can still be merged in when needed.
-        
-
-
-
-    if False:
-        with open("working_manual.yaml", "r", encoding="utf-8") as file:
-            import yaml
-
-            data = yaml.safe_load(file)
-            for option_yaml in data.get("options", []):
-                options.append(option_yaml)
-
-    for option in options:
-        apply_taxonomy(option)
-
-    part_filter = kwargs.get("filter", "")
-    if part_filter:
-        options = [option for option in options if part_filter in build_oomp_id(option)]
-
-    extras = [copy.deepcopy(option) for option in options]
-
+    from working_populate import definitions
     import working_oomp_populate_extra_detail
-
-    working_oomp_populate_extra_detail.main(extras=extras)
-    write_extras(extras)
+    options = definitions(**kwargs)
+    working_oomp_populate_extra_detail.main(extras=options)
+    write_extras(options)
 
 
 if __name__ == "__main__":

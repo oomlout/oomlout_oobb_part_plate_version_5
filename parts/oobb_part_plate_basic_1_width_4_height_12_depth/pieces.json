@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_4_height_12_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 4 - 12 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2parxt_1",
+      "bip": "https://oom.lt/bip/earn_chapter_funny_arrow_1",
+      "md5": "https://oom.lt/md5/4544cd_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_4_height_12_depth_1"
+    },
+    "stl_sha256": "370cb75828ecbd05e6bc59cfd9ede3f39fcc5acab493af8586df5969dc6b0c7b",
+    "scad_sha256": "9467a42f570a2195cc08a5d3829ef913970c76c77282fcdb4ef2c4486ba8c79a",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "1514e9e931287fd8831fe2113f232ebed09d9b75dea0b33df04b21c8a733710a"
+  }
+]

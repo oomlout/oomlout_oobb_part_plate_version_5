@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_13_width_5_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 13 x 5 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/utr1fm_1",
+      "bip": "https://oom.lt/bip/bicycle_movie_fee_eye_1",
+      "md5": "https://oom.lt/md5/15f21d_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_13_width_5_height_3_depth_1"
+    },
+    "stl_sha256": "36f6639c23ed84090bef5fc76d08a21f87dec6ec4b2bf3c867a28231f3eef707",
+    "scad_sha256": "a3d56e09fd516af5aa1a2d433434f19050e546c727bb6c64a0708dc369ee0026",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "e532fd1fc29d137b55bd9111eefaf165370485ce883744f8b03579bd7625e677"
+  }
+]

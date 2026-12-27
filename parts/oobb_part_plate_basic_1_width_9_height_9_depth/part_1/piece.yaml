@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_9_height_9_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 9 - 9 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/8bojmk_1
+  bip: https://oom.lt/bip/stem_siege_oyster_exotic_1
+  md5: https://oom.lt/md5/d55902_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_9_height_9_depth_1
+stl_sha256: d3fb3f7c2da869274bb030631e23ea92c9307a1ba437b89a1160da227cafcc40
+scad_sha256: b46d53e65c7d3244920600746645106881bfadd01f6dc775a21dff78446ccd74
+filament: 1
+quantity: 1
+png_sha256: 8c0342f3416d827a64d672279c65c0c9a66a54d3e8faf4683e97cdc238c53718

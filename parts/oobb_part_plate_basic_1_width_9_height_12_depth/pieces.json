@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_9_height_12_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 9 - 12 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/9j767z_1",
+      "bip": "https://oom.lt/bip/violin_parrot_spawn_actress_1",
+      "md5": "https://oom.lt/md5/f4540f_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_9_height_12_depth_1"
+    },
+    "stl_sha256": "1ebf9b4bd1658e30fa3499a2b0ecf094cfae36cb7784ac65b0ca35507400e003",
+    "scad_sha256": "51c7bf2dc6e67f5537a513f52e2a0fa712f3d35f1c87eb4201054e6954d68ae4",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "271040235892f78a5ee677f207045fc33188cdd1f6571947a4995c1e26e9b66b"
+  }
+]

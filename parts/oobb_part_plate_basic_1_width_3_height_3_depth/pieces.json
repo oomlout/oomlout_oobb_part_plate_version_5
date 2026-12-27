@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_3_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 3 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/6gmltq_1",
+      "bip": "https://oom.lt/bip/pitch_toe_lawsuit_love_1",
+      "md5": "https://oom.lt/md5/a59c71_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_3_height_3_depth_1"
+    },
+    "stl_sha256": "17ad1efc1de833e9d9c1eff867db046c13c9511e244794fa17dbfa30c47b99a3",
+    "scad_sha256": "b6107a0141932d3d0071a298bc357548e46e5a28ed4cf7528b3ae2b3b7e2442b",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "bbd61d7f7b83dfae6ca29fac69203f7b2e7ab55c46d229f19e051bff3dcdabac"
+  }
+]

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_4_height_9_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 4 - 9 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/2sttqk_1
+  bip: https://oom.lt/bip/elephant_divide_pipe_prepare_1
+  md5: https://oom.lt/md5/47c7fe_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_4_height_9_depth_1
+stl_sha256: c941cb71b38636a11720c39af74daf7c1e484bb2bf4a9994fb5a98e5934be092
+scad_sha256: d33e05c48da98c8a5ea54bd6b6fab7deb898c89e40b52f9db79461b1e715bc02
+filament: 1
+quantity: 1
+png_sha256: 0460f31d909795bfdf4b37ee194e95956298402ba4ecd183f0243a3b2c78f039

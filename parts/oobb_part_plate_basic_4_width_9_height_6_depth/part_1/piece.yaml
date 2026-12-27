@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_4_width_9_height_6_depth
+index: 1
+role: plate
+name: OOBB plate 4 x 9 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6vatdd_1
+  bip: https://oom.lt/bip/quote_inject_dolphin_orphan_1
+  md5: https://oom.lt/md5/b00e81_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_4_width_9_height_6_depth_1
+stl_sha256: 633fe5750ed78915c9bb8b790162712c8ca10c27393ec257ac9f80e7366a0a88
+scad_sha256: 83cb9222e0124d7f78260124fec02fbaed151372a97bfe586ee6761a4a29f7e5
+filament: 1
+quantity: 1
+png_sha256: 8f2ae846550fb78652794238fbab423edaf94cd8d556a255240ba8c40957bc93

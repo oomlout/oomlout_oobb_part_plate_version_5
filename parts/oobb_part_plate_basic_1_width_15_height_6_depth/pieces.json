@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_15_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 15 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/8oj4gn_1",
+      "bip": "https://oom.lt/bip/taxi_walk_cricket_spread_1",
+      "md5": "https://oom.lt/md5/de7ed0_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_15_height_6_depth_1"
+    },
+    "stl_sha256": "6d9a01ce1c868c311f3c53b0e282966813f2ca287560c1b8b9835c9e75564c9e",
+    "scad_sha256": "4b047dd069e443221a5d94ec397fa029255b83434446d4ced7129202ba1b2070",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "e53040aab4ae5dd001f231b3b3218f9a9c2a1e56e619fe4f63d412ef1c996523"
+  }
+]

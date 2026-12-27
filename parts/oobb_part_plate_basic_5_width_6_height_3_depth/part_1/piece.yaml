@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_5_width_6_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 5 x 6 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/64wp0q_1
+  bip: https://oom.lt/bip/outer_category_blush_note_1
+  md5: https://oom.lt/md5/9d4484_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_5_width_6_height_3_depth_1
+stl_sha256: 8bf00fb4f1bec0150b012e0acb68794dedeed6d155d3c6f9fe5cf0a2e4af210a
+scad_sha256: c047880bcdc4c46bb5030c6fc2836274fa8c2e35150d83630fdca99bdf7991bf
+filament: 1
+quantity: 1
+png_sha256: f0b6efa4aa9fa3fc6455350abcfe1a6c0321dbfd1db8501b825829676aa96761

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_5_width_8_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 5 x 8 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/30a1hy_1
+  bip: https://oom.lt/bip/escape_push_join_hero_1
+  md5: https://oom.lt/md5/4d15d5_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_5_width_8_height_3_depth_1
+stl_sha256: 373bdcc2cc6ec40108d22c32a50a5d88b6edafed90d7cb9757534452aa2474e1
+scad_sha256: 92aae3a63e344adb664e7221208b271b46cb3629ddc20fea30d1e8776809a2c5
+filament: 1
+quantity: 1
+png_sha256: 6b5af045c6501ec8ae271269753f047d9d02f5ff3eb45333540560fb76546d97

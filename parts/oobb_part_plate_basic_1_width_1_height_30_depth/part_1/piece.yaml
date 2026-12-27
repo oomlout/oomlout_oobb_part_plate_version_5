@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_1_height_30_depth
+index: 1
+role: plate
+name: OOBB disc 1 x 1 - 30 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/2t8kwu_1
+  bip: https://oom.lt/bip/elite_night_circle_dad_1
+  md5: https://oom.lt/md5/4812b0_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_1_height_30_depth_1
+stl_sha256: 17724ef09480ec9663c025844aea233d2001464e12ddb73555ae582629b88163
+scad_sha256: 15e4a9cce3d6668c73f46bb8447499043bd236eb515755583ba40aa76c4f3084
+filament: 1
+quantity: 1
+png_sha256: babf3e970785ceddad959ff7af943bcf3f3767196af12ac69386fc6e4499232a

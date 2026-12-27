@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_7_height_12_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB strip 1 x 7 - 12 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/7yyjzk_1",
+      "bip": "https://oom.lt/bip/slush_fat_series_stereo_1",
+      "md5": "https://oom.lt/md5/cc4a6f_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_7_height_12_depth_1"
+    },
+    "stl_sha256": "f082831c659ea130b93b57e790be0d2429d431e662b4aa513e50bf3dfa45c1f1",
+    "scad_sha256": "866865117062c5bfb1cdfb790c6f5b3a07a06a27d6fe93dc35eab9f8a341f185",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "25098348b71176dd9d4a2da6dc1a1cfb0e2b5cb7f9f70003c3f3043411c9942d"
+  }
+]

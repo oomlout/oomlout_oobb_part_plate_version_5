@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_3_width_10_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 3 x 10 - 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/7bf5qd_1",
+      "bip": "https://oom.lt/bip/romance_dumb_ordinary_barrel_1",
+      "md5": "https://oom.lt/md5/bb887e_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_3_width_10_height_3_depth_1"
+    },
+    "stl_sha256": "ff5d3c94186235c7513a1b7938d2dee38edf8f0513528a9cc4fca564a2833a21",
+    "scad_sha256": "83b417a6490d1b2715643b345ec4d543403b906e3f13f3832d02a1d589029e6d",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "46025356fed5c5ad071145256c0eaf37213c72ccb0d16a8d51ff9d58858e5203"
+  }
+]

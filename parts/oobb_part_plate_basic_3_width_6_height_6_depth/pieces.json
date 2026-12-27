@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_3_width_6_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 3 x 6 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/6t1tfv_1",
+      "bip": "https://oom.lt/bip/purpose_phone_typical_pig_1",
+      "md5": "https://oom.lt/md5/ae7473_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_3_width_6_height_6_depth_1"
+    },
+    "stl_sha256": "9751c31de65b47950facd638a1f26574dcd6a2fd2ae2b53528a27a7284dfff7f",
+    "scad_sha256": "dfdb46a34d0493e9a5aa0a793057745dacb5f722ddd27506ee8f8a258d1629af",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "79fd526bf5a90aa1312cb320f31fd3d26437f43289391987c65345daa546eb9b"
+  }
+]

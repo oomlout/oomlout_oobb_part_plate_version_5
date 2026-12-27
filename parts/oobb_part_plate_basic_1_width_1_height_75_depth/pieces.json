@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_1_height_75_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB disc 1 x 1 - 75 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1l69jd_1",
+      "bip": "https://oom.lt/bip/chunk_panic_unknown_tide_1",
+      "md5": "https://oom.lt/md5/28b3f7_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_1_height_75_depth_1"
+    },
+    "stl_sha256": "593c842dcf13b044f2e89fb765ce4b0c85cbe9d4b2059ef194887669124f9d92",
+    "scad_sha256": "ca906eb9210eb4384e1090f5eaeccd5e0a128b09672dc439fb5caeacafc147b8",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "0cbc004f2e545e45c0ce3661f2ae1efcd373eaa62f82f97592479e420dc0a4aa"
+  }
+]

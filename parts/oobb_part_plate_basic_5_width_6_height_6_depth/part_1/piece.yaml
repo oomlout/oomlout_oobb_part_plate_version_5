@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_5_width_6_height_6_depth
+index: 1
+role: plate
+name: OOBB plate 5 x 6 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/91bk4d_1
+  bip: https://oom.lt/bip/travel_soda_arrow_evolve_1
+  md5: https://oom.lt/md5/e799c4_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_5_width_6_height_6_depth_1
+stl_sha256: 2f3bfa0e9f4ca14f48a4987bc7566e10db0ea8b762eeb03c3b6f6cce69e84f21
+scad_sha256: bee0c46243f50ebd240a6a97b543f4c81ada32577d9b93192877a7007508a4ea
+filament: 1
+quantity: 1
+png_sha256: 858f97743e580242784ecb650efe5813e51e8eb6a9e11e398faa5a4f95693137

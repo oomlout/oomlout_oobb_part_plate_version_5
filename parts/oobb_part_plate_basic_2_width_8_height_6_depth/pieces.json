@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_2_width_8_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 2 x 8 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/6rjrjo_1",
+      "bip": "https://oom.lt/bip/pulp_biology_scatter_monster_1",
+      "md5": "https://oom.lt/md5/ad62cf_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_2_width_8_height_6_depth_1"
+    },
+    "stl_sha256": "247d0f198b502152196035c386bfe9032dffff0917c04c876850bb1e7baf5ff0",
+    "scad_sha256": "3b6fb4f550e13f9df26f10666a2fe6f25cd5b6626223e75b6a4e807ae849e5b5",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "25d7b976a94b57246ed186a6fae5e634a7d998d0a3f50d770a449658b7312be0"
+  }
+]

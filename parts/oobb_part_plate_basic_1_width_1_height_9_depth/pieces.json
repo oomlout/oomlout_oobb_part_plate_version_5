@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_1_width_1_height_9_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB disc 1 x 1 - 9 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/51v6cb_1",
+      "bip": "https://oom.lt/bip/lift_silly_account_merry_1",
+      "md5": "https://oom.lt/md5/817914_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_1_width_1_height_9_depth_1"
+    },
+    "stl_sha256": "c68f2e7297bf0ed690a57d922e9251b3a1d2db33aef7b5538a4aca3a4a66ee5e",
+    "scad_sha256": "e06f9ed9a44600dee36870f1dd49ed4df00cab31716f3b0b98483f7d79fd8689",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "cf0a0b4d3190b5189c134b0bbe4cda632e57cf2237b97fb4d73204b28a0271f1"
+  }
+]

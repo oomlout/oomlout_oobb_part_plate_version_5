@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_8_width_9_height_6_depth
+index: 1
+role: plate
+name: OOBB plate 8 x 9 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6unkbp_1
+  bip: https://oom.lt/bip/question_shock_wire_sleep_1
+  md5: https://oom.lt/md5/af98cb_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_8_width_9_height_6_depth_1
+stl_sha256: 8935b1fd7b6f59448f93c071d2f8369ccf5df98ced963af3b6310e5286360d83
+scad_sha256: 023cf3af755bbb3813135a8b7481e5888d89932330dc44551e9522476041b0e4
+filament: 1
+quantity: 1
+png_sha256: 4106f41f957c03ecae720cc192476ab5eabb665a908202dc8f35eefb4c7c1c1b

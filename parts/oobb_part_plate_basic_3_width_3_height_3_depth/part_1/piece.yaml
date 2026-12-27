@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_3_width_3_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 3 x 3 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3bgq1c_1
+  bip: https://oom.lt/bip/fence_globe_fury_bargain_1
+  md5: https://oom.lt/md5/550c69_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_3_width_3_height_3_depth_1
+stl_sha256: 6ec3bfed21169cfc3bc9ef35ac286faf20cceee8bf5fd8ad85d4f4eb8b6487d2
+scad_sha256: ec7a19b90be47fa59d26885d65c05804db89fbdf631aeeaa3c0e2b5886643baa
+filament: 1
+quantity: 1
+png_sha256: a0640c88dd70a01acd1d876d85ab008b94f09b307548d495b6e7d98451784642

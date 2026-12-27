@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_4_width_8_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 4 x 8 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1jtj6m_1",
+      "bip": "https://oom.lt/bip/chicken_tube_prefer_make_1",
+      "md5": "https://oom.lt/md5/27bd42_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_4_width_8_height_6_depth_1"
+    },
+    "stl_sha256": "0b03ae7e5d159afa30e15ebc8ec28d5373576cb9322bd8c7af8a522cdd841e92",
+    "scad_sha256": "6ed86aa723abcea0622680e494b6f59e84a03f3ddaa40463ca8987fd7c595c0c",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "ae1cd283326475c4acb599bb619b9f5e5ce343904a05020ff595023a1253c9cc"
+  }
+]

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_3_width_4_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 3 x 4 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/2c08mr_1
+  bip: https://oom.lt/bip/design_immune_merge_spy_1
+  md5: https://oom.lt/md5/3bce36_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_3_width_4_height_3_depth_1
+stl_sha256: 9651d0f10d9b3b12be372e1ee588f50a0e7d65465d0a53045588de89b416c2ac
+scad_sha256: dcd1fe70d538ec58e0bb059b0fc0411a6d0445a414ca5d6867a744f48811220a
+filament: 1
+quantity: 1
+png_sha256: 5c904041141ec40270a520305a5635d37b8ef8316c841b972746542a2e7d0f0c

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_6_width_8_height_6_depth
+index: 1
+role: plate
+name: OOBB plate 6 x 8 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1w9ngx_1
+  bip: https://oom.lt/bip/correct_solve_another_hammer_1
+  md5: https://oom.lt/md5/3099dc_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_6_width_8_height_6_depth_1
+stl_sha256: 4419d9a91c3c3b73a8a0e415820163acd2fe75c42e4ea4261c8d1b4ab603955f
+scad_sha256: 6b81122fccc68ff1147dbef4bb40761495ef7baab68bd9458aa0ce20bcd1f6e1
+filament: 1
+quantity: 1
+png_sha256: 51692dbefaadb7c29303c23f3ee776064373c4190a1be66a9065b69d5c1b925d

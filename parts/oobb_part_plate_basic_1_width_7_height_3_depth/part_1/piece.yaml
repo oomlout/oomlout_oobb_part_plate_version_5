@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_7_height_3_depth
+index: 1
+role: plate
+name: OOBB strip 1 x 7 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/7lvazo_1
+  bip: https://oom.lt/bip/seed_shift_spend_error_1
+  md5: https://oom.lt/md5/c2f8bb_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_7_height_3_depth_1
+stl_sha256: 76665f65a97282b7d2dfdb9d739b1cb6bbe239d1366e60f5b757c0e674f1297c
+scad_sha256: 065014b8aa4b724f1fa0b6e0601cda4aa8c93038b96af1d9d40ebe0d5d0a560f
+filament: 1
+quantity: 1
+png_sha256: 7a48f80d72a73c6590121921c957006eb9b5f160c6cc6fbec7ffdf4ddd04dc6f

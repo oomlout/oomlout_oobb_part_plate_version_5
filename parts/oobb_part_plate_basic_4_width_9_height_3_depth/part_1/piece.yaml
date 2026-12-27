@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_4_width_9_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 4 x 9 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6ptmtr_1
+  bip: https://oom.lt/bip/promote_drama_glory_cloud_1
+  md5: https://oom.lt/md5/ac2845_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_4_width_9_height_3_depth_1
+stl_sha256: 0dc3bea19b651abef0b45639c1b6ac9d98bb68563cd47ade86ab81260e5a5613
+scad_sha256: ab4d08dd90b6e0f64875383d73fd7b35036b110ebce3a071cdb14891c0a5e46a
+filament: 1
+quantity: 1
+png_sha256: af3443071a20543d5358cde091663da8486c4de72337ef5edee4e4c0f8b7a107

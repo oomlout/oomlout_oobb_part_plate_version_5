@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_9_width_10_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 9 x 10 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/gqddoz_1",
+      "bip": "https://oom.lt/bip/armor_equal_fuel_leave_1",
+      "md5": "https://oom.lt/md5/0be981_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_9_width_10_height_6_depth_1"
+    },
+    "stl_sha256": "9253e492893f829e17bcbbcc436319c73492749973216813675e446d29f973f8",
+    "scad_sha256": "52ca6a0a0e6a2f669b02dec0cd9d2b09cc3f64b8cce4a01a07b1772ec27b9c5d",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "5c9727900aee90388eff771594470078dcedf187f5496ef7582c86ed4a70b6d8"
+  }
+]

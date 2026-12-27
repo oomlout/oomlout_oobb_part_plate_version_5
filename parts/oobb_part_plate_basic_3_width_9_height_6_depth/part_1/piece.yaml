@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_3_width_9_height_6_depth
+index: 1
+role: plate
+name: OOBB plate 3 x 9 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/63gg2b_1
+  bip: https://oom.lt/bip/order_theme_raccoon_matter_1
+  md5: https://oom.lt/md5/9c3c02_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_3_width_9_height_6_depth_1
+stl_sha256: a34a8a6d73a727875b5fcb2c977c8886e572f312a97bf4d82ba40debfe3d6ad9
+scad_sha256: 1d1dc28f93c1d3b6c5929f96eef5c12d6ee6ccc5e1323b1de872b82f8b7db2d4
+filament: 1
+quantity: 1
+png_sha256: c43b200af8d931c56a8a74e2bb2c0a0d0029fd6dcf64462afe8ddd47ac1ad836

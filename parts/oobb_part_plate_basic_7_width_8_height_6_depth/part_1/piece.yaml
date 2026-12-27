@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_7_width_8_height_6_depth
+index: 1
+role: plate
+name: OOBB plate 7 x 8 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/9kd6jw_1
+  bip: https://oom.lt/bip/vivid_easy_wedding_want_1
+  md5: https://oom.lt/md5/f528bb_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_7_width_8_height_6_depth_1
+stl_sha256: eb70b0befcf3a983f055cd4064b9694efca4c8225032100666a1c6d7d3411ac3
+scad_sha256: 6c6d15830a2b36ba2d77e40f357b06a696c20139c06781985579f90a089287e6
+filament: 1
+quantity: 1
+png_sha256: 51856e689e6ed2f1529a11ae0042ed66295569993bb05bbb9a2361e64bfe800a

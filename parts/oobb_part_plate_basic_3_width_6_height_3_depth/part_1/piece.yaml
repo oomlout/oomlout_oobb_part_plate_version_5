@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_3_width_6_height_3_depth
+index: 1
+role: plate
+name: OOBB plate 3 x 6 - 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/9qy71g_1
+  bip: https://oom.lt/bip/what_shaft_drip_brother_1
+  md5: https://oom.lt/md5/f9d89d_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_3_width_6_height_3_depth_1
+stl_sha256: 5e9365dd8bf4b67d4e09e4988f686c671aa0f67b057ee94a090c11e79b781bf5
+scad_sha256: 13bddd82f0a12e9ba6d9b8307efb47765da08656805916cb54946c2a06ebca2d
+filament: 1
+quantity: 1
+png_sha256: e349b0bae0ee9b4ebf2e4432d9f8ed5c70dce4dc83b06c6e00b5802a19d54d92

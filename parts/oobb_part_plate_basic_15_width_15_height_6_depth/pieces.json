@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_basic_15_width_15_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB plate 15 x 15 - 6 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/8982zs_1",
+      "bip": "https://oom.lt/bip/album_airport_rough_blast_1",
+      "md5": "https://oom.lt/md5/05e0b2_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_basic_15_width_15_height_6_depth_1"
+    },
+    "stl_sha256": "8b26407cd04a5536f97fd61c588c2c1d70434aa671799dd19e7eb8f777f5677b",
+    "scad_sha256": "2cd9711a5c391e54cabc35b31d332da2aef213da9db0b9ce0de4766537869b35",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "910a9743a673e60ff874b93d6b6df6b7e08fcb9eb0cab8b441100435418d0310"
+  }
+]

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_basic_1_width_1_height_6_depth
+index: 1
+role: plate
+name: OOBB disc 1 x 1 - 6 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/57rx6s_1
+  bip: https://oom.lt/bip/mad_ignore_old_undo_1
+  md5: https://oom.lt/md5/85ae1a_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_basic_1_width_1_height_6_depth_1
+stl_sha256: 42a5d4af6ab22a877da1c82501f7ba4eb322d49bfa5f1a58f6c305bf6977e133
+scad_sha256: 4845ed659982a56fef34bc7e1d1c938526ac2939b5039e46cfd0f3f9680a1018
+filament: 1
+quantity: 1
+png_sha256: 0c8226799720585b695f98b4b6a427bdb4e2677017321beab8c08a7cef408097
