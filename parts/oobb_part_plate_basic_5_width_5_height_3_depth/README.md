@@ -2,6 +2,14 @@
 # OOBB plate 5 × 5, 3 mm
 
 <!-- workshop:start -->
+Stack two plates on four spacers to make the frame shown in the workshop scene.
+
+The plate measures 74 × 74 × 3 mm. The hole pitch is 15 mm. The outer hole centres span 60 mm across the width. They span 60 mm along the height.
+
+[Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl) · [Laser outline](laser_flat.dxf) · [Nominal view](true_presentation.png)
+
+**Before you print** — Measure between opposite corner hole centres along one edge before fitting the spacers. Leave clearance for the nuts below the lower plate.
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

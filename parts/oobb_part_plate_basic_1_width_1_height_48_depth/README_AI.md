@@ -7,6 +7,8 @@
 
 Full ID `oobb_part_plate_basic_1_width_1_height_48_depth`
 
+The disc is 14 mm in diameter and 48 mm thick. It has one central M6 position.
+
 Input | Value
 ---|---
 `item_specific` | `basic`

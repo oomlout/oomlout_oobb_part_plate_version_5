@@ -7,6 +7,8 @@
 
 Full ID `oobb_part_plate_basic_2_width_4_height_6_depth`
 
+The plate measures 29 × 59 × 6 mm. The hole pitch is 15 mm. The outer hole centres span 15 mm across the width. They span 45 mm along the height.
+
 Input | Value
 ---|---
 `item_specific` | `basic`

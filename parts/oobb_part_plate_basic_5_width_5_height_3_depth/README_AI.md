@@ -7,6 +7,8 @@
 
 Full ID `oobb_part_plate_basic_5_width_5_height_3_depth`
 
+The plate measures 74 × 74 × 3 mm. The hole pitch is 15 mm. The outer hole centres span 60 mm across the width. They span 60 mm along the height.
+
 Input | Value
 ---|---
 `item_specific` | `basic`
@@ -42,7 +44,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_part_plate_basic_5_width_5_height_3_depth` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Compare the hole pitch with 15 mm and the outside dimensions with 15 × the grid count minus 1 mm per axis. Use the native mesh as the print reference. Check printed hole clearances and mounting fit on your printer.
+**Check the result** — Compare the hole pitch with 15 mm and the outside dimensions with 15 × the grid count minus 1 mm per axis. Use the native mesh as the print reference. Measure between opposite corner hole centres along one edge before fitting the spacers. Leave clearance for the nuts below the lower plate. Check printed hole clearances and mounting fit on your printer.
 
 [Layout SCAD](3dpr.scad) · [Native print mesh](3dpr_solidcraft.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [First of 1 indexed pieces](part_1/)
 <!-- workshop:end -->

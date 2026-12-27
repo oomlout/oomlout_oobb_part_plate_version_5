@@ -2,6 +2,12 @@
 # OOBB disc 1 × 1, 27 mm
 
 <!-- workshop:start -->
+Use the centre hole to locate the disc on a bolt.
+
+The disc is 14 mm in diameter and 27 mm thick. It has one central M6 position.
+
+[Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl) · [Laser outline](laser_flat.dxf)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

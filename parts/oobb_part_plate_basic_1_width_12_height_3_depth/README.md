@@ -2,6 +2,12 @@
 # OOBB strip 1 × 12, 3 mm
 
 <!-- workshop:start -->
+Use a single row of holes to join two points or brace a corner.
+
+The strip measures 14 × 179 × 3 mm. The hole pitch is 15 mm. They span 165 mm along the height.
+
+[Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl) · [Laser outline](laser_flat.dxf)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

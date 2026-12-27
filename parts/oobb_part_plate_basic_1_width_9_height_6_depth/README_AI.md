@@ -7,6 +7,8 @@
 
 Full ID `oobb_part_plate_basic_1_width_9_height_6_depth`
 
+The strip measures 14 × 134 × 6 mm. The hole pitch is 15 mm. They span 120 mm along the height.
+
 Input | Value
 ---|---
 `item_specific` | `basic`

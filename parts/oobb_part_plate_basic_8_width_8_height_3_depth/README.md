@@ -2,6 +2,12 @@
 # OOBB plate 8 × 8, 3 mm
 
 <!-- workshop:start -->
+Use a flat plate as a mounting face or a deck in a spaced frame.
+
+The plate measures 119 × 119 × 3 mm. The hole pitch is 15 mm. The outer hole centres span 105 mm across the width. They span 105 mm along the height.
+
+[Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl) · [Laser outline](laser_flat.dxf)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 
