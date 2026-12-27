@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # OOBB plate 8 × 9, 3 mm
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary

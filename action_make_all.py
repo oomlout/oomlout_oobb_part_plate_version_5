@@ -47,3 +47,5 @@ if __name__ == "__main__":
     parser.add_argument("--reuse-cad", action="store_true", help="Use verified existing CAD and studio images")
     parser.add_argument("--slice", dest="slice_profiles", action="store_true")
     main(**vars(parser.parse_args()))
+    import working_showcase
+    working_showcase.main(render=True)

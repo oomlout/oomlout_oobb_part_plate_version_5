@@ -1,6 +1,20 @@
 <!-- oobb-presentation:start -->
 # OOBB plates
 
+<!-- workshop:start -->
+Build a frame on a 15 mm grid. Choose the footprint by counting holes along each edge, then choose the thickness for the joint.
+
+[Example design](parts/oobb_part_plate_basic_5_width_5_height_3_depth/) · [Print project](parts/oobb_part_plate_basic_5_width_5_height_3_depth/working.3mf) · [Native STL](parts/oobb_part_plate_basic_5_width_5_height_3_depth/3dpr_solidcraft.stl) · [Browse sizes](navigation_oobb/)
+
+[![A two-level plate frame](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*Two 5 × 5 plates form a frame. Four OOMP M6 × 30 mm hex bolts pass through 15 mm nylon spacers and into nuts underneath.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — Measure the distance between the outer hole centres. A 5 × 5 plate spans 60 mm between centres and 74 mm across the outside.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 [Choose a size](#choose-a-size) · [Find a printer project](output/main/)
 
 AI-generated CAD images and instructions. Errors possible.
